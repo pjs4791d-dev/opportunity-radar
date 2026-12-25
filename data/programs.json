@@ -1,11 +1,77 @@
 {
-  "generated_at": "2026-12-25T01:10:56+09:00",
-  "count": 1528,
+  "generated_at": "2026-12-25T12:01:57+09:00",
+  "count": 1533,
   "user": {
     "university": "동국대",
     "expected_graduation": null
   },
   "programs": [
+    {
+      "id": "a79b6b794134",
+      "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+      "org": "와이앤피자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43544",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "인턴",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-28",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 100,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "와이앤피자산운용 [채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+      "also_at": []
+    },
+    {
+      "id": "7acc7084f3cb",
+      "title": "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
+      "org": "한화투자증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43569",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "리서치 RA",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-15",
+      "deadline": "2026-12-28",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 100,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "한화투자증권 [한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
+      "also_at": []
+    },
     {
       "id": "0f089a0a8778",
       "title": "[보고펀드자산운용]글로벌대체투자부문 인턴 채용 공고",
@@ -119,7 +185,7 @@
       "requires_card": false,
       "posted": "2026-12-24",
       "deadline": "2026-12-29",
-      "event_date": "2027-01-04",
+      "event_date": null,
       "source_id": "kofia-recruit",
       "university": null,
       "group": "증권업",
@@ -238,6 +304,171 @@
       "also_at": []
     },
     {
+      "id": "2410092d0f06",
+      "title": "[한국자산평가][지수사업본부] 경력 및 신입(인턴)직원 채용 공고",
+      "org": "한국자산평가",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43540",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "인턴",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-27",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 97,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "한국자산평가 [한국자산평가][지수사업본부] 경력 및 신입(인턴)직원 채용 공고",
+      "also_at": []
+    },
+    {
+      "id": "435c3e5fa5fa",
+      "title": "[칸서스자산운용] 인프라운용본부 채용공고",
+      "org": "칸서스자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43552",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-27",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 97,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "칸서스자산운용 [칸서스자산운용] 인프라운용본부 채용공고",
+      "also_at": []
+    },
+    {
+      "id": "dc42bae09501",
+      "title": "[페블스톤자산운용] 펀드회계팀 채용연계형 인턴 채용",
+      "org": "페블스톤자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "채용연계형 인턴",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2027-01-14",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 97,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "페블스톤자산운용 [페블스톤자산운용] 펀드회계팀 채용연계형 인턴 채용",
+      "also_at": []
+    },
+    {
+      "id": "2b85bfd765e0",
+      "title": "[흥국자산운용] 원화채권운용(LDI운용본부) 채용공고",
+      "org": "흥국자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43560",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-15",
+      "deadline": "2026-12-27",
+      "event_date": "2026-12-15",
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 97,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "흥국자산운용 [흥국자산운용] 원화채권운용(LDI운용본부) 채용공고",
+      "also_at": []
+    },
+    {
+      "id": "5f458f70d94d",
+      "title": "[현대차증권] 퇴직연금 제도 컨설팅 및 마케팅 담당자(경력) 채용",
+      "org": "현대차증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43568",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-15",
+      "deadline": "2026-12-28",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 97,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "현대차증권 [현대차증권] 퇴직연금 제도 컨설팅 및 마케팅 담당자(경력) 채용",
+      "also_at": []
+    },
+    {
       "id": "039550e97b7f",
       "title": "[현대차증권] IT 업무공통 개발/운영 담당자 채용 (~12/28)",
       "org": "현대차증권",
@@ -268,6 +499,72 @@
       "location": null,
       "state": null,
       "benefit": "현대차증권 [현대차증권] IT 업무공통 개발/운영 담당자 채용 (~12/28)",
+      "also_at": []
+    },
+    {
+      "id": "ccd9b111d7bf",
+      "title": "[신한자산운용] 부동산구조화투자본부 전략대체투자팀 채용(사원~대리급)",
+      "org": "신한자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43606",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-17",
+      "deadline": "2026-12-27",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 97,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "신한자산운용 [신한자산운용] 부동산구조화투자본부 전략대체투자팀 채용(사원~대리급)",
+      "also_at": []
+    },
+    {
+      "id": "550d46223086",
+      "title": "[안다자산운용] 주식운용본부 인턴 채용공고",
+      "org": "안다자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43612",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "인턴",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-17",
+      "deadline": "2027-01-15",
+      "event_date": "2027-01-15",
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 97,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "안다자산운용 [안다자산운용] 주식운용본부 인턴 채용공고",
       "also_at": []
     },
     {
@@ -631,24 +928,22 @@
       "location": null,
       "state": null,
       "benefit": "토브자산운용 [토브자산운용] 주식운용본부 인턴 채용(*제출서류 추가)",
-      "also_at": [
-        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43612"
-      ]
+      "also_at": []
     },
     {
-      "id": "a79b6b794134",
-      "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
-      "org": "와이앤피자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43544",
+      "id": "93efe3ed4a3a",
+      "title": "[브이자산운용] 경영기획/PI팀 채용공고",
+      "org": "브이자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43559",
       "section": "finance",
       "category": "채용·인턴",
-      "subcategory": "인턴",
+      "subcategory": "공고",
       "eligibility": "yes",
       "eligibility_reason": "공개 공고",
       "dongguk_only": false,
       "requires_card": false,
       "posted": "2026-12-14",
-      "deadline": null,
+      "deadline": "2026-12-31",
       "event_date": null,
       "source_id": "kofia-recruit",
       "university": null,
@@ -665,56 +960,23 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "와이앤피자산운용 [채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+      "benefit": "브이자산운용 [브이자산운용] 경영기획/PI팀 채용공고",
       "also_at": []
     },
     {
-      "id": "dc42bae09501",
-      "title": "[페블스톤자산운용] 펀드회계팀 채용연계형 인턴 채용",
-      "org": "페블스톤자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556",
+      "id": "7bc8c220f02e",
+      "title": "[IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
+      "org": "IBK투자증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43564",
       "section": "finance",
       "category": "채용·인턴",
-      "subcategory": "채용연계형 인턴",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 93,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "페블스톤자산운용 [페블스톤자산운용] 펀드회계팀 채용연계형 인턴 채용",
-      "also_at": []
-    },
-    {
-      "id": "7acc7084f3cb",
-      "title": "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
-      "org": "한화투자증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43569",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "리서치 RA",
+      "subcategory": "공고",
       "eligibility": "yes",
       "eligibility_reason": "공개 공고",
       "dongguk_only": false,
       "requires_card": false,
       "posted": "2026-12-15",
-      "deadline": null,
+      "deadline": "2026-12-31",
       "event_date": null,
       "source_id": "kofia-recruit",
       "university": null,
@@ -731,7 +993,42 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "한화투자증권 [한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
+      "benefit": "IBK투자증권 [IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
+      "also_at": [
+        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43660"
+      ]
+    },
+    {
+      "id": "8aef91cbf1f2",
+      "title": "[IBK투자증권] IBKS Family Office 영업직(패밀리오피스 영업) 채용 공고 (상시)",
+      "org": "IBK투자증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43565",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-15",
+      "deadline": "2026-12-31",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 93,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "IBK투자증권 [IBK투자증권] IBKS Family Office 영업직(패밀리오피스 영업) 채용 공고 (상시)",
       "also_at": []
     },
     {
@@ -765,6 +1062,39 @@
       "location": null,
       "state": null,
       "benefit": "메리츠증권 [메리츠증권] 부산금융센터업무팀 채용공고(신입/경력)",
+      "also_at": []
+    },
+    {
+      "id": "c96629850e40",
+      "title": "[제이비자산운용]대체투자부문(부동산) 직원 채용공고",
+      "org": "제이비자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43588",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-16",
+      "deadline": "2026-12-31",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 93,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "제이비자산운용 [제이비자산운용]대체투자부문(부동산) 직원 채용공고",
       "also_at": []
     },
     {
@@ -899,39 +1229,6 @@
       "location": null,
       "state": null,
       "benefit": "현대차증권 [현대차증권] 마케팅팀 콘텐츠 제작 아르바이트 채용",
-      "also_at": []
-    },
-    {
-      "id": "1dc5cd38b085",
-      "title": "[IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
-      "org": "IBK투자증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43660",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-23",
-      "deadline": "2026-12-31",
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 93,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "IBK투자증권 [IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
       "also_at": []
     },
     {
@@ -1097,6 +1394,72 @@
       "location": null,
       "state": null,
       "benefit": "이지스자산운용 [이지스자산운용] 리얼에셋부문 글로벌자산관리그룹 매니저 모집",
+      "also_at": []
+    },
+    {
+      "id": "71316d18999c",
+      "title": "[IBK투자증권] 디지털혁신부(MTS서비스 및 UI/UX 설계·운영) 채용 공고",
+      "org": "IBK투자증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43571",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-15",
+      "deadline": "2027-01-03",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 89,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "IBK투자증권 [IBK투자증권] 디지털혁신부(MTS서비스 및 UI/UX 설계·운영) 채용 공고",
+      "also_at": []
+    },
+    {
+      "id": "ec9ca98a9e42",
+      "title": "[프랭클린템플턴투자자문] Analyst, Capital Formation",
+      "org": "프랭클린템플턴투자자문",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43605",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-17",
+      "deadline": "2027-01-15",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 89,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "프랭클린템플턴투자자문 [프랭클린템플턴투자자문] Analyst, Capital Formation",
       "also_at": []
     },
     {
@@ -1360,7 +1723,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "208 2027년도 상반기 체험형 인턴 채용공고 한국주택금융공사 서울 외 15 청년인턴(체험형) 2026.12.24 27.01.08 D-14 진행중",
+      "benefit": "208 2027년도 상반기 체험형 인턴 채용공고 한국주택금융공사 서울 외 15 청년인턴(체험형) 2026.12.24 27.01.08 D-13 진행중",
       "also_at": []
     },
     {
@@ -1526,9 +1889,7 @@
       "location": null,
       "state": null,
       "benefit": "IBK투자증권 [IBK투자증권] 인사부 채용 공고",
-      "also_at": [
-        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43575"
-      ]
+      "also_at": []
     },
     {
       "id": "408d9da96883",
@@ -1726,9 +2087,7 @@
       "location": null,
       "state": null,
       "benefit": "안다자산운용 [안다자산운용] 운용팀 채용공고",
-      "also_at": [
-        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43557"
-      ]
+      "also_at": []
     },
     {
       "id": "8969417aa627",
@@ -1761,9 +2120,7 @@
       "location": null,
       "state": null,
       "benefit": "에이펙스자산운용 [에이펙스자산운용] 투자운용본부 채용공고",
-      "also_at": [
-        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43600"
-      ]
+      "also_at": []
     },
     {
       "id": "1aa9a379814a",
@@ -1796,72 +2153,6 @@
       "location": null,
       "state": null,
       "benefit": "신한자산운용 [신한자산운용] 인프라운용본부 국내SOC운용실 채용(사원급)",
-      "also_at": []
-    },
-    {
-      "id": "2410092d0f06",
-      "title": "[한국자산평가][지수사업본부] 경력 및 신입(인턴)직원 채용 공고",
-      "org": "한국자산평가",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43540",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "인턴",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 85,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "한국자산평가 [한국자산평가][지수사업본부] 경력 및 신입(인턴)직원 채용 공고",
-      "also_at": []
-    },
-    {
-      "id": "435c3e5fa5fa",
-      "title": "[칸서스자산운용] 인프라운용본부 채용공고",
-      "org": "칸서스자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43552",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 85,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "칸서스자산운용 [칸서스자산운용] 인프라운용본부 채용공고",
       "also_at": []
     },
     {
@@ -1933,72 +2224,6 @@
       "also_at": []
     },
     {
-      "id": "93efe3ed4a3a",
-      "title": "[브이자산운용] 경영기획/PI팀 채용공고",
-      "org": "브이자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43559",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 85,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "브이자산운용 [브이자산운용] 경영기획/PI팀 채용공고",
-      "also_at": []
-    },
-    {
-      "id": "2b85bfd765e0",
-      "title": "[흥국자산운용] 원화채권운용(LDI운용본부) 채용공고",
-      "org": "흥국자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43560",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-15",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 85,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "흥국자산운용 [흥국자산운용] 원화채권운용(LDI운용본부) 채용공고",
-      "also_at": []
-    },
-    {
       "id": "8bad7ec9d8ff",
       "title": "[미래에셋증권] 리서치센터 사무보조 AS(아르바이트) 채용",
       "org": "미래에셋증권",
@@ -2029,72 +2254,6 @@
       "location": null,
       "state": null,
       "benefit": "미래에셋증권 [미래에셋증권] 리서치센터 사무보조 AS(아르바이트) 채용",
-      "also_at": []
-    },
-    {
-      "id": "7bc8c220f02e",
-      "title": "[IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
-      "org": "IBK투자증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43564",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-15",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 85,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "IBK투자증권 [IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
-      "also_at": []
-    },
-    {
-      "id": "8aef91cbf1f2",
-      "title": "[IBK투자증권] IBKS Family Office 영업직(패밀리오피스 영업) 채용 공고 (상시)",
-      "org": "IBK투자증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43565",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-15",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 85,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "IBK투자증권 [IBK투자증권] IBKS Family Office 영업직(패밀리오피스 영업) 채용 공고 (상시)",
       "also_at": []
     },
     {
@@ -2164,39 +2323,6 @@
       "also_at": []
     },
     {
-      "id": "5f458f70d94d",
-      "title": "[현대차증권] 퇴직연금 제도 컨설팅 및 마케팅 담당자(경력) 채용",
-      "org": "현대차증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43568",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-15",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 85,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "현대차증권 [현대차증권] 퇴직연금 제도 컨설팅 및 마케팅 담당자(경력) 채용",
-      "also_at": []
-    },
-    {
       "id": "65bf60db7ce8",
       "title": "[IBK투자증권] 디지털개발부(투자정보 프로그램 / MTS 개발) 채용 공고",
       "org": "IBK투자증권",
@@ -2227,39 +2353,6 @@
       "location": null,
       "state": null,
       "benefit": "IBK투자증권 [IBK투자증권] 디지털개발부(투자정보 프로그램 / MTS 개발) 채용 공고",
-      "also_at": []
-    },
-    {
-      "id": "71316d18999c",
-      "title": "[IBK투자증권] 디지털혁신부(MTS서비스 및 UI/UX 설계·운영) 채용 공고",
-      "org": "IBK투자증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43571",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-15",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 85,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "IBK투자증권 [IBK투자증권] 디지털혁신부(MTS서비스 및 UI/UX 설계·운영) 채용 공고",
       "also_at": []
     },
     {
@@ -2362,6 +2455,39 @@
       "also_at": []
     },
     {
+      "id": "8961c4553bcb",
+      "title": "[넥스트증권] Consumer Protection Manager (FDS/전기통신금융사기)",
+      "org": "넥스트증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43594",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-16",
+      "deadline": null,
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 85,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "넥스트증권 [넥스트증권] Consumer Protection Manager (FDS/전기통신금융사기)",
+      "also_at": []
+    },
+    {
       "id": "d35c7aa26ad0",
       "title": "[토마토투자자문] 자산운용본부 주식운용팀 경력(10년~) 채용",
       "org": "토마토투자자문",
@@ -2374,7 +2500,7 @@
       "dongguk_only": false,
       "requires_card": false,
       "posted": "2026-12-17",
-      "deadline": null,
+      "deadline": "2027-02-15",
       "event_date": null,
       "source_id": "kofia-recruit",
       "university": null,
@@ -2392,39 +2518,6 @@
       "location": null,
       "state": null,
       "benefit": "토마토투자자문 [토마토투자자문] 자산운용본부 주식운용팀 경력(10년~) 채용",
-      "also_at": []
-    },
-    {
-      "id": "ccd9b111d7bf",
-      "title": "[신한자산운용] 부동산구조화투자본부 전략대체투자팀 채용(사원~대리급)",
-      "org": "신한자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43606",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-17",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 85,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "신한자산운용 [신한자산운용] 부동산구조화투자본부 전략대체투자팀 채용(사원~대리급)",
       "also_at": []
     },
     {
@@ -3668,7 +3761,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "204 2027년 한국학중앙연구원 장서각 보존처리 청년인턴 공개채용 공고 한국학중앙연구원 경기 청년인턴(체험형) 2026.12.24 27.01.11 D-17 진행중",
+      "benefit": "204 2027년 한국학중앙연구원 장서각 보존처리 청년인턴 공개채용 공고 한국학중앙연구원 경기 청년인턴(체험형) 2026.12.24 27.01.11 D-16 진행중",
       "also_at": []
     },
     {
@@ -3701,7 +3794,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "200 2027년 한국토지주택공사(LH) 체험형 청년인턴 신규채용 공고 한국토지주택공사 서울 외 15 청년인턴(체험형) 2026.12.23 27.01.06 D-12 진행중",
+      "benefit": "200 2027년 한국토지주택공사(LH) 체험형 청년인턴 신규채용 공고 한국토지주택공사 서울 외 15 청년인턴(체험형) 2026.12.23 27.01.06 D-11 진행중",
       "also_at": []
     },
     {
@@ -3767,7 +3860,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "203 [한국장애인고용공단 광주지역본부·전북지사] 2027년 기간제 근로자(체험형 청년인턴) 채용 한국장애인고용공단 전북 외 1 비정규직 외 1 2026.12.23 27.01.05 D-11 진행중",
+      "benefit": "203 [한국장애인고용공단 광주지역본부·전북지사] 2027년 기간제 근로자(체험형 청년인턴) 채용 한국장애인고용공단 전북 외 1 비정규직 외 1 2026.12.23 27.01.05 D-10 진행중",
       "also_at": []
     },
     {
@@ -3800,7 +3893,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "205 청년인턴(체험형_전산지원) 공개채용 모집 공고 부산대학교병원 경남 청년인턴(체험형) 2026.12.24 27.01.07 D-13 진행중",
+      "benefit": "205 청년인턴(체험형_전산지원) 공개채용 모집 공고 부산대학교병원 경남 청년인턴(체험형) 2026.12.24 27.01.07 D-12 진행중",
       "also_at": [
         "https://job.alio.go.kr/recruitview.do?idx=308339"
       ]
@@ -3835,7 +3928,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "207 2027년도 한국학중앙연구원 연구처 청년인턴 채용 공고 한국학중앙연구원 경기 청년인턴(체험형) 2026.12.24 27.01.08 D-14 진행중",
+      "benefit": "207 2027년도 한국학중앙연구원 연구처 청년인턴 채용 공고 한국학중앙연구원 경기 청년인턴(체험형) 2026.12.24 27.01.08 D-13 진행중",
       "also_at": []
     },
     {
@@ -4165,7 +4258,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1119 [119회 매경TEST] 접수 안내(12. 7.~12. 28.) 2026.12.01 6559",
+      "benefit": "1119 [119회 매경TEST] 접수 안내(12. 7.~12. 28.) 2026.12.01 6694",
       "also_at": []
     },
     {
@@ -4364,72 +4457,6 @@
       "location": null,
       "state": null,
       "benefit": "코리아에셋투자증권 [코리아에셋투자증권] IT지원팀 사원모집",
-      "also_at": []
-    },
-    {
-      "id": "8961c4553bcb",
-      "title": "[넥스트증권] Consumer Protection Manager (FDS/전기통신금융사기)",
-      "org": "넥스트증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43594",
-      "section": "finance",
-      "category": "현장·기술직",
-      "subcategory": "설비·전기",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-16",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 77,
-      "keywords": [
-        "증권업",
-        "현장·기술직"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "넥스트증권 [넥스트증권] Consumer Protection Manager (FDS/전기통신금융사기)",
-      "also_at": []
-    },
-    {
-      "id": "ec9ca98a9e42",
-      "title": "[프랭클린템플턴투자자문] Analyst, Capital Formation",
-      "org": "프랭클린템플턴투자자문",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43605",
-      "section": "finance",
-      "category": "창업·VC",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-17",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 77,
-      "keywords": [
-        "증권업",
-        "창업·VC"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "프랭클린템플턴투자자문 [프랭클린템플턴투자자문] Analyst, Capital Formation",
       "also_at": []
     },
     {
@@ -4965,7 +4992,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "659 채용 [채용] BGF리테일 2027년 동계 채용연계형 인턴 모집 2026-12-03 2026-12-03 153",
+      "benefit": "659 채용 [채용] BGF리테일 2027년 동계 채용연계형 인턴 모집 2026-12-03 2026-12-03 156",
       "also_at": []
     },
     {
@@ -5614,7 +5641,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "666 채용 [채용] [JTI코리아] 2027년 상반기 JTI Korea Traineeship 모집 (~1/4) 2026-12-23 2026-12-23 43",
+      "benefit": "666 채용 [채용] [JTI코리아] 2027년 상반기 JTI Korea Traineeship 모집 (~1/4) 2026-12-23 2026-12-23 52",
       "also_at": []
     },
     {
@@ -5723,7 +5750,7 @@
     },
     {
       "id": "9b5c22ddfca5",
-      "title": "글로벌 D-3 마감일자 2026-12-28 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 창업진흥원 조회 44,548",
+      "title": "글로벌 D-3 마감일자 2026-12-28 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 창업진흥원 조회 45,289",
       "org": "K-Startup",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887",
       "section": "campus",
@@ -5751,7 +5778,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "글로벌 D-3 마감일자 2026-12-28 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 창업진흥원 조회 44,548",
+      "benefit": "글로벌 D-3 마감일자 2026-12-28 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 창업진흥원 조회 45,289",
       "also_at": []
     },
     {
@@ -5784,7 +5811,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "민간 멘토링ㆍ컨설팅ㆍ교육 D-3 중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집 중앙대학교 지역연계 창업역량 강화 프로그램 주식회사 킹고스프링 등록일자 2026-12-18 시작일자 2026-12-15 마감일자 2026-12-28 조회 14,736 스크랩",
+      "benefit": "민간 멘토링ㆍ컨설팅ㆍ교육 D-3 중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집 중앙대학교 지역연계 창업역량 강화 프로그램 주식회사 킹고스프링 등록일자 2026-12-18 시작일자 2026-12-15 마감일자 2026-12-28 조회 15,622 스크랩",
       "also_at": []
     },
     {
@@ -5883,7 +5910,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공공 사업화 D-19 광주청년창업지원센터 입주스타트업(21기) 모집 공고 새로운게시글 맞춤형 예비창업가 발굴·육성 (재)광주테크노파크 등록일자 2026-12-23 시작일자 2026-12-24 마감일자 2027-01-13 조회 3,683 스크랩",
+      "benefit": "공공 사업화 D-19 광주청년창업지원센터 입주스타트업(21기) 모집 공고 새로운게시글 맞춤형 예비창업가 발굴·육성 (재)광주테크노파크 등록일자 2026-12-23 시작일자 2026-12-24 마감일자 2027-01-13 조회 4,524 스크랩",
       "also_at": []
     },
     {
@@ -5986,6 +6013,39 @@
       "also_at": []
     },
     {
+      "id": "b6dc026649d4",
+      "title": "[유리자산운용]채용공고 - 주식운용본부(경력직)",
+      "org": "유리자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43542",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-27",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 67,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "유리자산운용 [유리자산운용]채용공고 - 주식운용본부(경력직)",
+      "also_at": []
+    },
+    {
       "id": "d0bb0679ef71",
       "title": "[한국투자신탁운용]상품개발부 경력직원 채용공고(~12/27)",
       "org": "한국투자신탁운용",
@@ -6016,6 +6076,237 @@
       "location": null,
       "state": null,
       "benefit": "한국투자신탁운용 [한국투자신탁운용]상품개발부 경력직원 채용공고(~12/27)",
+      "also_at": []
+    },
+    {
+      "id": "04980febbe4b",
+      "title": "[신한은행] 개인정보보호/컴플라이언스 경력직 채용",
+      "org": "신한은행",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43545",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-28",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 67,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "신한은행 [신한은행] 개인정보보호/컴플라이언스 경력직 채용",
+      "also_at": []
+    },
+    {
+      "id": "6f5f637b57c9",
+      "title": "[신한은행] 취약점 진단/모의해킹 경력직 채용",
+      "org": "신한은행",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43546",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-28",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 67,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "신한은행 [신한은행] 취약점 진단/모의해킹 경력직 채용",
+      "also_at": []
+    },
+    {
+      "id": "5db405c28a37",
+      "title": "[신한은행] 보안 위협분석/침해사고대응 경력직 채용",
+      "org": "신한은행",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43547",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-28",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 67,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "신한은행 [신한은행] 보안 위협분석/침해사고대응 경력직 채용",
+      "also_at": []
+    },
+    {
+      "id": "7433c81ada4b",
+      "title": "[신한은행] 보안 인프라 아키텍트 경력직 채용",
+      "org": "신한은행",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43548",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-28",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 67,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "신한은행 [신한은행] 보안 인프라 아키텍트 경력직 채용",
+      "also_at": []
+    },
+    {
+      "id": "f90c61df8508",
+      "title": "[신한은행] 보안 관제 오케스트레이터 경력직 채용",
+      "org": "신한은행",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43549",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-28",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 67,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "신한은행 [신한은행] 보안 관제 오케스트레이터 경력직 채용",
+      "also_at": []
+    },
+    {
+      "id": "bf89a3bd6603",
+      "title": "[신한은행] AI 보안(AX Security) 경력직 채용",
+      "org": "신한은행",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43550",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-28",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 67,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "신한은행 [신한은행] AI 보안(AX Security) 경력직 채용",
+      "also_at": []
+    },
+    {
+      "id": "82532e6fc0ee",
+      "title": "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
+      "org": "한화투자증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43577",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-15",
+      "deadline": "2026-12-28",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 67,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "한화투자증권 [한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
       "also_at": []
     },
     {
@@ -6082,6 +6373,72 @@
       "location": null,
       "state": null,
       "benefit": "삼성자산운용 [삼성자산운용] 투자풀사업본부 투자풀오퍼레이션 경력 채용 안내 (~12/27)",
+      "also_at": []
+    },
+    {
+      "id": "5d02cc38474a",
+      "title": "[유진투자선물] IT부문 신입/경력 채용",
+      "org": "유진투자선물",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43587",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "신입",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-16",
+      "deadline": "2027-01-10",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 67,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "유진투자선물 [유진투자선물] IT부문 신입/경력 채용",
+      "also_at": []
+    },
+    {
+      "id": "a0b9b75b1e83",
+      "title": "[하나증권] 투자금융3실 경력직 인재 채용",
+      "org": "하나증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43590",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-16",
+      "deadline": "2026-12-27",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 67,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "하나증권 [하나증권] 투자금융3실 경력직 인재 채용",
       "also_at": []
     },
     {
@@ -6197,7 +6554,7 @@
       "requires_card": false,
       "posted": "2026-12-22",
       "deadline": "2026-12-27",
-      "event_date": "2026-12-03",
+      "event_date": null,
       "source_id": "kofia-recruit",
       "university": null,
       "group": "증권업",
@@ -6345,7 +6702,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 2027년도 자격시험 시행계획 공고 2026.10.19 10911",
+      "benefit": "공지 2027년도 자격시험 시행계획 공고 2026.10.19 11001",
       "also_at": []
     },
     {
@@ -6378,7 +6735,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1121 [118회 매경TEST] 서울지역 고사실 추가 개설 안내 2026.12.11 1705",
+      "benefit": "1121 [118회 매경TEST] 서울지역 고사실 추가 개설 안내 2026.12.11 1766",
       "also_at": []
     },
     {
@@ -6411,7 +6768,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1122 매경플러스 구독 혜택안내 2026.12.18 852",
+      "benefit": "1122 매경플러스 구독 혜택안내 2026.12.18 894",
       "also_at": []
     },
     {
@@ -6560,6 +6917,40 @@
       ]
     },
     {
+      "id": "9646ba7b4e6e",
+      "title": "[전기기능사] 전기기능사실기이론",
+      "org": "고용24 · 뉴엠원격평생교육원",
+      "url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20263001271266&tracseTme=27&crseTracseSe=C0031&trainstCstmrId=500020056877",
+      "section": "trades",
+      "category": "현장·기술직",
+      "subcategory": "설비·전기",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": true,
+      "posted": null,
+      "deadline": null,
+      "event_date": "2026-12-28",
+      "source_id": "work24-training",
+      "university": null,
+      "group": "정부지원",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 65,
+      "keywords": [
+        "정부지원",
+        "현장·기술직",
+        "전기"
+      ],
+      "format": "2026-12-28 ~ 2027-01-22 (27회차)",
+      "cost": "58,320 원",
+      "location": "서울 영등포구",
+      "state": "모집마감",
+      "benefit": "모집마감 훈련기간 2026-12-28 ~ 2027-01-22 (27회차) 총31시간 서울 영등포구 본인부담 58,320 원 근로자원격 원격훈련(인터넷)",
+      "also_at": []
+    },
+    {
       "id": "46d91c7f0fba",
       "title": "[핵집]전기공사(산업)기사 필기",
       "org": "고용24 · 윈스펙원격평생교육원",
@@ -6593,7 +6984,7 @@
       "benefit": "모집마감 훈련기간 2026-12-25 ~ 2027-02-22 (197회차) 총125시간 서울 강남구 본인부담 167,070 원 근로자원격 원격훈련(인터넷)",
       "also_at": [
         "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20263001407865&tracseTme=108&crseTracseSe=C0031&trainstCstmrId=500034225481",
-        "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20263001410017&tracseTme=232&crseTracseSe=C0031&trainstCstmrId=500020024074"
+        "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20263001410017&tracseTme=231&crseTracseSe=C0031&trainstCstmrId=500020024074"
       ]
     },
     {
@@ -6873,6 +7264,40 @@
       "also_at": []
     },
     {
+      "id": "ee27c0282531",
+      "title": "통신설비기능장(이론) 취득향상과정",
+      "org": "고용24 · 신성정보통신학원",
+      "url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000509295&tracseTme=2&crseTracseSe=C0061&trainstCstmrId=500020049189",
+      "section": "trades",
+      "category": "현장·기술직",
+      "subcategory": "설비·전기",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": true,
+      "posted": null,
+      "deadline": null,
+      "event_date": "2026-12-26",
+      "source_id": "work24-training",
+      "university": null,
+      "group": "정부지원",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 65,
+      "keywords": [
+        "정부지원",
+        "현장·기술직",
+        "설비"
+      ],
+      "format": "2026-12-26 ~ 2027-02-21 (2회차)",
+      "cost": "136,370 원",
+      "location": "서울 영등포구",
+      "state": "모집중",
+      "benefit": "모집중 훈련기간 2026-12-26 ~ 2027-02-21 (2회차) 10일, 총45시간 서울 영등포구 본인부담 136,370 원 내일배움카드제(재직자) 구직자도 수강 가능!",
+      "also_at": []
+    },
+    {
       "id": "91d788ace4d8",
       "title": "통신설비기능장 필기 과정",
       "org": "고용24 · 대방전기통신학원",
@@ -6897,7 +7322,7 @@
       "keywords": [
         "정부지원",
         "현장·기술직",
-        "전기"
+        "설비"
       ],
       "format": "2026-12-26 ~ 2027-02-20 (3회차)",
       "cost": "289,280 원",
@@ -7072,7 +7497,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "665 홍보 [홍보] 2027 뉴니콘스 크리에이터(기자단) 모집 (우선 선발 중, ~12/31) 2026-12-23 2026-12-23 106",
+      "benefit": "665 홍보 [홍보] 2027 뉴니콘스 크리에이터(기자단) 모집 (우선 선발 중, ~12/31) 2026-12-23 2026-12-23 135",
       "also_at": []
     },
     {
@@ -7310,7 +7735,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "29 2026학년도 동계방학 운영 안내 학과관리자 2026-12-17 432",
+      "benefit": "29 2026학년도 동계방학 운영 안내 학과관리자 2026-12-17 447",
       "also_at": []
     },
     {
@@ -7482,7 +7907,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "496 2027년 웰투시드림재단 청년창업지원사업(7기) 모집 공고 안내 (대학생·유학생 대상) 22 2026.12.24",
+      "benefit": "496 2027년 웰투시드림재단 청년창업지원사업(7기) 모집 공고 안내 (대학생·유학생 대상) 46 2026.12.24",
       "also_at": []
     },
     {
@@ -7521,7 +7946,7 @@
     },
     {
       "id": "be9972c6b606",
-      "title": "사업화 D-6 마감일자 2026-12-31 2026년 중앙부처 및 지자체 창업지원사업 통합공고 2026년 중앙부처 및 지자체 창업지원사업 통합공고 창업진흥원 조회 382,841",
+      "title": "사업화 D-6 마감일자 2026-12-31 2026년 중앙부처 및 지자체 창업지원사업 통합공고 2026년 중앙부처 및 지자체 창업지원사업 통합공고 창업진흥원 조회 383,478",
       "org": "K-Startup",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175783",
       "section": "campus",
@@ -7549,12 +7974,12 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "사업화 D-6 마감일자 2026-12-31 2026년 중앙부처 및 지자체 창업지원사업 통합공고 2026년 중앙부처 및 지자체 창업지원사업 통합공고 창업진흥원 조회 382,841",
+      "benefit": "사업화 D-6 마감일자 2026-12-31 2026년 중앙부처 및 지자체 창업지원사업 통합공고 2026년 중앙부처 및 지자체 창업지원사업 통합공고 창업진흥원 조회 383,478",
       "also_at": []
     },
     {
       "id": "4178a8749bb9",
-      "title": "사업화 D-6 마감일자 2026-12-31 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 창업진흥원 조회 271,702",
+      "title": "사업화 D-6 마감일자 2026-12-31 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 창업진흥원 조회 272,437",
       "org": "K-Startup",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176076",
       "section": "campus",
@@ -7582,7 +8007,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "사업화 D-6 마감일자 2026-12-31 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 창업진흥원 조회 271,702",
+      "benefit": "사업화 D-6 마감일자 2026-12-31 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 창업진흥원 조회 272,437",
       "also_at": []
     },
     {
@@ -7950,7 +8375,7 @@
     },
     {
       "id": "4370a6a67653",
-      "title": "사업화 D-4 마감일자 2026-12-29 「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 25,722",
+      "title": "사업화 D-4 마감일자 2026-12-29 「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 26,615",
       "org": "K-Startup",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
       "section": "campus",
@@ -7978,7 +8403,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "사업화 D-4 마감일자 2026-12-29 「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 25,722",
+      "benefit": "사업화 D-4 마감일자 2026-12-29 「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 26,615",
       "also_at": []
     },
     {
@@ -8011,7 +8436,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공공 시설ㆍ공간ㆍ보육 D-6 2027년 창원시 1인창조기업지원센터 입주기업 모집 공고 2027년 창원시 1인 창조기업 지원센터 운영 신규 입주자 모집 (재)창원산업진흥원 등록일자 2026-12-18 시작일자 2026-12-15 마감일자 2026-12-31 조회 11,949 스크랩",
+      "benefit": "공공 시설ㆍ공간ㆍ보육 D-6 2027년 창원시 1인창조기업지원센터 입주기업 모집 공고 2027년 창원시 1인 창조기업 지원센터 운영 신규 입주자 모집 (재)창원산업진흥원 등록일자 2026-12-18 시작일자 2026-12-15 마감일자 2026-12-31 조회 12,612 스크랩",
       "also_at": []
     },
     {
@@ -8110,7 +8535,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "지자체 창업교육 D-24 2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고 새로운게시글 2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고 서대문구청 청년정책과 등록일자 2026-12-23 시작일자 2026-12-23 마감일자 2027-01-18 조회 4,333 스크랩",
+      "benefit": "지자체 창업교육 D-24 2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고 새로운게시글 2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고 서대문구청 청년정책과 등록일자 2026-12-23 시작일자 2026-12-23 마감일자 2027-01-18 조회 5,295 스크랩",
       "also_at": []
     },
     {
@@ -8815,7 +9240,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공공 사업화 D-20 2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고 새로운게시글 모두의 창업 프로젝트 창업진흥원 등록일자 2026-12-24 시작일자 2026-12-17 마감일자 2027-01-14 조회 941 스크랩",
+      "benefit": "공공 사업화 D-20 2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고 새로운게시글 모두의 창업 프로젝트 창업진흥원 등록일자 2026-12-24 시작일자 2026-12-17 마감일자 2027-01-14 조회 4,728 스크랩",
       "also_at": []
     },
     {
@@ -9119,6 +9544,140 @@
       "also_at": []
     },
     {
+      "id": "7ffdb7ca1313",
+      "title": "[브이자산운용] 운용지원팀(경력직) 채용공고",
+      "org": "브이자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43557",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-31",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 63,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "브이자산운용 [브이자산운용] 운용지원팀(경력직) 채용공고",
+      "also_at": []
+    },
+    {
+      "id": "638d136d0b6d",
+      "title": "[브이자산운용] 상품마케팅팀(경력직) 채용공고",
+      "org": "브이자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43558",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-14",
+      "deadline": "2026-12-31",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 63,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "브이자산운용 [브이자산운용] 상품마케팅팀(경력직) 채용공고",
+      "also_at": []
+    },
+    {
+      "id": "98111d09c960",
+      "title": "[IBK투자증권] PB 경력직 채용공고(상시)",
+      "org": "IBK투자증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43563",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-15",
+      "deadline": "2026-12-31",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 63,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "IBK투자증권 [IBK투자증권] PB 경력직 채용공고(상시)",
+      "also_at": [
+        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43661"
+      ]
+    },
+    {
+      "id": "99030e6ba3df",
+      "title": "[HDC자산운용] 국내투자부문 주식운용 경력직 모집",
+      "org": "에이치디씨자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43576",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-15",
+      "deadline": "2026-12-31",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 63,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "에이치디씨자산운용 [HDC자산운용] 국내투자부문 주식운용 경력직 모집",
+      "also_at": []
+    },
+    {
       "id": "b85fd54bff2a",
       "title": "[현대차증권] 자금세탁방지(AML) 팀장급(경력) 채용 (~12/29)",
       "org": "현대차증권",
@@ -9152,39 +9711,6 @@
       "also_at": []
     },
     {
-      "id": "5d02cc38474a",
-      "title": "[유진투자선물] IT부문 신입/경력 채용",
-      "org": "유진투자선물",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43587",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "신입",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-16",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 63,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "유진투자선물 [유진투자선물] IT부문 신입/경력 채용",
-      "also_at": []
-    },
-    {
       "id": "8d2925de0aae",
       "title": "[두나무투자일임] IT운용 전문인력 과장급 경력직 채용(~12/31)",
       "org": "두나무투자일임",
@@ -9215,6 +9741,39 @@
       "location": null,
       "state": null,
       "benefit": "두나무투자일임 [두나무투자일임] IT운용 전문인력 과장급 경력직 채용(~12/31)",
+      "also_at": []
+    },
+    {
+      "id": "03a26d4fb67a",
+      "title": "[에이비피자산운용] 준법감시인 경력직 채용 (~채용 시까지)",
+      "org": "에이비피자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43592",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-16",
+      "deadline": "2026-12-31",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 63,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "에이비피자산운용 [에이비피자산운용] 준법감시인 경력직 채용 (~채용 시까지)",
       "also_at": []
     },
     {
@@ -9383,6 +9942,72 @@
       "also_at": []
     },
     {
+      "id": "40346ccc7f16",
+      "title": "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
+      "org": "한화투자증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43609",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-17",
+      "deadline": "2026-12-30",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 63,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "한화투자증권 [한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
+      "also_at": []
+    },
+    {
+      "id": "b84f8429979a",
+      "title": "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
+      "org": "한화투자증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43610",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-17",
+      "deadline": "2026-12-30",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 63,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "한화투자증권 [한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
+      "also_at": []
+    },
+    {
       "id": "610124e26aa5",
       "title": "[신한자산운용] 인프라운용본부 국내SOC투자팀 채용(과장급)",
       "org": "신한자산운용",
@@ -9429,7 +10054,7 @@
       "requires_card": false,
       "posted": "2026-12-18",
       "deadline": "2026-12-31",
-      "event_date": "2026-12-18",
+      "event_date": null,
       "source_id": "kofia-recruit",
       "university": null,
       "group": "증권업",
@@ -9515,39 +10140,6 @@
       "also_at": []
     },
     {
-      "id": "565743d746ca",
-      "title": "[IBK투자증권] PB 경력직 채용공고(상시)",
-      "org": "IBK투자증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43661",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-23",
-      "deadline": "2026-12-31",
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 63,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "IBK투자증권 [IBK투자증권] PB 경력직 채용공고(상시)",
-      "also_at": []
-    },
-    {
       "id": "71e586d77c2b",
       "title": "[BNK투자증권] 대표이사 비서 경력직원 채용 (~12/31)",
       "org": "비엔케이투자증권",
@@ -9625,7 +10217,7 @@
       "eligibility_reason": "…intelligence 분야에 관심 있는 학생은 누구나 참여할 수 있는 행사입니다 카카오톡으로…",
       "dongguk_only": false,
       "requires_card": false,
-      "posted": "2027-01-08",
+      "posted": "2026-12-28",
       "deadline": "2026-12-31",
       "event_date": "2027-01-06",
       "source_id": "snu-events",
@@ -9644,7 +10236,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. 2027.01.08.(금) 《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [비교문학]서울대 비교",
+      "benefit": "예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 2026.12.28.(월) 예술의 전당 「크리스토프 에센바흐 & KBS교",
       "also_at": []
     },
     {
@@ -10089,6 +10681,7 @@
       "benefit": "모집중 훈련기간 2027-01-30 ~ 2027-03-07 (7회차) 10일, 총60시간 서울 영등포구 본인부담 459,840 원 내일배움카드제(재직자) 구직자도 수강 가능!",
       "also_at": [
         "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000505926&tracseTme=10&crseTracseSe=C0061&trainstCstmrId=500020019030",
+        "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000505928&tracseTme=12&crseTracseSe=C0061&trainstCstmrId=500020019030",
         "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20260000569751&tracseTme=1&crseTracseSe=C0061&trainstCstmrId=500020019030"
       ]
     },
@@ -10945,7 +11538,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2027 제6회 전국 장애 비장애 대학(원)생 창업경진대회( ~1/10까지 모집) 277 2026.12.22",
+      "benefit": "2027 제6회 전국 장애 비장애 대학(원)생 창업경진대회( ~1/10까지 모집) 330 2026.12.22",
       "also_at": []
     },
     {
@@ -11015,7 +11608,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3799 공통 [모집][삼성생명] 2027 겨울 삼성생명 스페셜 금융아카데미 모집 D-6 NEW 2026.12.22 ~ 2026.12.31 조회수 357 2026.12.22 진행중 357 2026.12.22",
+      "benefit": "3799 공통 [모집][삼성생명] 2027 겨울 삼성생명 스페셜 금융아카데미 모집 D-5 NEW 2026.12.22 ~ 2026.12.31 조회수 384 2026.12.22 진행중 384 2026.12.22",
       "also_at": []
     },
     {
@@ -11048,7 +11641,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "민간 시설ㆍ공간ㆍ보육 D-9 2027년 서귀포시 스타트업타운(STARTUPTOWN) 입주기업 3기 모집 ( ~ 01/03 까지) 스타트업타운 공고 제 4호 (27년도) 넥스트챌린지 등록일자 2026-12-21 시작일자 2026-12-18 마감일자 2027-01-03 조회 6,460 스크",
+      "benefit": "민간 시설ㆍ공간ㆍ보육 D-9 2027년 서귀포시 스타트업타운(STARTUPTOWN) 입주기업 3기 모집 ( ~ 01/03 까지) 스타트업타운 공고 제 4호 (27년도) 넥스트챌린지 등록일자 2026-12-21 시작일자 2026-12-18 마감일자 2027-01-03 조회 7,084 스크",
       "also_at": []
     },
     {
@@ -11082,7 +11675,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [인권센터] 2026학년도 학부생 대상 인권실태조사 참여 안내(~12. 31.) 총관리자 2026.11.25 386 0",
+      "benefit": "일반공지 [인권센터] 2026학년도 학부생 대상 인권실태조사 참여 안내(~12. 31.) 총관리자 2026.11.25 397 0",
       "also_at": []
     },
     {
@@ -11097,7 +11690,7 @@
       "eligibility_reason": "…역량 강화를 위한 프로그램을 운영합니다. 관심 있는 분들의 많은 참여 바랍니다. 질병 등 불가피한…",
       "dongguk_only": false,
       "requires_card": false,
-      "posted": "2027-01-08",
+      "posted": "2026-12-28",
       "deadline": "2026-12-30",
       "event_date": null,
       "source_id": "snu-events",
@@ -11116,7 +11709,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. 2027.01.08.(금) 《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [비교문학]서울대 비교",
+      "benefit": "예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 2026.12.28.(월) 예술의 전당 「크리스토프 에센바흐 & KBS교",
       "also_at": []
     },
     {
@@ -13015,7 +13608,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "360 기타 동국대학교 영어영문학부, 창설 80주년 기념식 성료 학과 관리자 2026-12-09 1062",
+      "benefit": "360 기타 동국대학교 영어영문학부, 창설 80주년 기념식 성료 학과 관리자 2026-12-09 1087",
       "also_at": []
     },
     {
@@ -15336,7 +15929,7 @@
     },
     {
       "id": "674fdcc3acc6",
-      "title": "행사ㆍ네트워크 D-13 마감일자 2027-01-07 2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고 글로벌스타트업페스티벌(컴업) 창업진흥원 조회 39,236",
+      "title": "행사ㆍ네트워크 D-13 마감일자 2027-01-07 2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고 글로벌스타트업페스티벌(컴업) 창업진흥원 조회 40,034",
       "org": "K-Startup",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999",
       "section": "campus",
@@ -15364,7 +15957,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "행사ㆍ네트워크 D-13 마감일자 2027-01-07 2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고 글로벌스타트업페스티벌(컴업) 창업진흥원 조회 39,236",
+      "benefit": "행사ㆍ네트워크 D-13 마감일자 2027-01-07 2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고 글로벌스타트업페스티벌(컴업) 창업진흥원 조회 40,034",
       "also_at": []
     },
     {
@@ -15402,7 +15995,7 @@
     },
     {
       "id": "ae2200b2a85c",
-      "title": "사업화 D-19 마감일자 2027-01-13 2027년 제조 창업 활성화 지원사업 주관기관 모집 공고 2027년 제조 창업 활성화 지원사업 주관기관 모집 공고 창업진흥원 조회 11,499",
+      "title": "사업화 D-19 마감일자 2027-01-13 2027년 제조 창업 활성화 지원사업 주관기관 모집 공고 2027년 제조 창업 활성화 지원사업 주관기관 모집 공고 창업진흥원 조회 12,470",
       "org": "K-Startup",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180018",
       "section": "campus",
@@ -15430,7 +16023,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "사업화 D-19 마감일자 2027-01-13 2027년 제조 창업 활성화 지원사업 주관기관 모집 공고 2027년 제조 창업 활성화 지원사업 주관기관 모집 공고 창업진흥원 조회 11,499",
+      "benefit": "사업화 D-19 마감일자 2027-01-13 2027년 제조 창업 활성화 지원사업 주관기관 모집 공고 2027년 제조 창업 활성화 지원사업 주관기관 모집 공고 창업진흥원 조회 12,470",
       "also_at": []
     },
     {
@@ -16066,7 +16659,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3885 [추천채용/공통][강소기업] 페어몬트 앰버서더 서울 임원실 비서, 객실부 신입 채용 첨부파일 3885 진로취업지원센터 2026.12.04 771 진로취업지원센터 2026.12.04 771",
+      "benefit": "3885 [추천채용/공통][강소기업] 페어몬트 앰버서더 서울 임원실 비서, 객실부 신입 채용 첨부파일 3885 진로취업지원센터 2026.12.04 785 진로취업지원센터 2026.12.04 785",
       "also_at": []
     },
     {
@@ -16471,7 +17064,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "5682 DEEPX NPU Physical AI Challenge 2027 참가자 모집 본 신청 안내 (2026.12.28.~2027. 시스템반도체교육단 2026.12.09 3243 0",
+      "benefit": "5682 DEEPX NPU Physical AI Challenge 2027 참가자 모집 본 신청 안내 (2026.12.28.~2027. 시스템반도체교육단 2026.12.09 3315 0",
       "also_at": []
     },
     {
@@ -16805,6 +17398,39 @@
       "also_at": []
     },
     {
+      "id": "845c5cddbcaf",
+      "title": "[대신자산신탁] 기술지원부 경력직 직원 채용",
+      "org": "대신자산신탁",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43573",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-15",
+      "deadline": "2026-12-27",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 59,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "대신자산신탁 [대신자산신탁] 기술지원부 경력직 직원 채용",
+      "also_at": []
+    },
+    {
       "id": "ef8e022be67d",
       "title": "[마스턴투자운용] 경력사원 수시채용(국내투자/팀장, ~1/3)",
       "org": "마스턴투자운용",
@@ -16835,6 +17461,72 @@
       "location": null,
       "state": null,
       "benefit": "마스턴투자운용 [마스턴투자운용] 경력사원 수시채용(국내투자/팀장, ~1/3)",
+      "also_at": []
+    },
+    {
+      "id": "4c12e7cba637",
+      "title": "[캡스톤자산운용] 글로벌투자2본부 경력직 채용공고",
+      "org": "캡스톤자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43602",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-17",
+      "deadline": "2027-01-13",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 59,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "캡스톤자산운용 [캡스톤자산운용] 글로벌투자2본부 경력직 채용공고",
+      "also_at": []
+    },
+    {
+      "id": "458f6f4dcacc",
+      "title": "[신한자산운용] 인프라운용본부 에너지인프라투자실 채용(사원~부장급)",
+      "org": "신한자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43608",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-17",
+      "deadline": "2027-01-08",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 59,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "신한자산운용 [신한자산운용] 인프라운용본부 에너지인프라투자실 채용(사원~부장급)",
       "also_at": []
     },
     {
@@ -17870,7 +18562,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "287 2026년 상반기 수의계약 체결 현황 고려대안암동캠퍼스타운 05-15 841",
+      "benefit": "287 2026년 상반기 수의계약 체결 현황 고려대안암동캠퍼스타운 05-15 845",
       "also_at": [
         "https://www.campustown.or.kr/bbs/board.php?bo_table=notice&wr_id=675"
       ]
@@ -17906,7 +18598,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "290 (English) KU GLOBAL STARTLINK “Global Startup Team Discovery… 고려대안암동캠퍼스타운 05-20 901",
+      "benefit": "290 (English) KU GLOBAL STARTLINK “Global Startup Team Discovery… 고려대안암동캠퍼스타운 05-20 905",
       "also_at": []
     },
     {
@@ -17940,7 +18632,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 KU GLOBAL STARTLINK 「글로벌 창업팀 발굴 · 육성 프로그램」 입주형 창업팀 최종 선정 안내 고려대안암동캠퍼스타운 06-16 937",
+      "benefit": "공지 KU GLOBAL STARTLINK 「글로벌 창업팀 발굴 · 육성 프로그램」 입주형 창업팀 최종 선정 안내 고려대안암동캠퍼스타운 06-16 946",
       "also_at": []
     },
     {
@@ -17974,7 +18666,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [2027년 KDT사업] 바이오의약품 핵심소재 실무 부트캠프 1기 훈련생 모집 공고 (국비지원) 총관리자 2026.12.18 495 1",
+      "benefit": "일반공지 [2027년 KDT사업] 바이오의약품 핵심소재 실무 부트캠프 1기 훈련생 모집 공고 (국비지원) 총관리자 2026.12.18 516 1",
       "also_at": []
     },
     {
@@ -18023,7 +18715,7 @@
       "eligibility_reason": "…컬로퀴엄이 진행되며, 관심 있으신 분들은 누구나 참석 가능하니 많은 관심 부탁드립니다.…",
       "dongguk_only": false,
       "requires_card": false,
-      "posted": "2027-01-08",
+      "posted": "2026-12-28",
       "deadline": "2027-01-15",
       "event_date": null,
       "source_id": "snu-events",
@@ -18042,7 +18734,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. 2027.01.08.(금) 《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [비교문학]서울대 비교",
+      "benefit": "예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 2026.12.28.(월) 예술의 전당 「크리스토프 에센바흐 & KBS교",
       "also_at": []
     },
     {
@@ -18409,7 +19101,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "131 [경제학과] 경제학 방법론 특강 개최 및 참가 신청 안내 학과 관리자 2026-12-14 364",
+      "benefit": "131 [경제학과] 경제학 방법론 특강 개최 및 참가 신청 안내 학과 관리자 2026-12-14 379",
       "also_at": []
     },
     {
@@ -18443,7 +19135,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 교내 주요 정보시스템 다중인증(MFA) 적용 확대 추진 관리자 2026-12-21 160 공지 [서울앵커 평생교육고도화] 피지컬AI 시민학교 참여자 모집(~11/11) 관리자 2026-11-02 546 공지 'AI로 나의 경험을 전자책으로' 수강생 모집 안내(~10/29) 관리자 ",
+      "benefit": "공지 교내 주요 정보시스템 다중인증(MFA) 적용 확대 추진 관리자 2026-12-21 167 공지 [서울앵커 평생교육고도화] 피지컬AI 시민학교 참여자 모집(~11/11) 관리자 2026-11-02 549 공지 'AI로 나의 경험을 전자책으로' 수강생 모집 안내(~10/29) 관리자 ",
       "also_at": []
     },
     {
@@ -18851,7 +19543,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "497 학생 창업자 사업자등록 0원 신청·사업장 주소 안내 – 코워크시티 18 2026.12.24",
+      "benefit": "497 학생 창업자 사업자등록 0원 신청·사업장 주소 안내 – 코워크시티 29 2026.12.24",
       "also_at": []
     },
     {
@@ -18885,7 +19577,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2027년 1학기 창업실습 / 창업활동실습 신청 안내 (~2027. 1. 3(일) 24:00) 1,147 2026.12.14",
+      "benefit": "2027년 1학기 창업실습 / 창업활동실습 신청 안내 (~2027. 1. 3(일) 24:00) 1,187 2026.12.14",
       "also_at": []
     },
     {
@@ -18987,7 +19679,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1805 입시 2027학년도 전기 대학원 신입생 수시모집 안내 NEW 조회수 2240 2026.12.22 2240 2026.12.22",
+      "benefit": "1805 입시 2027학년도 전기 대학원 신입생 수시모집 안내 NEW 조회수 2384 2026.12.22 2384 2026.12.22",
       "also_at": []
     },
     {
@@ -19055,7 +19747,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3801 공통 [홍보] 한국청소년정책연구원 채용공고 D-13 NEW 2026.12.22 ~ 2027.01.06 17:00 조회수 97 2026.12.22 첨부파일 진행중 97 2026.12.22 첨부파일",
+      "benefit": "3801 공통 [홍보] 한국청소년정책연구원 채용공고 D-12 NEW 2026.12.22 ~ 2027.01.06 17:00 조회수 108 2026.12.22 첨부파일 진행중 108 2026.12.22 첨부파일",
       "also_at": []
     },
     {
@@ -19094,7 +19786,7 @@
     },
     {
       "id": "e479d57c1231",
-      "title": "인력 D-371 마감일자 2027-12-31 [Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa” Announcement on Application for Recommendations for the “Startup Korea Special Visa” 창업진흥원 조회 173,851",
+      "title": "인력 D-371 마감일자 2027-12-31 [Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa” Announcement on Application for Recommendations for the “Startup Korea Special Visa” 창업진흥원 조회 174,334",
       "org": "K-Startup",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=171419",
       "section": "campus",
@@ -19127,7 +19819,7 @@
     },
     {
       "id": "fb5e6bbeb8af",
-      "title": "사업화 D-371 마감일자 2027-12-31 민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 (Announcement on the Call for Applications for Recommendation for Special Naturalization of Outstanding Private-Sector Talent) 민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 창업진흥원 조회 122,061",
+      "title": "사업화 D-371 마감일자 2027-12-31 민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 (Announcement on the Call for Applications for Recommendation for Special Naturalization of Outstanding Private-Sector Talent) 민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 창업진흥원 조회 122,544",
       "org": "K-Startup",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176286",
       "section": "campus",
@@ -19226,7 +19918,7 @@
     },
     {
       "id": "4a866173f6e5",
-      "title": "사업화 D-371 마감일자 2027-12-31 2027년 중앙부처 및 지방정부 창업지원사업 통합공고 새로운게시글 2027년 중앙부처 및 지방정부 창업지원사업 통합공고 창업진흥원 조회 19,651",
+      "title": "사업화 D-371 마감일자 2027-12-31 2027년 중앙부처 및 지방정부 창업지원사업 통합공고 새로운게시글 2027년 중앙부처 및 지방정부 창업지원사업 통합공고 창업진흥원 조회 22,831",
       "org": "K-Startup",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009",
       "section": "campus",
@@ -19254,7 +19946,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "사업화 D-371 마감일자 2027-12-31 2027년 중앙부처 및 지방정부 창업지원사업 통합공고 새로운게시글 2027년 중앙부처 및 지방정부 창업지원사업 통합공고 창업진흥원 조회 19,651",
+      "benefit": "사업화 D-371 마감일자 2027-12-31 2027년 중앙부처 및 지방정부 창업지원사업 통합공고 새로운게시글 2027년 중앙부처 및 지방정부 창업지원사업 통합공고 창업진흥원 조회 22,831",
       "also_at": []
     },
     {
@@ -19287,7 +19979,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "민간 시설ㆍ공간ㆍ보육 D-23 2027년 상반기 광진경제허브센터 신규 입주기업 모집 공고 광진경제허브센터 운영 스테이지나인 등록일자 2026-12-21 시작일자 2026-12-18 마감일자 2027-01-17 조회 9,653 스크랩",
+      "benefit": "민간 시설ㆍ공간ㆍ보육 D-23 2027년 상반기 광진경제허브센터 신규 입주기업 모집 공고 광진경제허브센터 운영 스테이지나인 등록일자 2026-12-21 시작일자 2026-12-18 마감일자 2027-01-17 조회 10,564 스크랩",
       "also_at": []
     },
     {
@@ -19453,7 +20145,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2141 아웃바운드 교환학생 프로그램 확대를 위한 재학생 의견 조사 안내 2141 대외협력과 2026.12.02 64008 대외협력과 2026.12.02 64008",
+      "benefit": "2141 아웃바운드 교환학생 프로그램 확대를 위한 재학생 의견 조사 안내 2141 대외협력과 2026.12.02 64026 대외협력과 2026.12.02 64026",
       "also_at": []
     },
     {
@@ -19487,7 +20179,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 2027 가을학기 아웃바운드 교환학생 모집 공고 (2차) / Notice for 2nd Round of Outbound Exchange Student Program for Fall 2027 첨부파일 공지 대외협력과 2026.12.14 169518 대외협력과 2026.12.14 16",
+      "benefit": "공지 2027 가을학기 아웃바운드 교환학생 모집 공고 (2차) / Notice for 2nd Round of Outbound Exchange Student Program for Fall 2027 첨부파일 공지 대외협력과 2026.12.14 169582 대외협력과 2026.12.14 16",
       "also_at": []
     },
     {
@@ -19792,7 +20484,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "495 '첫선' 제1회 AI 등단전 — 학생·입주기업 참여 안내 18 2026.12.24",
+      "benefit": "495 '첫선' 제1회 AI 등단전 — 학생·입주기업 참여 안내 33 2026.12.24",
       "also_at": []
     },
     {
@@ -21295,237 +21987,6 @@
       "also_at": []
     },
     {
-      "id": "b6dc026649d4",
-      "title": "[유리자산운용]채용공고 - 주식운용본부(경력직)",
-      "org": "유리자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43542",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "유리자산운용 [유리자산운용]채용공고 - 주식운용본부(경력직)",
-      "also_at": []
-    },
-    {
-      "id": "04980febbe4b",
-      "title": "[신한은행] 개인정보보호/컴플라이언스 경력직 채용",
-      "org": "신한은행",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43545",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "신한은행 [신한은행] 개인정보보호/컴플라이언스 경력직 채용",
-      "also_at": []
-    },
-    {
-      "id": "6f5f637b57c9",
-      "title": "[신한은행] 취약점 진단/모의해킹 경력직 채용",
-      "org": "신한은행",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43546",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "신한은행 [신한은행] 취약점 진단/모의해킹 경력직 채용",
-      "also_at": []
-    },
-    {
-      "id": "5db405c28a37",
-      "title": "[신한은행] 보안 위협분석/침해사고대응 경력직 채용",
-      "org": "신한은행",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43547",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "신한은행 [신한은행] 보안 위협분석/침해사고대응 경력직 채용",
-      "also_at": []
-    },
-    {
-      "id": "7433c81ada4b",
-      "title": "[신한은행] 보안 인프라 아키텍트 경력직 채용",
-      "org": "신한은행",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43548",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "신한은행 [신한은행] 보안 인프라 아키텍트 경력직 채용",
-      "also_at": []
-    },
-    {
-      "id": "f90c61df8508",
-      "title": "[신한은행] 보안 관제 오케스트레이터 경력직 채용",
-      "org": "신한은행",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43549",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "신한은행 [신한은행] 보안 관제 오케스트레이터 경력직 채용",
-      "also_at": []
-    },
-    {
-      "id": "bf89a3bd6603",
-      "title": "[신한은행] AI 보안(AX Security) 경력직 채용",
-      "org": "신한은행",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43550",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "신한은행 [신한은행] AI 보안(AX Security) 경력직 채용",
-      "also_at": []
-    },
-    {
       "id": "ba394e327eff",
       "title": "[피앤케이자산운용] 주택매입금융본부 차장, 과장급 채용 공고",
       "org": "피앤케이자산운용",
@@ -21559,72 +22020,6 @@
       "also_at": []
     },
     {
-      "id": "638d136d0b6d",
-      "title": "[브이자산운용] 상품마케팅팀(경력직) 채용공고",
-      "org": "브이자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43558",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-14",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "브이자산운용 [브이자산운용] 상품마케팅팀(경력직) 채용공고",
-      "also_at": []
-    },
-    {
-      "id": "98111d09c960",
-      "title": "[IBK투자증권] PB 경력직 채용공고(상시)",
-      "org": "IBK투자증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43563",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-15",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "IBK투자증권 [IBK투자증권] PB 경력직 채용공고(상시)",
-      "also_at": []
-    },
-    {
       "id": "f1fd74407236",
       "title": "[에임즈자산운용] 대체투자부문 경력직 채용 공고",
       "org": "에임즈자산운용",
@@ -21637,7 +22032,7 @@
       "dongguk_only": false,
       "requires_card": false,
       "posted": "2026-12-15",
-      "deadline": null,
+      "deadline": "2027-01-17",
       "event_date": null,
       "source_id": "kofia-recruit",
       "university": null,
@@ -21655,239 +22050,6 @@
       "location": null,
       "state": null,
       "benefit": "에임즈자산운용 [에임즈자산운용] 대체투자부문 경력직 채용 공고",
-      "also_at": [
-        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43588"
-      ]
-    },
-    {
-      "id": "82532e6fc0ee",
-      "title": "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
-      "org": "한화투자증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43577",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-15",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "한화투자증권 [한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
-      "also_at": []
-    },
-    {
-      "id": "a0b9b75b1e83",
-      "title": "[하나증권] 투자금융3실 경력직 인재 채용",
-      "org": "하나증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43590",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-16",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "하나증권 [하나증권] 투자금융3실 경력직 인재 채용",
-      "also_at": []
-    },
-    {
-      "id": "03a26d4fb67a",
-      "title": "[에이비피자산운용] 준법감시인 경력직 채용 (~채용 시까지)",
-      "org": "에이비피자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43592",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-16",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "에이비피자산운용 [에이비피자산운용] 준법감시인 경력직 채용 (~채용 시까지)",
-      "also_at": []
-    },
-    {
-      "id": "4c12e7cba637",
-      "title": "[캡스톤자산운용] 글로벌투자2본부 경력직 채용공고",
-      "org": "캡스톤자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43602",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-17",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "캡스톤자산운용 [캡스톤자산운용] 글로벌투자2본부 경력직 채용공고",
-      "also_at": []
-    },
-    {
-      "id": "458f6f4dcacc",
-      "title": "[신한자산운용] 인프라운용본부 에너지인프라투자실 채용(사원~부장급)",
-      "org": "신한자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43608",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-17",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "신한자산운용 [신한자산운용] 인프라운용본부 에너지인프라투자실 채용(사원~부장급)",
-      "also_at": []
-    },
-    {
-      "id": "40346ccc7f16",
-      "title": "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
-      "org": "한화투자증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43609",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-17",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "한화투자증권 [한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
-      "also_at": []
-    },
-    {
-      "id": "b84f8429979a",
-      "title": "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
-      "org": "한화투자증권",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43610",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-17",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 55,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "한화투자증권 [한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
       "also_at": []
     },
     {
@@ -22090,7 +22252,7 @@
     },
     {
       "id": "f1958748e19d",
-      "title": "교내채용 [조형 통합행정실] 계약직원 모집(조형대학 교학팀) 2026.12.24 총무팀 한형대 조회수 1535",
+      "title": "교내채용 [조형 통합행정실] 계약직원 모집(조형대학 교학팀) 2026.12.24 총무팀 한형대 조회수 3291",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/10/12768/view.do?currentPageNo=1",
       "section": "campus",
@@ -22102,7 +22264,7 @@
       "requires_card": false,
       "posted": "2026-12-24",
       "deadline": null,
-      "event_date": "2027-01-04",
+      "event_date": null,
       "source_id": "kookmin-general",
       "university": "국민대",
       "group": "국숭세단",
@@ -22119,7 +22281,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "교내채용 [조형 통합행정실] 계약직원 모집(조형대학 교학팀) 2026.12.24 총무팀 한형대 조회수 1535",
+      "benefit": "교내채용 [조형 통합행정실] 계약직원 모집(조형대학 교학팀) 2026.12.24 총무팀 한형대 조회수 3291",
       "also_at": []
     },
     {
@@ -22134,7 +22296,7 @@
       "eligibility_reason": "…마련했습니다. 연구데이터 관리와 활용에 관심 있는 분들의 많은 참여 바랍니다. - 일시: 2027.…",
       "dongguk_only": false,
       "requires_card": false,
-      "posted": "2027-01-08",
+      "posted": "2026-12-28",
       "deadline": null,
       "event_date": "2027-01-08",
       "source_id": "snu-events",
@@ -22153,7 +22315,41 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. 2027.01.08.(금) 《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [비교문학]서울대 비교",
+      "benefit": "예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 2026.12.28.(월) 예술의 전당 「크리스토프 에센바흐 & KBS교",
+      "also_at": []
+    },
+    {
+      "id": "7b4d2d292c81",
+      "title": "규장각 한국학 특별 워크숍: 카페 프랑스와 한국 모더니즘 규장각 한국학 특별 워크숍: 카페 프랑스와 한국 모더니즘 2027.01.14.(목) 규장각 한국학 특별 워크숍: 카페 프랑스와 한국 모더니즘",
+      "org": "서울대",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181334",
+      "section": "campus",
+      "category": "세미나",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "…세계주의의 관점에서 살펴보고자 합니다. 관심 있는 분들의 많은 참여를 부탁드립니다. · 제 목:…",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-28",
+      "deadline": null,
+      "event_date": null,
+      "source_id": "snu-events",
+      "university": "서울대",
+      "group": "서연고",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 55,
+      "keywords": [
+        "서울대",
+        "서연고",
+        "세미나"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 2026.12.28.(월) 예술의 전당 「크리스토프 에센바흐 & KBS교",
       "also_at": []
     },
     {
@@ -22493,12 +22689,12 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.22 진행 봉사 2027 라이온스 연탄 봉사 모집 안내 사회공헌팀 423",
+      "benefit": "2026.12.22 진행 봉사 2027 라이온스 연탄 봉사 모집 안내 사회공헌팀 446",
       "also_at": []
     },
     {
       "id": "a5691b189cc7",
-      "title": "장학공지 2027년 인천공항 가치점프 7기 대학생 교육봉사자 모집 공고 2026.12.24 인천공항 가치점프 운영사무국 황새롬 조회수 1647",
+      "title": "장학공지 2027년 인천공항 가치점프 7기 대학생 교육봉사자 모집 공고 2026.12.24 인천공항 가치점프 운영사무국 황새롬 조회수 3134",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12765/view.do?currentPageNo=1",
       "section": "campus",
@@ -22527,7 +22723,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "장학공지 2027년 인천공항 가치점프 7기 대학생 교육봉사자 모집 공고 2026.12.24 인천공항 가치점프 운영사무국 황새롬 조회수 1647",
+      "benefit": "장학공지 2027년 인천공항 가치점프 7기 대학생 교육봉사자 모집 공고 2026.12.24 인천공항 가치점프 운영사무국 황새롬 조회수 3134",
       "also_at": []
     },
     {
@@ -22800,7 +22996,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 교내 주요 정보시스템 다중인증(MFA) 적용 확대 추진 관리자 2026-12-21 160 공지 [서울앵커 평생교육고도화] 피지컬AI 시민학교 참여자 모집(~11/11) 관리자 2026-11-02 546 공지 'AI로 나의 경험을 전자책으로' 수강생 모집 안내(~10/29) 관리자 ",
+      "benefit": "공지 교내 주요 정보시스템 다중인증(MFA) 적용 확대 추진 관리자 2026-12-21 167 공지 [서울앵커 평생교육고도화] 피지컬AI 시민학교 참여자 모집(~11/11) 관리자 2026-11-02 549 공지 'AI로 나의 경험을 전자책으로' 수강생 모집 안내(~10/29) 관리자 ",
       "also_at": []
     },
     {
@@ -23006,7 +23202,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "172 경영관 겨울방학 중 교내 시설환경 개선공사 안내(12.15.(화)~2.28.(일)) 학과 관리자 2026-11-20 1156",
+      "benefit": "172 경영관 겨울방학 중 교내 시설환경 개선공사 안내(12.15.(화)~2.28.(일)) 학과 관리자 2026-11-20 1169",
       "also_at": []
     },
     {
@@ -23244,7 +23440,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [교육생모집] 2027년 건국대학교 치유농업사(2급) 양성과정 총관리자 2026.12.11 890 4",
+      "benefit": "일반공지 [교육생모집] 2027년 건국대학교 치유농업사(2급) 양성과정 총관리자 2026.12.11 914 4",
       "also_at": []
     },
     {
@@ -26950,7 +27146,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [현장실습지원센터] 2027학년도 2학기 국외 현장실습학기제(호주) 모집안내 (2027/1/11(월) 오전 9시까지) 진로취업센터 2026.12.14 718 2",
+      "benefit": "일반공지 [현장실습지원센터] 2027학년도 2학기 국외 현장실습학기제(호주) 모집안내 (2027/1/11(월) 오전 9시까지) 진로취업센터 2026.12.14 749 2",
       "also_at": []
     },
     {
@@ -26984,7 +27180,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 2027. 3. 1.자 건국대학교 일반직원 채용 공고 진로취업센터 2026.12.23 372 0",
+      "benefit": "일반공지 2027. 3. 1.자 건국대학교 일반직원 채용 공고 진로취업센터 2026.12.23 418 0",
       "also_at": []
     },
     {
@@ -27185,7 +27381,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "173 [다붓다붓] 2026학년도 인도 문화교류 및 학술탐방 참가자 모집 학과 관리자 2026-11-27 609",
+      "benefit": "173 [다붓다붓] 2026학년도 인도 문화교류 및 학술탐방 참가자 모집 학과 관리자 2026-11-27 618",
       "also_at": []
     },
     {
@@ -27219,7 +27415,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "174 주요 정보시스템 다중인증(MFA) 적용 확대 추진 학과 관리자 2026-11-30 357",
+      "benefit": "174 주요 정보시스템 다중인증(MFA) 적용 확대 추진 학과 관리자 2026-11-30 361",
       "also_at": []
     },
     {
@@ -27287,7 +27483,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.23 진행 채용 숭실대학교 국제팀 계약직 직원 모집 총무·인사팀 331",
+      "benefit": "2026.12.23 진행 채용 숭실대학교 국제팀 계약직 직원 모집 총무·인사팀 367",
       "also_at": []
     },
     {
@@ -27729,7 +27925,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1802 채용/모집 국제언어교육원 행정실 조교(영어권 담당) 채용 공고 NEW 조회수 1200 2026.12.22 첨부파일 1200 2026.12.22 첨부파일",
+      "benefit": "1802 채용/모집 국제언어교육원 행정실 조교(영어권 담당) 채용 공고 NEW 조회수 1275 2026.12.22 첨부파일 1275 2026.12.22 첨부파일",
       "also_at": []
     },
     {
@@ -27797,7 +27993,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "350 [입학] 2027학년도 전기 대학원 외국인전형(신입학) 2차 모집요강 안내 외국인학생센터 2026.12.07 694 2",
+      "benefit": "350 [입학] 2027학년도 전기 대학원 외국인전형(신입학) 2차 모집요강 안내 외국인학생센터 2026.12.07 717 2",
       "also_at": []
     },
     {
@@ -28614,7 +28810,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.21 진행 장학 2027학년도 1학기 농림축산식품부 한국농어촌희망재단 청년창업농장학금 장학생 선발 안내(1/5 화 17시, 3학년 이상) 학생지원팀 455",
+      "benefit": "2026.12.21 진행 장학 2027학년도 1학기 농림축산식품부 한국농어촌희망재단 청년창업농장학금 장학생 선발 안내(1/5 화 17시, 3학년 이상) 학생지원팀 472",
       "also_at": []
     },
     {
@@ -28897,7 +29093,7 @@
     },
     {
       "id": "a748eff9d919",
-      "title": "사회봉사 [강남청소년센터] 2027년 제6기 대학생 서포터즈 '포롱' 6기 모집(~1/31) 2026.12.21 강남청소년센터 김효선 조회수 5101",
+      "title": "사회봉사 [강남청소년센터] 2027년 제6기 대학생 서포터즈 '포롱' 6기 모집(~1/31) 2026.12.21 강남청소년센터 김효선 조회수 5525",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/8/12751/view.do?currentPageNo=1",
       "section": "campus",
@@ -28926,7 +29122,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "사회봉사 [강남청소년센터] 2027년 제6기 대학생 서포터즈 '포롱' 6기 모집(~1/31) 2026.12.21 강남청소년센터 김효선 조회수 5101",
+      "benefit": "사회봉사 [강남청소년센터] 2027년 제6기 대학생 서포터즈 '포롱' 6기 모집(~1/31) 2026.12.21 강남청소년센터 김효선 조회수 5525",
       "also_at": []
     },
     {
@@ -28960,7 +29156,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2140 2027년 청년역량개발지원사업 일본 어학연수 학비지원 장학생 선발 안내 첨부파일 2140 대외협력과 2026.12.02 51089 대외협력과 2026.12.02 51089",
+      "benefit": "2140 2027년 청년역량개발지원사업 일본 어학연수 학비지원 장학생 선발 안내 첨부파일 2140 대외협력과 2026.12.02 51111 대외협력과 2026.12.02 51111",
       "also_at": []
     },
     {
@@ -29147,7 +29343,7 @@
       "requires_card": false,
       "posted": "2026-12-24",
       "deadline": "2027-01-08",
-      "event_date": "2026-12-24",
+      "event_date": null,
       "source_id": "ssu-general",
       "university": "숭실대",
       "group": "국숭세단",
@@ -29164,7 +29360,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.24 진행 비교과·행사 숭실대학교 발전기금 서포터즈 ‘디어슈클럽’ 3기 모집(~1/8(금) 23:59까지) 대외협력팀 161",
+      "benefit": "2026.12.24 진행 비교과·행사 숭실대학교 발전기금 서포터즈 ‘디어슈클럽’ 3기 모집(~1/8(금) 23:59까지) 대외협력팀 278",
       "also_at": []
     },
     {
@@ -29266,12 +29462,12 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3798 공통 [홍보] 강남청소년센터 2027년 제6기 대학생서포터즈 '포롱' 신규 모집·홍보 D-37 NEW 2026.12.21 ~ 2027.01.31 조회수 478 2026.12.21 진행중 478 2026.12.21",
+      "benefit": "3798 공통 [홍보] 강남청소년센터 2027년 제6기 대학생서포터즈 '포롱' 신규 모집·홍보 D-36 NEW 2026.12.21 ~ 2027.01.31 조회수 510 2026.12.21 진행중 510 2026.12.21",
       "also_at": []
     },
     {
       "id": "7a85a64c6d88",
-      "title": "장학공지 2027학년도 정수장학회 장학생 선발 안내 2026.12.24 학생지원팀 황새롬 조회수 1594",
+      "title": "장학공지 2027학년도 정수장학회 장학생 선발 안내 2026.12.24 학생지원팀 황새롬 조회수 3398",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12769/view.do?currentPageNo=1",
       "section": "campus",
@@ -29300,7 +29496,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "장학공지 2027학년도 정수장학회 장학생 선발 안내 2026.12.24 학생지원팀 황새롬 조회수 1594",
+      "benefit": "장학공지 2027학년도 정수장학회 장학생 선발 안내 2026.12.24 학생지원팀 황새롬 조회수 3398",
       "also_at": []
     },
     {
@@ -29367,7 +29563,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "상단고정 2027년 서울청년정책네트워크 참여자 모집 4226 2026-12-10",
+      "benefit": "상단고정 2027년 서울청년정책네트워크 참여자 모집 4319 2026-12-10",
       "also_at": []
     },
     {
@@ -29534,7 +29730,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[신규모집!] 2027년 연세대학교 캠퍼스타운 에스큐브 입주기업 선발 창업경진대회(~1.14 까지) 4,292 2026.12.18",
+      "benefit": "[신규모집!] 2027년 연세대학교 캠퍼스타운 에스큐브 입주기업 선발 창업경진대회(~1.14 까지) 4,479 2026.12.18",
       "also_at": [
         "https://campustown.seoul.go.kr/site/main/board/university_news/3418?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=university_news&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
       ]
@@ -29640,7 +29836,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "986 [미래교육원교학과] 행정조교 모집(~12/31) 첨부파일 NEW 986 미래교육원교학과 2026.12.23 250 미래교육원교학과 2026.12.23 250",
+      "benefit": "986 [미래교육원교학과] 행정조교 모집(~12/31) 첨부파일 NEW 986 미래교육원교학과 2026.12.23 302 미래교육원교학과 2026.12.23 302",
       "also_at": []
     },
     {
@@ -29708,7 +29904,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 일반 [일반] 2027년 Power Engineering School(PES) Summer Camp(35기) 참가 신청 안내(~1/13) 2026-12-24 / 59 2026-12-24 59",
+      "benefit": "공지 일반 [일반] 2027년 Power Engineering School(PES) Summer Camp(35기) 참가 신청 안내(~1/13) 2026-12-24 / 97 2026-12-24 97",
       "also_at": []
     },
     {
@@ -29810,7 +30006,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026년 연세대 대학원생 창업자를 찾습니다! (창업지원금 최대 100만원 지급) /~1.7.마감 1,078 2026.12.16",
+      "benefit": "2026년 연세대 대학원생 창업자를 찾습니다! (창업지원금 최대 100만원 지급) /~1.7.마감 1,120 2026.12.16",
       "also_at": []
     },
     {
@@ -30086,7 +30282,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 일반 [일반] 2027년 DB김준기문화재단 드림리더 장학생 모집 안내(~2027.1.7.) 2026-12-24 / 125 2026-12-24 125",
+      "benefit": "공지 일반 [일반] 2027년 DB김준기문화재단 드림리더 장학생 모집 안내(~2027.1.7.) 2026-12-24 / 192 2026-12-24 192",
       "also_at": []
     },
     {
@@ -30329,7 +30525,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1074 장학 [부산진구장학회] 제31회 (재)부산진구장학회 일반장학생 선발계획 공고 NEW 조회수 993 2026.12.21 993 2026.12.21",
+      "benefit": "1074 장학 [부산진구장학회] 제31회 (재)부산진구장학회 일반장학생 선발계획 공고 NEW 조회수 1077 2026.12.21 1077 2026.12.21",
       "also_at": []
     },
     {
@@ -30378,7 +30574,7 @@
       "dongguk_only": false,
       "requires_card": false,
       "posted": "2026-12-14",
-      "deadline": null,
+      "deadline": "2027-01-31",
       "event_date": null,
       "source_id": "kofia-recruit",
       "university": null,
@@ -30396,72 +30592,6 @@
       "location": null,
       "state": null,
       "benefit": "무궁화신탁 [무궁화신탁] 인사총무팀 계약직 채용공고(채용 시 마감)",
-      "also_at": []
-    },
-    {
-      "id": "845c5cddbcaf",
-      "title": "[대신자산신탁] 기술지원부 경력직 직원 채용",
-      "org": "대신자산신탁",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43573",
-      "section": "finance",
-      "category": "채용·인턴",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-15",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 47,
-      "keywords": [
-        "증권업",
-        "채용·인턴"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "대신자산신탁 [대신자산신탁] 기술지원부 경력직 직원 채용",
-      "also_at": []
-    },
-    {
-      "id": "99030e6ba3df",
-      "title": "[HDC자산운용] 국내투자부문 주식운용 경력직 모집",
-      "org": "에이치디씨자산운용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43576",
-      "section": "finance",
-      "category": "창업·VC",
-      "subcategory": "공고",
-      "eligibility": "yes",
-      "eligibility_reason": "공개 공고",
-      "dongguk_only": false,
-      "requires_card": false,
-      "posted": "2026-12-15",
-      "deadline": null,
-      "event_date": null,
-      "source_id": "kofia-recruit",
-      "university": null,
-      "group": "증권업",
-      "campus": null,
-      "first_seen": "2026-12-25",
-      "recurring": null,
-      "priority": 47,
-      "keywords": [
-        "증권업",
-        "창업·VC"
-      ],
-      "format": null,
-      "cost": null,
-      "location": null,
-      "state": null,
-      "benefit": "에이치디씨자산운용 [HDC자산운용] 국내투자부문 주식운용 경력직 모집",
       "also_at": []
     },
     {
@@ -30500,7 +30630,7 @@
     },
     {
       "id": "725981278e3e",
-      "title": "장학공지 2027년도 선암장학재단 장학생 선발 요강 2026.12.18 학생지원팀 황새롬 조회수 7975",
+      "title": "장학공지 2027년도 선암장학재단 장학생 선발 요강 2026.12.18 학생지원팀 황새롬 조회수 8361",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12747/view.do?currentPageNo=1",
       "section": "campus",
@@ -30529,12 +30659,12 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "장학공지 2027년도 선암장학재단 장학생 선발 요강 2026.12.18 학생지원팀 황새롬 조회수 7975",
+      "benefit": "장학공지 2027년도 선암장학재단 장학생 선발 요강 2026.12.18 학생지원팀 황새롬 조회수 8361",
       "also_at": []
     },
     {
       "id": "c8aee23ab354",
-      "title": "장학공지 2027년 제31회 (재)부산진구장학회 일반장학생 선발계획 공고 2026.12.21 부산진구장학회 황새롬 조회수 6937",
+      "title": "장학공지 2027년 제31회 (재)부산진구장학회 일반장학생 선발계획 공고 2026.12.21 부산진구장학회 황새롬 조회수 8031",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12753/view.do?currentPageNo=1",
       "section": "campus",
@@ -30563,7 +30693,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "장학공지 2027년 제31회 (재)부산진구장학회 일반장학생 선발계획 공고 2026.12.21 부산진구장학회 황새롬 조회수 6937",
+      "benefit": "장학공지 2027년 제31회 (재)부산진구장학회 일반장학생 선발계획 공고 2026.12.21 부산진구장학회 황새롬 조회수 8031",
       "also_at": []
     },
     {
@@ -30597,7 +30727,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2147 2027-2028 헝가리 정부초청 장학생 선발 안내 첨부파일 NEW 2147 대외협력과 2026.12.22 567 대외협력과 2026.12.22 567",
+      "benefit": "2147 2027-2028 헝가리 정부초청 장학생 선발 안내 첨부파일 NEW 2147 대외협력과 2026.12.22 604 대외협력과 2026.12.22 604",
       "also_at": []
     },
     {
@@ -30936,7 +31066,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "668 채용 [채용] 2027년도 (주)한주 계약직 채용 2026-12-24 2026-12-24 22",
+      "benefit": "668 채용 [채용] 2027년도 (주)한주 계약직 채용 2026-12-24 2026-12-24 30",
       "also_at": []
     },
     {
@@ -30975,7 +31105,7 @@
     },
     {
       "id": "8279c3761b8d",
-      "title": "행사·활동·이벤트 공지 [응시료 전액 지원] AI자격인증시험(AIDEPT) 응시 지원 안내 2026.12.24 TEAM교육인증센터 이선혜 조회수 1910",
+      "title": "행사·활동·이벤트 공지 [응시료 전액 지원] AI자격인증시험(AIDEPT) 응시 지원 안내 2026.12.24 TEAM교육인증센터 이선혜 조회수 3254",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/9/12766/view.do?currentPageNo=1",
       "section": "campus",
@@ -31004,7 +31134,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "행사·활동·이벤트 공지 [응시료 전액 지원] AI자격인증시험(AIDEPT) 응시 지원 안내 2026.12.24 TEAM교육인증센터 이선혜 조회수 1910",
+      "benefit": "행사·활동·이벤트 공지 [응시료 전액 지원] AI자격인증시험(AIDEPT) 응시 지원 안내 2026.12.24 TEAM교육인증센터 이선혜 조회수 3254",
       "also_at": []
     },
     {
@@ -31846,7 +31976,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "840 [대학혁신지원사업] 2026학년도 생성형 AI x CAU e-Advisor 활용 사례 공모전 2026.11.25 view 364",
+      "benefit": "840 [대학혁신지원사업] 2026학년도 생성형 AI x CAU e-Advisor 활용 사례 공모전 2026.11.25 view 369",
       "also_at": []
     },
     {
@@ -32492,7 +32622,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3795 공통 [홍보] 「종로구의회 홍보캐릭터 공모전」 D-5 NEW 2026.12.02 ~ 2026.12.29 18:00 조회수 1997 2026.12.17 첨부파일 진행중 1997 2026.12.17 첨부파일",
+      "benefit": "3795 공통 [홍보] 「종로구의회 홍보캐릭터 공모전」 D-4 NEW 2026.12.02 ~ 2026.12.29 18:00 조회수 2059 2026.12.17 첨부파일 진행중 2059 2026.12.17 첨부파일",
       "also_at": []
     },
     {
@@ -32526,7 +32656,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3800 공통 [공모전][SBS A&T] 크리크루 오픈 기념 SeeU Re:Voice 창작 공모전 D-51 NEW 2026.12.21 ~ 2027.02.14 조회수 379 2026.12.22 진행중 379 2026.12.22",
+      "benefit": "3800 공통 [공모전][SBS A&T] 크리크루 오픈 기념 SeeU Re:Voice 창작 공모전 D-50 NEW 2026.12.21 ~ 2027.02.14 조회수 454 2026.12.22 진행중 454 2026.12.22",
       "also_at": []
     },
     {
@@ -32877,7 +33007,7 @@
     },
     {
       "id": "438a8a0d75fd",
-      "title": "947 [서울 앵커 캠퍼스타운] 2027년 서울 임팩트 트랙 시스템 경진대회 참여기업 모집 창업지원단 1158 2026-12-10",
+      "title": "947 [서울 앵커 캠퍼스타운] 2027년 서울 임팩트 트랙 시스템 경진대회 참여기업 모집 창업지원단 1168 2026-12-10",
       "org": "서울시립대",
       "url": "https://www.uos.ac.kr/korColumn/view.do?list_id=FA35&seq=974&identified=anonymous",
       "section": "campus",
@@ -32906,7 +33036,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "947 [서울 앵커 캠퍼스타운] 2027년 서울 임팩트 트랙 시스템 경진대회 참여기업 모집 창업지원단 1158 2026-12-10",
+      "benefit": "947 [서울 앵커 캠퍼스타운] 2027년 서울 임팩트 트랙 시스템 경진대회 참여기업 모집 창업지원단 1168 2026-12-10",
       "also_at": []
     },
     {
@@ -33282,7 +33412,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[현장실습지원센터] 2027학년도 상반기 KOTRA 해외무역관 현장실습학기제 참여학생 모집 본교는 2027년 상반기부터 대한무역투자진흥공사(KOTRA)와연계하여 해외무역관... 2026-12-18 / 숭실대 경영학부 조회수: 222",
+      "benefit": "[현장실습지원센터] 2027학년도 상반기 KOTRA 해외무역관 현장실습학기제 참여학생 모집 본교는 2027년 상반기부터 대한무역투자진흥공사(KOTRA)와연계하여 해외무역관... 2026-12-18 / 숭실대 경영학부 조회수: 250",
       "also_at": []
     },
     {
@@ -34014,7 +34144,7 @@
       "eligibility_reason": "소속 제한 문구 없음 — 원문 확인",
       "dongguk_only": false,
       "requires_card": false,
-      "posted": "2027-01-08",
+      "posted": "2026-12-28",
       "deadline": "2027-01-03",
       "event_date": "2027-01-11",
       "source_id": "snu-events",
@@ -34033,12 +34163,12 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. 2027.01.08.(금) 《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [비교문학]서울대 비교",
+      "benefit": "예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 2026.12.28.(월) 예술의 전당 「크리스토프 에센바흐 & KBS교",
       "also_at": []
     },
     {
       "id": "77d43bec9aa9",
-      "title": "945 [서대문구 창업지원센터] 하반기 입주기업 사업화지원 프로그램 안내 창업보육센터 774 2026-11-30",
+      "title": "945 [서대문구 창업지원센터] 하반기 입주기업 사업화지원 프로그램 안내 창업보육센터 776 2026-11-30",
       "org": "서울시립대",
       "url": "https://www.uos.ac.kr/korColumn/view.do?list_id=FA35&seq=972&identified=anonymous",
       "section": "campus",
@@ -34067,7 +34197,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "945 [서대문구 창업지원센터] 하반기 입주기업 사업화지원 프로그램 안내 창업보육센터 774 2026-11-30",
+      "benefit": "945 [서대문구 창업지원센터] 하반기 입주기업 사업화지원 프로그램 안내 창업보육센터 776 2026-11-30",
       "also_at": []
     },
     {
@@ -34757,7 +34887,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 수업 [수업] 2026학년도 2학기 정기시험 학생(응시자) 가이드라인 2026-12-03 2026-12-03 379",
+      "benefit": "공지 수업 [수업] 2026학년도 2학기 정기시험 학생(응시자) 가이드라인 2026-12-03 2026-12-03 380",
       "also_at": []
     },
     {
@@ -35407,7 +35537,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.23 진행 장학 2027년 우양재단 신규 장학생(마루·나래·다솜) 모집 안내 학생지원팀 631",
+      "benefit": "2026.12.23 진행 장학 2027년 우양재단 신규 장학생(마루·나래·다솜) 모집 안내 학생지원팀 711",
       "also_at": [
         "https://www.dongguk.edu/article/JANGHAKNOTICE/detail/26767387"
       ]
@@ -35479,7 +35609,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.21 장학 2027학년도 한경직목사기념사업회 장학생 선발 안내 학원선교팀 937",
+      "benefit": "2026.12.21 장학 2027학년도 한경직목사기념사업회 장학생 선발 안내 학원선교팀 969",
       "also_at": []
     },
     {
@@ -35513,7 +35643,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.23 진행 장학 2027-2028 헝가리 정부초청 장학생 Stipendium Hungaricum 모집 안내 학생지원팀 456",
+      "benefit": "2026.12.23 진행 장학 2027-2028 헝가리 정부초청 장학생 Stipendium Hungaricum 모집 안내 학생지원팀 483",
       "also_at": []
     },
     {
@@ -36435,7 +36565,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3803 공통 [홍보] HYUNDAI AI INSIGHT CAMPUS 2기 모집 D-5 NEW 2026.12.23 ~ 2026.12.30 조회수 150 2026.12.23 진행중 150 2026.12.23",
+      "benefit": "3803 공통 [홍보] HYUNDAI AI INSIGHT CAMPUS 2기 모집 D-4 NEW 2026.12.23 ~ 2026.12.30 조회수 180 2026.12.23 진행중 180 2026.12.23",
       "also_at": []
     },
     {
@@ -36469,7 +36599,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3804 공통 [홍보] 2027년(제7회) 부천디아스포라문학상」 후보작 추천 공모 D-6 NEW 2026.12.22 ~ 2026.12.30 23:59 조회수 165 2026.12.23 진행중 165 2026.12.23",
+      "benefit": "3804 공통 [홍보] 2027년(제7회) 부천디아스포라문학상」 후보작 추천 공모 D-5 NEW 2026.12.22 ~ 2026.12.30 23:59 조회수 243 2026.12.23 진행중 243 2026.12.23",
       "also_at": []
     },
     {
@@ -36861,7 +36991,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1808 장학 [우양재단] 2027년 우양재단 신규 장학생(마루ㆍ나래ㆍ다솜) 모집 NEW 조회수 1580 2026.12.23 1580 2026.12.23",
+      "benefit": "1808 장학 [우양재단] 2027년 우양재단 신규 장학생(마루ㆍ나래ㆍ다솜) 모집 NEW 조회수 1758 2026.12.23 1758 2026.12.23",
       "also_at": [
         "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161903&noCat=501"
       ]
@@ -36897,7 +37027,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1810 학사 \"홍익대학교 AI 활용 윤리 가이드라인\" 배포 안내 NEW 조회수 1180 2026.12.23 첨부파일 1180 2026.12.23 첨부파일",
+      "benefit": "1810 학사 \"홍익대학교 AI 활용 윤리 가이드라인\" 배포 안내 NEW 조회수 1351 2026.12.23 첨부파일 1351 2026.12.23 첨부파일",
       "also_at": [
         "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161916&noCat=500"
       ]
@@ -37006,7 +37136,7 @@
     },
     {
       "id": "4f02c73ad89b",
-      "title": "특강공지 [기후변화대응사업단] 2026학년도 SKILL-UP - AI 윈터스쿨Ⅰ : AI 에이전트 과정 참가자 모집 2026.12.23 기후변화대응사업단 오명혜 조회수 3408",
+      "title": "특강공지 [기후변화대응사업단] 2026학년도 SKILL-UP - AI 윈터스쿨Ⅰ : AI 에이전트 과정 참가자 모집 2026.12.23 기후변화대응사업단 오명혜 조회수 4628",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/6/12764/view.do?currentPageNo=1",
       "section": "campus",
@@ -37035,7 +37165,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "특강공지 [기후변화대응사업단] 2026학년도 SKILL-UP - AI 윈터스쿨Ⅰ : AI 에이전트 과정 참가자 모집 2026.12.23 기후변화대응사업단 오명혜 조회수 3408",
+      "benefit": "특강공지 [기후변화대응사업단] 2026학년도 SKILL-UP - AI 윈터스쿨Ⅰ : AI 에이전트 과정 참가자 모집 2026.12.23 기후변화대응사업단 오명혜 조회수 4628",
       "also_at": []
     },
     {
@@ -37210,7 +37340,7 @@
     },
     {
       "id": "0ddeb08af805",
-      "title": "장학공지 2026학년도 2학기 청춘공감생활비지원장학금 신청 안내 2026.12.18 학생지원팀 오희선 조회수 8566",
+      "title": "장학공지 2026학년도 2학기 청춘공감생활비지원장학금 신청 안내 2026.12.18 학생지원팀 오희선 조회수 8970",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12748/view.do?currentPageNo=1",
       "section": "campus",
@@ -37239,12 +37369,12 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "장학공지 2026학년도 2학기 청춘공감생활비지원장학금 신청 안내 2026.12.18 학생지원팀 오희선 조회수 8566",
+      "benefit": "장학공지 2026학년도 2학기 청춘공감생활비지원장학금 신청 안내 2026.12.18 학생지원팀 오희선 조회수 8970",
       "also_at": []
     },
     {
       "id": "c0406769fd26",
-      "title": "장학공지 2027년 종근당고촌재단 생활비 장학생 모집 공고 2026.12.21 종근당고촌재단 황새롬 조회수 9577",
+      "title": "장학공지 2027년 종근당고촌재단 생활비 장학생 모집 공고 2026.12.21 종근당고촌재단 황새롬 조회수 10860",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12755/view.do?currentPageNo=1",
       "section": "campus",
@@ -37273,7 +37403,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "장학공지 2027년 종근당고촌재단 생활비 장학생 모집 공고 2026.12.21 종근당고촌재단 황새롬 조회수 9577",
+      "benefit": "장학공지 2027년 종근당고촌재단 생활비 장학생 모집 공고 2026.12.21 종근당고촌재단 황새롬 조회수 10860",
       "also_at": []
     },
     {
@@ -37307,7 +37437,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 겨울방학 비자연장&변경 단체접수 안내 / Winter Group Application for Visa Extension&Change / 寒假 签证延期 & 变更团体申请通知 첨부파일 공지 SOS 2026.12.11 174094 SOS 2026.12.11 174094",
+      "benefit": "공지 겨울방학 비자연장&변경 단체접수 안내 / Winter Group Application for Visa Extension&Change / 寒假 签证延期 & 变更团体申请通知 첨부파일 공지 SOS 2026.12.11 174137 SOS 2026.12.11 174137",
       "also_at": []
     },
     {
@@ -37341,7 +37471,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2145 2027-2028 브루나이 정부초청(BDGS) 장학생 선발 안내 첨부파일 NEW 2145 대외협력과 2026.12.16 32420 대외협력과 2026.12.16 32420",
+      "benefit": "2145 2027-2028 브루나이 정부초청(BDGS) 장학생 선발 안내 첨부파일 NEW 2145 대외협력과 2026.12.16 32446 대외협력과 2026.12.16 32446",
       "also_at": []
     },
     {
@@ -38021,7 +38151,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1071 학생활동 2027학년도 편입학모집 서울캠퍼스 필기고사 봉사학생 모집 NEW 조회수 1737 2026.12.21 1737 2026.12.21",
+      "benefit": "1071 학생활동 2027학년도 편입학모집 서울캠퍼스 필기고사 봉사학생 모집 NEW 조회수 1802 2026.12.21 1802 2026.12.21",
       "also_at": []
     },
     {
@@ -38157,7 +38287,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 글로벌버디 봉사활동 온라인 신청 안내 / Global Buddy Volunteer Activity Application Guide / 全球伙伴志愿活动在线申请指南 공지 SOS 2026.11.26 179254 SOS 2026.11.26 179254",
+      "benefit": "공지 글로벌버디 봉사활동 온라인 신청 안내 / Global Buddy Volunteer Activity Application Guide / 全球伙伴志愿活动在线申请指南 공지 SOS 2026.11.26 179292 SOS 2026.11.26 179292",
       "also_at": []
     },
     {
@@ -38938,7 +39068,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [혁신사업] eDISC 활용 직무 추천「커리어로드맵 디벨롭 워크숍」모집 안내 진로취업센터 2026.12.15 538 0",
+      "benefit": "일반공지 [혁신사업] eDISC 활용 직무 추천「커리어로드맵 디벨롭 워크숍」모집 안내 진로취업센터 2026.12.15 555 0",
       "also_at": []
     },
     {
@@ -39040,7 +39170,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1002 국가 [산학경영팀] 2026학년도 동계방학 국가근로 장학생 모집 안내 (~12.27.(일)까지) 관리자 2026-12-17 807",
+      "benefit": "1002 국가 [산학경영팀] 2026학년도 동계방학 국가근로 장학생 모집 안내 (~12.27.(일)까지) 관리자 2026-12-17 837",
       "also_at": [
         "https://scholarship.dongguk.edu/article/notice/detail/219602?pageIndex=1&"
       ]
@@ -39178,7 +39308,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1076 학사 2027학년도 1학기 학·석사연계과정 모집 NEW 조회수 829 2026.12.22 첨부파일 829 2026.12.22 첨부파일",
+      "benefit": "1076 학사 2027학년도 1학기 학·석사연계과정 모집 NEW 조회수 890 2026.12.22 첨부파일 890 2026.12.22 첨부파일",
       "also_at": [
         "https://www.hongik.ac.kr/kr/education/notice-undergrad.do?mode=view&articleNo=161845&noCat=23"
       ]
@@ -39624,7 +39754,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 [원스탑서비스센터] 유학생(D-2) 시간제취업 제한 분야 안내 / Part-Time Work Restrictions for D-2 Students / D-2留学生兼职限制领域说明 공지 SOS 2026.11.30 178591 SOS 2026.11.30 178591",
+      "benefit": "공지 [원스탑서비스센터] 유학생(D-2) 시간제취업 제한 분야 안내 / Part-Time Work Restrictions for D-2 Students / D-2留学生兼职限制领域说明 공지 SOS 2026.11.30 178647 SOS 2026.11.30 178647",
       "also_at": []
     },
     {
@@ -39658,7 +39788,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 [교육부 Ministry of Edu.] 외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」 Guide on Sexual Harrassment and Sexual Violence for Int'l Students 첨부파일 NEW 공지 SOS 2026.12.16 155897 SOS",
+      "benefit": "공지 [교육부 Ministry of Edu.] 외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」 Guide on Sexual Harrassment and Sexual Violence for Int'l Students 첨부파일 NEW 공지 SOS 2026.12.16 155945 SOS",
       "also_at": []
     },
     {
@@ -39692,7 +39822,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 [교육부 Ministry of Edu.] 외국인을 위한 마약류 예방 가이드 / Narcotics Prevention Guide for Foreigners 첨부파일 NEW 공지 SOS 2026.12.16 150323 SOS 2026.12.16 150323",
+      "benefit": "공지 [교육부 Ministry of Edu.] 외국인을 위한 마약류 예방 가이드 / Narcotics Prevention Guide for Foreigners 첨부파일 NEW 공지 SOS 2026.12.16 150371 SOS 2026.12.16 150371",
       "also_at": []
     },
     {
@@ -40029,7 +40159,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "839 융복합전공(연계 융합전공) 커뮤니티 HUB 안내 2026.11.25 view 305",
+      "benefit": "839 융복합전공(연계 융합전공) 커뮤니티 HUB 안내 2026.11.25 view 310",
       "also_at": []
     },
     {
@@ -40063,7 +40193,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026학년도 2학기 강의평가 시행 안내 2026.11.27 view 518",
+      "benefit": "2026학년도 2학기 강의평가 시행 안내 2026.11.27 view 523",
       "also_at": []
     },
     {
@@ -40097,7 +40227,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026학년도 2학기 기말시험 부정행위자 처분 공고 2026.11.30 view 540",
+      "benefit": "2026학년도 2학기 기말시험 부정행위자 처분 공고 2026.11.30 view 544",
       "also_at": []
     },
     {
@@ -40131,7 +40261,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2027학년도 1학기 재입학 신청 안내 2026.12.02 view 306",
+      "benefit": "2027학년도 1학기 재입학 신청 안내 2026.12.02 view 310",
       "also_at": [
         "https://www.konkuk.ac.kr/bbs/konkuk/234/1215544/artclView.do"
       ]
@@ -40167,7 +40297,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 기타 [기타] [참석 안내] KETC 2027 국제컨퍼런스 (2027년 1월 8~9일, 연세대학교) 2026-12-07 2026-12-07 616",
+      "benefit": "공지 기타 [기타] [참석 안내] KETC 2027 국제컨퍼런스 (2027년 1월 8~9일, 연세대학교) 2026-12-07 2026-12-07 627",
       "also_at": []
     },
     {
@@ -40609,7 +40739,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "5683 세계문화예술경영연구소 2027 국내학술대회 발표자 모집 안내 세계문화예술경영연구소 2026.12.10 2773 1",
+      "benefit": "5683 세계문화예술경영연구소 2027 국내학술대회 발표자 모집 안내 세계문화예술경영연구소 2026.12.10 2850 1",
       "also_at": []
     },
     {
@@ -40643,7 +40773,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "5684 EU연구소 인문사회연구사업단, ‘제12회 바우하우스’ 개최 안내 EU연구소 인문사회연구사업단 2026.12.14 2012 0",
+      "benefit": "5684 EU연구소 인문사회연구사업단, ‘제12회 바우하우스’ 개최 안내 EU연구소 인문사회연구사업단 2026.12.14 2078 0",
       "also_at": []
     },
     {
@@ -40711,7 +40841,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 학술정보원 이용 에티켓 및 이용 수칙 준수 안내 / Notice on Library Etiquette and Regulations 첨부파일 NEW 공지 SOS 2026.12.18 88807 SOS 2026.12.18 88807",
+      "benefit": "공지 학술정보원 이용 에티켓 및 이용 수칙 준수 안내 / Notice on Library Etiquette and Regulations 첨부파일 NEW 공지 SOS 2026.12.18 88867 SOS 2026.12.18 88867",
       "also_at": []
     },
     {
@@ -41100,7 +41230,7 @@
       "eligibility_reason": "소속 제한 문구 없음 — 원문 확인",
       "dongguk_only": false,
       "requires_card": false,
-      "posted": "2027-01-08",
+      "posted": "2026-12-28",
       "deadline": null,
       "event_date": null,
       "source_id": "snu-events",
@@ -41119,7 +41249,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. 2027.01.08.(금) 《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [비교문학]서울대 비교",
+      "benefit": "예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 2026.12.28.(월) 예술의 전당 「크리스토프 에센바흐 & KBS교",
       "also_at": []
     },
     {
@@ -41289,7 +41419,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "653 기타 [기타] [NHR] 필기문항 개발 아르바이트 공고 2026-11-30 2026-11-30 199",
+      "benefit": "653 기타 [기타] [NHR] 필기문항 개발 아르바이트 공고 2026-11-30 2026-11-30 207",
       "also_at": []
     },
     {
@@ -41323,7 +41453,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "전체게시판공지 [ 전체게시판공지 ] 2026년 동계방학 단축근무 운영 안내 서울평생교육원 2026.12.22 42 0",
+      "benefit": "전체게시판공지 [ 전체게시판공지 ] 2026년 동계방학 단축근무 운영 안내 서울평생교육원 2026.12.22 45 0",
       "also_at": []
     },
     {
@@ -41459,7 +41589,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "296 (English) Start-Up? Lab-Up! (Global Entrepreneurship Educati… 고려대안암동캠퍼스타운 11-30 214",
+      "benefit": "296 (English) Start-Up? Lab-Up! (Global Entrepreneurship Educati… 고려대안암동캠퍼스타운 11-30 223",
       "also_at": []
     },
     {
@@ -41493,7 +41623,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1811 기타 단축근무 및 집중휴무 일정 안내 (26/12/24, 27/1/8, 27/1/15) NEW 조회수 1237 2026.12.23 1237 2026.12.23",
+      "benefit": "1811 기타 단축근무 및 집중휴무 일정 안내 (26/12/24, 27/1/8, 27/1/15) NEW 조회수 1447 2026.12.23 1447 2026.12.23",
       "also_at": []
     },
     {
@@ -41527,7 +41657,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [KONKUK WAVE UP!] 대학경영 혁신아이디어 제안 플랫폼 참여 안내 총관리자 2026.12.10 1076 0",
+      "benefit": "일반공지 [KONKUK WAVE UP!] 대학경영 혁신아이디어 제안 플랫폼 참여 안내 총관리자 2026.12.10 1101 0",
       "also_at": []
     },
     {
@@ -43086,7 +43216,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 일반 [일반] [대학원] 2027학년도 대학원 신입생 오리엔테이션 안내 2026-12-23 / 206 2026-12-23 206",
+      "benefit": "공지 일반 [일반] [대학원] 2027학년도 대학원 신입생 오리엔테이션 안내 2026-12-23 / 237 2026-12-23 237",
       "also_at": []
     },
     {
@@ -43120,7 +43250,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3802 공통 [홍보] EY한영-JA Growth to Professional 2027 대학생 참여자 모집 D-10 NEW 2026.12.21 ~ 2027.01.03 23:59 조회수 170 2026.12.22 첨부파일 진행중 170 2026.12.22 첨부파일",
+      "benefit": "3802 공통 [홍보] EY한영-JA Growth to Professional 2027 대학생 참여자 모집 D-9 NEW 2026.12.21 ~ 2027.01.03 23:59 조회수 189 2026.12.22 첨부파일 진행중 189 2026.12.22 첨부파일",
       "also_at": []
     },
     {
@@ -43458,7 +43588,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "998 교내 [대학원 대학원실] 2026학년도 2학기 단기 교내근로장학생 모집안내(~12/31) 관리자 2026-12-14 705",
+      "benefit": "998 교내 [대학원 대학원실] 2026학년도 2학기 단기 교내근로장학생 모집안내(~12/31) 관리자 2026-12-14 723",
       "also_at": []
     },
     {
@@ -43701,7 +43831,7 @@
     },
     {
       "id": "6cfc20ec9344",
-      "title": "행사·활동·이벤트 공지 [차세대통신사업단] 2026학년도 동계 한국자동차연구원 실무체험 신청(~27. 1. 6.(수)까지) 2026.12.24 차세대통신사업단 이시은 조회수 1079",
+      "title": "행사·활동·이벤트 공지 [차세대통신사업단] 2026학년도 동계 한국자동차연구원 실무체험 신청(~27. 1. 6.(수)까지) 2026.12.24 차세대통신사업단 이시은 조회수 2283",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/9/12772/view.do?currentPageNo=1",
       "section": "campus",
@@ -43730,7 +43860,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "행사·활동·이벤트 공지 [차세대통신사업단] 2026학년도 동계 한국자동차연구원 실무체험 신청(~27. 1. 6.(수)까지) 2026.12.24 차세대통신사업단 이시은 조회수 1079",
+      "benefit": "행사·활동·이벤트 공지 [차세대통신사업단] 2026학년도 동계 한국자동차연구원 실무체험 신청(~27. 1. 6.(수)까지) 2026.12.24 차세대통신사업단 이시은 조회수 2283",
       "also_at": []
     },
     {
@@ -43934,7 +44064,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 장학 [장학] 2026년 외국인 유학생 한국어능력시험(TOPIK) 지원 장학사업 안내(2026 TOPIK Scholarship for International Students) 2026-12-24 / 48 2026-12-24 48",
+      "benefit": "공지 장학 [장학] 2026년 외국인 유학생 한국어능력시험(TOPIK) 지원 장학사업 안내(2026 TOPIK Scholarship for International Students) 2026-12-24 / 77 2026-12-24 77",
       "also_at": []
     },
     {
@@ -44650,7 +44780,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 기타 [기타] SNU Macro-Finance Workshop 참가 신청 안내 (1/11, 월) 2026-12-14 2026-12-14 234",
+      "benefit": "공지 기타 [기타] SNU Macro-Finance Workshop 참가 신청 안내 (1/11, 월) 2026-12-14 2026-12-14 240",
       "also_at": []
     },
     {
@@ -44752,7 +44882,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1809 입찰 [제26-68호] 2027년 2월 서울 기숙사 대청소(사실, 휴게실 소파 및 매트리스커버 세탁) NEW 조회수 954 2026.12.23 954 2026.12.23",
+      "benefit": "1809 입찰 [제26-68호] 2027년 2월 서울 기숙사 대청소(사실, 휴게실 소파 및 매트리스커버 세탁) NEW 조회수 1058 2026.12.23 1058 2026.12.23",
       "also_at": []
     },
     {
@@ -44854,7 +44984,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "176 [취업] AI를 활용한 스토리텔링 & 스피치 스킬업 1:1 컨설팅 참가자 모집 학과 관리자 2026-12-11 283",
+      "benefit": "176 [취업] AI를 활용한 스토리텔링 & 스피치 스킬업 1:1 컨설팅 참가자 모집 학과 관리자 2026-12-11 290",
       "also_at": [
         "https://www.dongguk.edu/article/HAKSANOTICE/detail/26767281"
       ]
@@ -44890,7 +45020,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "177 [취업] AI 활용 경험스토리텔링 - 자소서 - 면접 전략 레벨업 특강 학과 관리자 2026-12-17 197",
+      "benefit": "177 [취업] AI 활용 경험스토리텔링 - 자소서 - 면접 전략 레벨업 특강 학과 관리자 2026-12-17 206",
       "also_at": []
     },
     {
@@ -45408,7 +45538,41 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 ★겨울방학 SOS 운영시간 / Office Hours during Winter Vacation NEW 공지 SOS 2026.12.24 66 SOS 2026.12.24 66",
+      "benefit": "공지 ★겨울방학 SOS 운영시간 / Office Hours during Winter Vacation NEW 공지 SOS 2026.12.24 117 SOS 2026.12.24 117",
+      "also_at": []
+    },
+    {
+      "id": "a1db9b927fc1",
+      "title": "예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 2026.12.28.(월) 예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요",
+      "org": "서울대",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181340",
+      "section": "campus",
+      "category": "공지",
+      "subcategory": "공고",
+      "eligibility": "check",
+      "eligibility_reason": "소속 제한 문구 없음 — 원문 확인",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-28",
+      "deadline": null,
+      "event_date": null,
+      "source_id": "snu-events",
+      "university": "서울대",
+      "group": "서연고",
+      "campus": null,
+      "first_seen": "2026-12-25",
+      "recurring": null,
+      "priority": 29,
+      "keywords": [
+        "서울대",
+        "서연고",
+        "공지"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 2026.12.28.(월) 예술의 전당 「크리스토프 에센바흐 & KBS교",
       "also_at": []
     },
     {
@@ -45585,7 +45749,7 @@
     },
     {
       "id": "34b51e820209",
-      "title": "생활관공지 2027년 종근당고촌학사 신규 입사생 모집 공고 2026.12.21 종근당고촌재단 황새롬 조회수 7119",
+      "title": "생활관공지 2027년 종근당고촌학사 신규 입사생 모집 공고 2026.12.21 종근당고촌재단 황새롬 조회수 8237",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/15/12756/view.do?currentPageNo=1",
       "section": "campus",
@@ -45614,7 +45778,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "생활관공지 2027년 종근당고촌학사 신규 입사생 모집 공고 2026.12.21 종근당고촌재단 황새롬 조회수 7119",
+      "benefit": "생활관공지 2027년 종근당고촌학사 신규 입사생 모집 공고 2026.12.21 종근당고촌재단 황새롬 조회수 8237",
       "also_at": []
     },
     {
@@ -45857,7 +46021,7 @@
     },
     {
       "id": "b4df40b90081",
-      "title": "NEW [일반]JOB多한밤 Series 8: Careers Abroadtest 2026.11.30 Views 2810",
+      "title": "NEW [일반]JOB多한밤 Series 8: Careers Abroadtest 2026.11.30 Views 2817",
       "org": "고려대",
       "url": "https://biz.korea.ac.kr/news/notice_view.html?no=7370&key=&keyfield=&kind=&cate=&page=1",
       "section": "campus",
@@ -45886,7 +46050,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "NEW [일반]JOB多한밤 Series 8: Careers Abroadtest 2026.11.30 Views 2810",
+      "benefit": "NEW [일반]JOB多한밤 Series 8: Careers Abroadtest 2026.11.30 Views 2817",
       "also_at": []
     },
     {
@@ -45920,7 +46084,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[공지]2026학년도 2학기 경영학부 진로지도 상담 및 상담카드 작성안내 <2026학년도 2학기 경영학부 진로지도 상담 및 상담카드 작성 안내>&nbsp... 2026-10-22 / 숭실대 경영학부 조회수: 1200",
+      "benefit": "[공지]2026학년도 2학기 경영학부 진로지도 상담 및 상담카드 작성안내 <2026학년도 2학기 경영학부 진로지도 상담 및 상담카드 작성 안내>&nbsp... 2026-10-22 / 숭실대 경영학부 조회수: 1212",
       "also_at": []
     },
     {
@@ -46090,7 +46254,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 수업 [수업] 2026학년도 동계 계절수업 정경채 강사님 계량경제학 강의실 변경 공지 2026-12-10 2026-12-10 233",
+      "benefit": "공지 수업 [수업] 2026학년도 동계 계절수업 정경채 강사님 계량경제학 강의실 변경 공지 2026-12-10 2026-12-10 234",
       "also_at": []
     },
     {
@@ -46260,7 +46424,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [진로취업센터] 우리 학교는 잡플래닛 제휴대학! 프리미엄 서비스 무료로 이용하세요 진로취업센터 2026.12.01 685 0",
+      "benefit": "일반공지 [진로취업센터] 우리 학교는 잡플래닛 제휴대학! 프리미엄 서비스 무료로 이용하세요 진로취업센터 2026.12.01 700 0",
       "also_at": []
     },
     {
@@ -46600,7 +46764,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3797 공통 [홍보][성신여자대학교] [CATCH-UP] 현업 시나리오 기반 AX직무 역량검사 D-11 NEW 2026.12.21 ~ 2027.01.04 23:00 조회수 110 2026.12.21 진행중 110 2026.12.21",
+      "benefit": "3797 공통 [홍보][성신여자대학교] [CATCH-UP] 현업 시나리오 기반 AX직무 역량검사 D-10 NEW 2026.12.21 ~ 2027.01.04 23:00 조회수 115 2026.12.21 진행중 115 2026.12.21",
       "also_at": []
     },
     {
@@ -46948,7 +47112,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "5688 2027년도 신년하례식 안내 총괄지원팀 2026.12.23 1097 0",
+      "benefit": "5688 2027년도 신년하례식 안내 총괄지원팀 2026.12.23 1232 0",
       "also_at": []
     },
     {
@@ -46982,7 +47146,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "444 2027학년도 캠퍼스간 소속변경 신청 안내(GLOCAL → 서울) 학사팀 2026.12.11 1709 0",
+      "benefit": "444 2027학년도 캠퍼스간 소속변경 신청 안내(GLOCAL → 서울) 학사팀 2026.12.11 1760 0",
       "also_at": []
     },
     {
@@ -47016,7 +47180,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 2027학년도 1학기 전공진입 시행 안내 (KU자유전공학부 및 단과대학 자유전공학부) 학사팀 2026.12.15 1523 2",
+      "benefit": "일반공지 2027학년도 1학기 전공진입 시행 안내 (KU자유전공학부 및 단과대학 자유전공학부) 학사팀 2026.12.15 1565 2",
       "also_at": [
         "https://www.konkuk.ac.kr/bbs/konkuk/234/1214778/artclView.do"
       ]
@@ -47052,7 +47216,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "75 자유전공학부 도우미 학생 One Mentor 4기 (추가) 모집 안내 총관리자 2026.11.25 336 1",
+      "benefit": "75 자유전공학부 도우미 학생 One Mentor 4기 (추가) 모집 안내 총관리자 2026.11.25 344 1",
       "also_at": []
     },
     {
@@ -47120,7 +47284,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [이달의 기부자 26년 11월] 총관리자 2026.12.04 310 0",
+      "benefit": "일반공지 [이달의 기부자 26년 11월] 총관리자 2026.12.04 320 0",
       "also_at": []
     },
     {
@@ -47188,7 +47352,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 학교법인 건국대학교 2027년 신년하례회 및 수상자 안내 총관리자 2026.12.22 357 0",
+      "benefit": "일반공지 학교법인 건국대학교 2027년 신년하례회 및 수상자 안내 총관리자 2026.12.22 384 0",
       "also_at": []
     },
     {
@@ -47358,7 +47522,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2187 마이크로소프트(Microsoft) 서버 긴급 보안 패치 관련 안내 2187 전산정보처 2026.12.10 1872 전산정보처 2026.12.10 1872",
+      "benefit": "2187 마이크로소프트(Microsoft) 서버 긴급 보안 패치 관련 안내 2187 전산정보처 2026.12.10 1903 전산정보처 2026.12.10 1903",
       "also_at": []
     },
     {
@@ -47392,7 +47556,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2188 [학생생활상담소] 겨울방학 동안 나를 알아가는 시간! 2026 심리검사 패키지 신청 안내 2188 학생생활상담소 2026.12.14 1222 학생생활상담소 2026.12.14 1222",
+      "benefit": "2188 [학생생활상담소] 겨울방학 동안 나를 알아가는 시간! 2026 심리검사 패키지 신청 안내 2188 학생생활상담소 2026.12.14 1257 학생생활상담소 2026.12.14 1257",
       "also_at": []
     },
     {
@@ -47426,7 +47590,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2190 웹툰으로 알아보는 상담소 이용 가이드 ⑪탄 - 겨울방학 심리검사 패키지 NEW 2190 학생생활상담소 2026.12.18 702 학생생활상담소 2026.12.18 702",
+      "benefit": "2190 웹툰으로 알아보는 상담소 이용 가이드 ⑪탄 - 겨울방학 심리검사 패키지 NEW 2190 학생생활상담소 2026.12.18 740 학생생활상담소 2026.12.18 740",
       "also_at": []
     },
     {
@@ -47460,7 +47624,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2139 [Central Election Commission] 2027 Sejong University Student Council Election – Online Voting Event 2139 SOS 2026.11.26 38138 SOS 2026.11.26 38138",
+      "benefit": "2139 [Central Election Commission] 2027 Sejong University Student Council Election – Online Voting Event 2139 SOS 2026.11.26 38147 SOS 2026.11.26 38147",
       "also_at": []
     },
     {
@@ -47528,7 +47692,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "982 [세종대학교 화학과] 일반화학 실험 조교 모집 첨부파일 982 자연과학대학 2026.12.10 826 자연과학대학 2026.12.10 826",
+      "benefit": "982 [세종대학교 화학과] 일반화학 실험 조교 모집 첨부파일 982 자연과학대학 2026.12.10 847 자연과학대학 2026.12.10 847",
       "also_at": []
     },
     {
@@ -47562,7 +47726,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "985 [대양휴머니티칼리지] 행정조교 모집 첨부파일 985 대양휴머니티칼리지 행정실 2026.12.15 987 대양휴머니티칼리지 행정실 2026.12.15 987",
+      "benefit": "985 [대양휴머니티칼리지] 행정조교 모집 첨부파일 985 대양휴머니티칼리지 행정실 2026.12.15 1026 대양휴머니티칼리지 행정실 2026.12.15 1026",
       "also_at": []
     },
     {
@@ -47919,7 +48083,7 @@
       "eligibility_reason": "소속 제한 문구 없음 — 원문 확인",
       "dongguk_only": false,
       "requires_card": false,
-      "posted": "2027-01-08",
+      "posted": "2026-12-28",
       "deadline": null,
       "event_date": "2027-01-08",
       "source_id": "snu-events",
@@ -47938,7 +48102,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [서울대미술관]《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. 2027.01.08.(금) 《식물이라는 질문: Why Plants?》 전시 개막식에 초대합니다. [비교문학]서울대 비교",
+      "benefit": "예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 예술의 전당 「크리스토프 에센바흐 & KBS교향악단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세요 2026.12.28.(월) 예술의 전당 「크리스토프 에센바흐 & KBS교",
       "also_at": []
     },
     {
@@ -49129,7 +49293,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "26 [사전직무교육 안내] 2027년 1월 실습 시작 현장실습생 대상_겨울학기(1~2개월), 학기연계(6개월) 학과관리자 2026-10-14 2908",
+      "benefit": "26 [사전직무교육 안내] 2027년 1월 실습 시작 현장실습생 대상_겨울학기(1~2개월), 학기연계(6개월) 학과관리자 2026-10-14 2918",
       "also_at": []
     },
     {
@@ -49163,7 +49327,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "28 [사전직무교육 안내] 2027년 3월 시작 현장실습, 일학습병행 학생 대상 학과관리자 2026-12-09 722",
+      "benefit": "28 [사전직무교육 안내] 2027년 3월 시작 현장실습, 일학습병행 학생 대상 학과관리자 2026-12-09 737",
       "also_at": []
     },
     {
@@ -49231,7 +49395,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "292 [안내] 2026학년도 2학기 정운오IT교양관 지역연계 프로그램 참가 신청 고려대안암동캠퍼스타운 08-06 778",
+      "benefit": "292 [안내] 2026학년도 2학기 정운오IT교양관 지역연계 프로그램 참가 신청 고려대안암동캠퍼스타운 08-06 786",
       "also_at": []
     },
     {
@@ -49739,7 +49903,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1120 [118회 매경TEST / 55회 틴매경TEST] 성적 발표 안내(12. 11. 오전 10시) 2026.12.10 1911",
+      "benefit": "1120 [118회 매경TEST / 55회 틴매경TEST] 성적 발표 안내(12. 11. 오전 10시) 2026.12.10 1956",
       "also_at": []
     },
     {
@@ -49840,7 +50004,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "전체게시판공지 [ 전체게시판공지 ] <민화 12주 클래스> 수강생 모집 안내(~1/3까지 추가모집) 서울평생교육원 2026.11.25 1017 1",
+      "benefit": "전체게시판공지 [ 전체게시판공지 ] <민화 12주 클래스> 수강생 모집 안내(~1/3까지 추가모집) 서울평생교육원 2026.11.25 1046 1",
       "also_at": []
     },
     {
@@ -50050,7 +50214,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1807 일반 [세종앵커사업단][모집] 계약학과(반도체‧소부장, AI‧로보틱스, 디지털콘텐츠) 분야 신규 교과목 개발 참여 교원 모집 안내 NEW 조회수 1354 2026.12.22 첨부파일 1354 2026.12.22 첨부파일",
+      "benefit": "1807 일반 [세종앵커사업단][모집] 계약학과(반도체‧소부장, AI‧로보틱스, 디지털콘텐츠) 분야 신규 교과목 개발 참여 교원 모집 안내 NEW 조회수 1443 2026.12.22 첨부파일 1443 2026.12.22 첨부파일",
       "also_at": []
     },
     {
@@ -50356,7 +50520,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1004 국가 *재게시*[교수학습혁신센터] 2026학년도 동계방학 국가근로장학생 모집 안내(~12/28(월) 오전 까지) 관리자 2026-12-23 218",
+      "benefit": "1004 국가 *재게시*[교수학습혁신센터] 2026학년도 동계방학 국가근로장학생 모집 안내(~12/28(월) 오전 까지) 관리자 2026-12-23 263",
       "also_at": []
     },
     {
@@ -50838,7 +51002,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 교내 주요 정보시스템 다중인증(MFA) 적용 확대 추진 관리자 2026-12-21 160 공지 [서울앵커 평생교육고도화] 피지컬AI 시민학교 참여자 모집(~11/11) 관리자 2026-11-02 546 공지 'AI로 나의 경험을 전자책으로' 수강생 모집 안내(~10/29) 관리자 ",
+      "benefit": "공지 교내 주요 정보시스템 다중인증(MFA) 적용 확대 추진 관리자 2026-12-21 167 공지 [서울앵커 평생교육고도화] 피지컬AI 시민학교 참여자 모집(~11/11) 관리자 2026-11-02 549 공지 'AI로 나의 경험을 전자책으로' 수강생 모집 안내(~10/29) 관리자 ",
       "also_at": []
     },
     {
@@ -50940,7 +51104,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1001 교내 [충무학사] 2026-겨울학기 국가근로장학생(교내) 모집 안내 관리자 2026-12-17 643",
+      "benefit": "1001 교내 [충무학사] 2026-겨울학기 국가근로장학생(교내) 모집 안내 관리자 2026-12-17 670",
       "also_at": []
     },
     {
@@ -51650,7 +51814,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2189 [교수학습개발센터] 2026학년도 집현캠퍼스 만족도 조사 안내 / 2026 Jiphyeon Campus Satisfaction Survey NEW 2189 교수학습개발센터 2026.12.15 3451 교수학습개발센터 2026.12.15 3451",
+      "benefit": "2189 [교수학습개발센터] 2026학년도 집현캠퍼스 만족도 조사 안내 / 2026 Jiphyeon Campus Satisfaction Survey 2189 교수학습개발센터 2026.12.15 3522 교수학습개발센터 2026.12.15 3522",
       "also_at": []
     },
     {
