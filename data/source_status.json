@@ -1,12 +1,12 @@
 {
   "dgu-intern": {
     "last_success": "2026-12-31T12:26:44+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='intern.dongguk.edu', port=443): Max retries exceeded with url: /article/STU_NOTICE/list (Cause): https://intern.dongguk.edu/arti",
+    "fail_count": 1,
     "last_count": 3
   },
   "dgu-deep-notice": {
-    "last_success": "2026-12-31T12:26:40+09:00",
+    "last_success": "2027-01-01T01:56:14+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
@@ -14,112 +14,112 @@
   "dgu-dvic-notice": {
     "last_success": "2026-09-16T20:24:03+09:00",
     "last_error": "RuntimeError: 파싱 결과 0건 (사이트 구조 변경?)",
-    "fail_count": 214,
+    "fail_count": 215,
     "last_count": 0
   },
   "dgu-work-scholarship": {
     "last_success": "2026-12-31T12:26:41+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='scholarship.dongguk.edu', port=443): Max retries exceeded with url: /article/notice/list (Caus): https://scholarship.dongguk.edu",
+    "fail_count": 1,
     "last_count": 2
   },
   "dgu-english": {
     "last_success": "2026-12-31T12:26:42+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='english.dongguk.edu', port=443): Max retries exceeded with url: /article/notice1/list (Caused ): https://english.dongguk.edu/art",
+    "fail_count": 1,
     "last_count": 1
   },
   "dgu-library": {
     "last_success": "2026-12-31T12:26:44+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='lib.dongguk.edu', port=443): Max retries exceeded with url: /pyxis-api/1/bulletin-boards/1/bul): https://lib.dongguk.edu/pyxis-a",
+    "fail_count": 1,
     "last_count": 8
   },
   "dgu-dvic-programs": {
     "last_success": "2026-09-16T20:24:05+09:00",
     "last_error": "RuntimeError: 파싱 결과 0건 (사이트 구조 변경?)",
-    "fail_count": 214,
+    "fail_count": 215,
     "last_count": 4
   },
   "dgu-edulife": {
     "last_success": "2026-12-31T12:26:44+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='edulife.dongguk.edu', port=443): Max retries exceeded with url: /ngrade/site/article/24/list (): https://edulife.dongguk.edu/ngr",
+    "fail_count": 1,
     "last_count": 3
   },
   "dgu-business": {
     "last_success": "2026-12-31T12:26:42+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='sba.dongguk.edu', port=443): Max retries exceeded with url: /article/job/list (Caused by Conne): https://sba.dongguk.edu/article",
+    "fail_count": 1,
     "last_count": 2
   },
   "dgu-econ": {
     "last_success": "2026-12-31T12:26:42+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='econ.dongguk.edu', port=443): Max retries exceeded with url: /article/notice/list (Caused by C): https://econ.dongguk.edu/articl",
+    "fail_count": 1,
     "last_count": 0
   },
   "dgu-campustown-seoul": {
-    "last_success": "2026-12-31T12:26:44+09:00",
+    "last_success": "2027-01-01T01:59:00+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "snu-public-lecture": {
     "last_error": "RuntimeError: 파싱 결과 0건 (사이트 구조 변경?)",
-    "fail_count": 220,
+    "fail_count": 221,
     "last_success": null
   },
   "dgu-general": {
     "last_success": "2026-12-31T12:26:49+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='www.dongguk.edu', port=443): Max retries exceeded with url: /article/GENERALNOTICES/list (Caus): https://www.dongguk.edu/article",
+    "fail_count": 1,
     "last_count": 14
   },
   "dgu-haksa": {
     "last_success": "2026-12-31T12:26:41+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='www.dongguk.edu', port=443): Max retries exceeded with url: /article/HAKSANOTICE/list (Caused ): https://www.dongguk.edu/article",
+    "fail_count": 1,
     "last_count": 8
   },
   "dgu-scholarship": {
     "last_success": "2026-12-31T12:26:43+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='www.dongguk.edu', port=443): Max retries exceeded with url: /article/JANGHAKNOTICE/list (Cause): https://www.dongguk.edu/article",
+    "fail_count": 1,
     "last_count": 18
   },
   "snu-startup-notice": {
-    "last_success": "2026-12-31T12:26:46+09:00",
+    "last_success": "2027-01-01T01:59:15+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 2
   },
   "snu-cba": {
-    "last_success": "2026-12-31T12:26:47+09:00",
+    "last_success": "2027-01-01T01:59:17+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 9
+    "last_count": 8
   },
   "dgu-intl": {
     "last_success": "2026-12-31T12:26:51+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='www.dongguk.edu', port=443): Max retries exceeded with url: /article/INTEXNOTICE/list (Caused ): https://www.dongguk.edu/article",
+    "fail_count": 1,
     "last_count": 5
   },
   "snu-general": {
-    "last_success": "2026-12-31T12:26:53+09:00",
+    "last_success": "2027-01-01T01:59:06+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 2
   },
   "snu-events": {
-    "last_success": "2026-12-31T12:26:46+09:00",
+    "last_success": "2027-01-01T01:59:13+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 12
   },
   "yonsei-events": {
-    "last_success": "2026-12-31T12:26:52+09:00",
+    "last_success": "2027-01-01T01:59:30+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
@@ -127,35 +127,35 @@
   "yonsei-ysb": {
     "last_success": "2026-12-24T12:01:40+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='ysb.yonsei.ac.kr', port=443): Max retries exceeded with url: /ysb/news/notice.do (Caused by Co): https://ysb.yonsei.ac.kr/ysb/ne",
-    "fail_count": 14,
+    "fail_count": 15,
     "last_count": 6
   },
   "yonsei-general": {
-    "last_success": "2026-12-31T12:26:58+09:00",
+    "last_success": "2027-01-01T01:59:28+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 19
+    "last_count": 17
   },
   "snu-econ": {
-    "last_success": "2026-12-31T12:26:52+09:00",
+    "last_success": "2027-01-01T01:59:22+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 10
+    "last_count": 13
   },
   "snu-econ-external": {
-    "last_success": "2026-12-31T12:26:56+09:00",
+    "last_success": "2027-01-01T01:59:24+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 10
+    "last_count": 9
   },
   "yonsei-econ": {
     "last_success": "2026-12-24T12:01:41+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='economics.yonsei.ac.kr', port=443): Max retries exceeded with url: /economics/community/under_): https://economics.yonsei.ac.kr/",
-    "fail_count": 14,
+    "fail_count": 15,
     "last_count": 5
   },
   "korea-event-calendar": {
-    "last_success": "2026-12-31T12:26:56+09:00",
+    "last_success": "2027-01-01T02:01:38+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
@@ -163,11 +163,11 @@
   "korea-general": {
     "last_success": "2026-11-19T12:59:33+09:00",
     "last_error": "RuntimeError: 파싱 결과 0건 (사이트 구조 변경?)",
-    "fail_count": 83,
+    "fail_count": 84,
     "last_count": 8
   },
   "yonsei-venture-notice": {
-    "last_success": "2026-12-31T12:26:52+09:00",
+    "last_success": "2027-01-01T01:59:32+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 5
@@ -175,53 +175,53 @@
   "sogang-general": {
     "last_success": "2026-09-16T20:24:07+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='www.sogang.ac.kr', port=443): Max retries exceeded with url: /api/api/v1/mainKo/BbsData/boardL): https://www.sogang.ac.kr/api/ap",
-    "fail_count": 214,
+    "fail_count": 215,
     "last_count": 13
   },
   "yonsei-venture-external": {
-    "last_success": "2026-12-31T12:26:54+09:00",
+    "last_success": "2027-01-01T01:59:34+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 4
   },
   "korea-startup": {
-    "last_success": "2026-12-31T12:26:57+09:00",
-    "last_error": null,
-    "fail_count": 0,
-    "last_count": 7
-  },
-  "korea-campustown": {
-    "last_success": "2026-12-31T12:27:04+09:00",
+    "last_success": "2027-01-01T02:01:37+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 8
   },
+  "korea-campustown": {
+    "last_success": "2027-01-01T02:01:46+09:00",
+    "last_error": null,
+    "fail_count": 0,
+    "last_count": 6
+  },
   "sogang-student": {
     "last_success": "2026-09-16T20:24:09+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='www.sogang.ac.kr', port=443): Max retries exceeded with url: /api/api/v1/mainKo/BbsData/boardL): https://www.sogang.ac.kr/api/ap",
-    "fail_count": 214,
+    "fail_count": 215,
     "last_count": 0
   },
   "sogang-haksa": {
     "last_success": "2026-09-16T20:24:11+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='www.sogang.ac.kr', port=443): Max retries exceeded with url: /api/api/v1/mainKo/BbsData/boardL): https://www.sogang.ac.kr/api/ap",
-    "fail_count": 214,
+    "fail_count": 215,
     "last_count": 13
   },
   "skku-library": {
     "last_success": "2026-10-23T10:16:14+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='lib.skku.edu', port=443): Max retries exceeded with url: /pyxis-api/1/bulletin-boards/1/bullet): https://lib.skku.edu/pyxis-api/",
-    "fail_count": 137,
+    "fail_count": 138,
     "last_count": 12
   },
   "korea-library": {
     "last_success": "2026-10-30T00:47:00+09:00",
     "last_error": "Blocked: robots.txt 금지: https://library.korea.ac.kr/about/notice/",
-    "fail_count": 124,
+    "fail_count": 125,
     "last_count": 7
   },
   "korea-biz": {
-    "last_success": "2026-12-31T12:27:07+09:00",
+    "last_success": "2027-01-01T02:01:47+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 10
@@ -229,23 +229,23 @@
   "sogang-econ": {
     "last_success": "2026-09-16T20:24:07+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='econ.sogang.ac.kr', port=443): Max retries exceeded with url: /econ/1108/subview.do (Caused by): https://econ.sogang.ac.kr/econ/",
-    "fail_count": 214,
+    "fail_count": 215,
     "last_count": 10
   },
   "sogang-sbs": {
     "last_success": "2026-09-16T20:24:07+09:00",
-    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='sbs.sogang.ac.kr', port=443): Max retries exceeded with url: /sbs/2088/subview.do (Caused by S): https://sbs.sogang.ac.kr/sbs/20",
-    "fail_count": 214,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='sbs.sogang.ac.kr', port=443): Max retries exceeded with url: /sbs/2088/subview.do (Caused by C): https://sbs.sogang.ac.kr/sbs/20",
+    "fail_count": 215,
     "last_count": 10
   },
   "skku-general": {
     "last_success": "2026-12-25T11:55:42+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='www.skku.edu', port=443): Max retries exceeded with url: /skku/campus/skk_comm/notice01.do (Ca): https://www.skku.edu/skku/campu",
-    "fail_count": 12,
+    "fail_count": 13,
     "last_count": 0
   },
   "hanyang-startup": {
-    "last_success": "2026-12-31T12:27:28+09:00",
+    "last_success": "2027-01-01T02:04:36+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 3
@@ -253,17 +253,17 @@
   "skku-biz": {
     "last_success": "2026-12-25T11:56:03+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTP 503): https://biz.skku.edu/bizskk/notice.do",
-    "fail_count": 12,
+    "fail_count": 13,
     "last_count": 0
   },
   "korea-econ-notice": {
     "last_success": "2026-12-31T12:27:04+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='econ2.korea.ac.kr', port=443): Max retries exceeded with url: /econ/community/notice_under.do ): https://econ2.korea.ac.kr/econ/",
+    "fail_count": 1,
     "last_count": 6
   },
   "cau-notice": {
-    "last_success": "2026-12-31T12:27:36+09:00",
+    "last_success": "2027-01-01T02:04:45+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
@@ -271,107 +271,107 @@
   "skku-econ": {
     "last_success": "2026-12-25T11:56:25+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTP 503): https://ecostat.skku.edu/ecostat/notice_under.do",
-    "fail_count": 12,
+    "fail_count": 13,
     "last_count": 0
   },
   "hanyang-general": {
     "last_success": "2026-10-27T10:51:29+09:00",
     "last_error": "HTTPError: HTTP 403 https://www.hanyang.ac.kr/notice_all",
-    "fail_count": 129,
+    "fail_count": 130,
     "last_count": 13
   },
   "hanyang-econ": {
-    "last_success": "2026-12-31T12:27:31+09:00",
+    "last_success": "2027-01-01T02:04:37+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 4
   },
   "hanyang-biz": {
-    "last_success": "2026-12-31T12:27:29+09:00",
+    "last_success": "2027-01-01T02:04:38+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "korea-econ-seminar": {
     "last_success": "2026-12-31T12:27:02+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='econ2.korea.ac.kr', port=443): Max retries exceeded with url: /econ/seminar/notice.do (Caused ): https://econ2.korea.ac.kr/econ/",
+    "fail_count": 1,
     "last_count": 4
   },
   "cau-biz": {
-    "last_success": "2026-12-31T12:27:38+09:00",
+    "last_success": "2027-01-01T02:04:41+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 4
+    "last_count": 2
   },
   "cau-econ": {
     "last_success": "2026-09-16T20:24:12+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='econ.cau.ac.kr', port=443): Max retries exceeded with url: /news/notice/ (Caused by SSLError(S): https://econ.cau.ac.kr/news/not",
-    "fail_count": 214,
+    "fail_count": 215,
     "last_count": 8
   },
   "khu-general": {
-    "last_success": "2026-12-31T12:27:45+09:00",
+    "last_success": "2027-01-01T02:04:43+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 10
+    "last_count": 8
   },
   "khu-goodjob": {
     "last_success": "2026-12-31T12:27:40+09:00",
+    "last_error": "RuntimeError: 요청 실패(HTTP 503): https://goodjob.khu.ac.kr/bbs/board.php?bo_table=s2_5",
+    "fail_count": 1,
+    "last_count": 0
+  },
+  "hufs-library": {
+    "last_success": "2027-01-01T02:04:53+09:00",
+    "last_error": null,
+    "fail_count": 0,
+    "last_count": 4
+  },
+  "khu-econ": {
+    "last_success": "2027-01-01T02:04:48+09:00",
+    "last_error": null,
+    "fail_count": 0,
+    "last_count": 6
+  },
+  "khu-lifelong": {
+    "last_success": "2027-01-01T02:04:50+09:00",
+    "last_error": null,
+    "fail_count": 0,
+    "last_count": 1
+  },
+  "khu-startup-external": {
+    "last_success": "2027-01-01T02:04:46+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
-  "hufs-library": {
-    "last_success": "2026-12-31T12:27:55+09:00",
-    "last_error": null,
-    "fail_count": 0,
-    "last_count": 7
-  },
-  "khu-econ": {
-    "last_success": "2026-12-31T12:27:48+09:00",
-    "last_error": null,
-    "fail_count": 0,
-    "last_count": 10
-  },
-  "khu-lifelong": {
-    "last_success": "2026-12-31T12:27:47+09:00",
-    "last_error": null,
-    "fail_count": 0,
-    "last_count": 2
-  },
-  "khu-startup-external": {
-    "last_success": "2026-12-31T12:27:42+09:00",
-    "last_error": null,
-    "fail_count": 0,
-    "last_count": 2
-  },
   "hufs-general": {
-    "last_success": "2026-12-31T12:27:52+09:00",
+    "last_success": "2027-01-01T02:04:52+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 7
   },
   "hufs-job-programs": {
-    "last_success": "2026-12-31T12:28:00+09:00",
+    "last_success": "2027-01-01T02:04:59+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 6
   },
   "hufs-startup": {
-    "last_success": "2026-12-31T12:27:54+09:00",
+    "last_success": "2027-01-01T02:04:52+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 1
   },
   "hufs-lifelong": {
-    "last_success": "2026-12-31T12:27:57+09:00",
+    "last_success": "2027-01-01T02:04:54+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 2
+    "last_count": 1
   },
   "khu-startup-notice": {
-    "last_success": "2026-12-31T12:27:44+09:00",
+    "last_success": "2027-01-01T02:04:48+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 1
@@ -379,263 +379,263 @@
   "uos-startup-center": {
     "last_success": "2026-11-20T12:54:00+09:00",
     "last_error": "HTTPError: HTTP 404 http://startup.uos.ac.kr/cm/cm-1.php",
-    "fail_count": 81,
+    "fail_count": 82,
     "last_count": 1
   },
   "hongik-career": {
-    "last_success": "2026-12-31T12:29:15+09:00",
+    "last_success": "2027-01-01T02:05:26+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 12
+    "last_count": 6
   },
   "uos-startup-notice": {
-    "last_success": "2026-12-31T12:28:42+09:00",
+    "last_success": "2027-01-01T02:05:43+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 2
+    "last_count": 1
   },
   "hongik-startup-edu": {
-    "last_success": "2026-12-31T12:28:56+09:00",
+    "last_success": "2027-01-01T02:05:18+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 2
+    "last_count": 1
   },
   "uos-general": {
-    "last_success": "2026-12-31T12:28:09+09:00",
+    "last_success": "2027-01-01T02:05:17+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 15
+    "last_count": 10
   },
   "uos-events": {
-    "last_success": "2026-12-31T12:28:49+09:00",
+    "last_success": "2027-01-01T02:05:47+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "konkuk-startup-external": {
-    "last_success": "2026-12-31T12:29:14+09:00",
+    "last_success": "2027-01-01T02:05:32+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "hongik-undergrad": {
-    "last_success": "2026-12-31T12:28:53+09:00",
+    "last_success": "2027-01-01T02:05:14+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 9
+    "last_count": 8
   },
   "konkuk-library": {
-    "last_success": "2026-12-31T12:29:16+09:00",
+    "last_success": "2027-01-01T02:05:34+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 18
+    "last_count": 16
   },
   "konkuk-startup-internal": {
-    "last_success": "2026-12-31T12:29:15+09:00",
+    "last_success": "2027-01-01T02:05:34+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "konkuk-general": {
-    "last_success": "2026-12-31T12:28:59+09:00",
+    "last_success": "2027-01-01T02:05:22+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 10
+    "last_count": 9
   },
   "hongik-event-contest": {
-    "last_success": "2026-12-31T12:28:49+09:00",
+    "last_success": "2027-01-01T02:05:02+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 10
   },
   "konkuk-job": {
-    "last_success": "2026-12-31T12:29:12+09:00",
+    "last_success": "2027-01-01T02:05:30+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 3
   },
   "hongik-notice": {
-    "last_success": "2026-12-31T12:28:55+09:00",
+    "last_success": "2027-01-01T02:05:10+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 9
+    "last_count": 8
   },
   "kookmin-startup": {
-    "last_success": "2026-12-31T12:29:31+09:00",
+    "last_success": "2027-01-01T02:05:44+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "kookmin-biz": {
-    "last_success": "2026-12-31T12:29:51+09:00",
+    "last_success": "2027-01-01T02:05:46+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 17
+    "last_count": 15
   },
   "konkuk-haksa": {
-    "last_success": "2026-12-31T12:29:02+09:00",
+    "last_success": "2027-01-01T02:05:25+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 11
   },
   "ssu-general": {
-    "last_success": "2026-12-31T12:29:33+09:00",
+    "last_success": "2027-01-01T02:05:51+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 14
+    "last_count": 12
   },
   "konkuk-intl": {
-    "last_success": "2026-12-31T12:29:10+09:00",
+    "last_success": "2027-01-01T02:05:32+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 1
   },
   "ssu-job-youth": {
-    "last_success": "2026-12-31T12:29:36+09:00",
+    "last_success": "2027-01-01T02:05:48+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "kookmin-events": {
-    "last_success": "2026-12-31T12:29:28+09:00",
+    "last_success": "2027-01-01T02:05:43+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 2
   },
   "ssu-biz": {
-    "last_success": "2026-12-31T12:29:39+09:00",
+    "last_success": "2027-01-01T02:05:51+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 4
   },
   "ssu-job-programs": {
-    "last_success": "2026-12-31T12:29:39+09:00",
+    "last_success": "2027-01-01T02:05:47+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 5
+    "last_count": 1
   },
   "dku-general": {
-    "last_success": "2026-12-31T12:29:41+09:00",
+    "last_success": "2027-01-01T02:05:52+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 2
   },
   "dku-startup": {
-    "last_success": "2026-12-31T12:29:42+09:00",
+    "last_success": "2027-01-01T02:05:53+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "kookmin-general": {
-    "last_success": "2026-12-31T12:29:30+09:00",
+    "last_success": "2027-01-01T02:05:41+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 18
+    "last_count": 13
   },
   "kookmin-lecture": {
-    "last_success": "2026-12-31T12:29:19+09:00",
+    "last_success": "2027-01-01T02:05:38+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 5
   },
   "campustown-programs": {
-    "last_success": "2026-12-31T12:29:48+09:00",
+    "last_success": "2027-01-01T02:05:58+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 4
   },
   "sejong-general": {
-    "last_success": "2026-12-31T12:29:37+09:00",
+    "last_success": "2027-01-01T02:05:49+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 7
+    "last_count": 5
   },
   "sejong-recruit": {
-    "last_success": "2026-12-31T12:29:45+09:00",
+    "last_success": "2027-01-01T02:05:57+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 8
+    "last_count": 6
   },
   "campustown-notice": {
-    "last_success": "2026-12-31T12:29:50+09:00",
+    "last_success": "2027-01-01T02:05:59+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 2
   },
   "sejong-job": {
-    "last_success": "2026-12-31T12:29:39+09:00",
+    "last_success": "2027-01-01T02:05:51+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 2
+    "last_count": 1
   },
   "seoul-youth-sprt": {
-    "last_success": "2026-12-31T12:29:45+09:00",
+    "last_success": "2027-01-01T02:06:02+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 19
+    "last_count": 18
   },
   "sejong-intl": {
-    "last_success": "2026-12-31T12:29:51+09:00",
+    "last_success": "2027-01-01T02:06:01+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 13
+    "last_count": 10
   },
   "seoul-orang": {
-    "last_success": "2026-12-31T12:30:07+09:00",
+    "last_success": "2027-01-01T02:06:21+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 19
+    "last_count": 18
   },
   "seoul-youth-notice": {
-    "last_success": "2026-12-31T12:29:45+09:00",
+    "last_success": "2027-01-01T02:05:55+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 2
   },
   "sesac-offline": {
-    "last_success": "2026-12-31T12:29:52+09:00",
+    "last_success": "2027-01-01T02:06:22+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "sba-ongoing": {
-    "last_success": "2026-12-31T12:30:14+09:00",
+    "last_success": "2027-01-01T02:06:04+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 10
+    "last_count": 1
   },
   "kstartup-ongoing": {
     "last_success": "2026-12-31T12:29:55+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 파싱 결과 0건 (사이트 구조 변경?)",
+    "fail_count": 1,
     "last_count": 19
   },
   "startupall-events": {
-    "last_success": "2026-12-31T12:29:55+09:00",
+    "last_success": "2027-01-01T02:06:07+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "dcamp-notice": {
-    "last_success": "2026-12-31T12:30:02+09:00",
+    "last_success": "2027-01-01T02:06:13+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "kb-sec-recruit": {
     "last_success": "2026-12-31T12:30:01+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 파싱 결과 0건 (사이트 구조 변경?)",
+    "fail_count": 1,
     "last_count": 1
   },
   "fulbright-news": {
-    "last_success": "2026-12-31T12:29:56+09:00",
+    "last_success": "2027-01-01T02:06:12+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "kita-notice": {
-    "last_success": "2026-12-31T12:29:57+09:00",
+    "last_success": "2027-01-01T02:06:11+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 9
@@ -643,29 +643,29 @@
   "sitedu-apply": {
     "last_success": "2026-11-03T04:05:06+09:00",
     "last_error": "RuntimeError: 파싱 결과 0건 (사이트 구조 변경?)",
-    "fail_count": 116,
+    "fail_count": 117,
     "last_count": 0
   },
   "kofia-recruit": {
     "last_success": "2026-12-31T12:31:21+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do (Caused by Conne): https://www.kofia.or.kr/brd/m_9",
+    "fail_count": 1,
     "last_count": 144
   },
   "job-alio-intern": {
     "last_success": "2026-12-31T12:30:00+09:00",
-    "last_error": null,
-    "fail_count": 0,
+    "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do?work_type=R1060&work_ty): https://job.alio.go.kr/recruit.",
+    "fail_count": 1,
     "last_count": 10
   },
   "sitedu-local": {
     "last_success": "2026-11-03T04:05:08+09:00",
     "last_error": "RuntimeError: 파싱 결과 0건 (사이트 구조 변경?)",
-    "fail_count": 116,
+    "fail_count": 117,
     "last_count": 0
   },
   "shinhan-recruit": {
-    "last_success": "2026-12-31T12:30:00+09:00",
+    "last_success": "2027-01-01T02:06:22+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
@@ -673,17 +673,17 @@
   "koscom-recruit": {
     "last_success": "2026-12-01T06:55:23+09:00",
     "last_error": "RuntimeError: 파싱 결과 0건 (사이트 구조 변경?)",
-    "fail_count": 60,
+    "fail_count": 61,
     "last_count": 0
   },
   "mktest-notice": {
-    "last_success": "2026-12-31T12:30:08+09:00",
+    "last_success": "2027-01-01T02:06:31+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 4
   },
   "kofta-notice": {
-    "last_success": "2026-12-31T12:30:22+09:00",
+    "last_success": "2027-01-01T02:07:08+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
@@ -691,41 +691,41 @@
   "jbedu-notice": {
     "last_success": "2026-11-09T11:27:14+09:00",
     "last_error": "RuntimeError: 요청 실패(('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))): https://www.jbedu.or.kr/user/nd29455.do",
-    "fail_count": 103,
+    "fail_count": 104,
     "last_count": 2
   },
   "work24-training": {
-    "last_success": "2026-12-31T12:30:43+09:00",
+    "last_success": "2027-01-01T02:07:07+09:00",
     "last_error": null,
     "fail_count": 0,
-    "last_count": 73
+    "last_count": 67
   },
   "youth-work-exp": {
     "last_success": "2026-12-04T07:01:35+09:00",
     "last_error": "RuntimeError: 요청 실패(HTTPSConnectionPool(host='yw.work24.go.kr', port=443): Max retries exceeded with url: /c/b/selectWkexBizList.do (Caused ): https://yw.work24.go.kr/c/b/sel",
-    "fail_count": 55,
+    "fail_count": 56,
     "last_count": 0
   },
   "kopo-jungsu-hitech": {
-    "last_success": "2026-12-31T12:30:13+09:00",
+    "last_success": "2027-01-01T02:06:51+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "dbedu-notice": {
-    "last_success": "2026-12-31T12:30:06+09:00",
+    "last_success": "2027-01-01T02:06:35+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "dbedu-apply": {
-    "last_success": "2026-12-31T12:30:08+09:00",
+    "last_success": "2027-01-01T02:06:37+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 0
   },
   "kopo-kangseo-notice": {
-    "last_success": "2026-12-31T12:30:48+09:00",
+    "last_success": "2027-01-01T02:07:32+09:00",
     "last_error": null,
     "fail_count": 0,
     "last_count": 1
