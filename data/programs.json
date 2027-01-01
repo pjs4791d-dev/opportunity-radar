@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T02:09:57+09:00",
-  "count": 1095,
+  "generated_at": "2027-01-01T12:41:11+09:00",
+  "count": 1107,
   "user": {
     "university": "동국대",
     "expected_graduation": null
@@ -72,6 +72,39 @@
       "location": null,
       "state": null,
       "benefit": "KR투자증권 [케이알투자증권] 채권부문 전략금융본부 인턴(채권세틀업무) 채용",
+      "also_at": []
+    },
+    {
+      "id": "83dabe2aa6f5",
+      "title": "하나은행 나라사랑사업부 나라사랑카드 발급소 상시청 (경인)_발급직원 채용",
+      "org": "하나은행(구.KEB하나은행)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43753",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-31",
+      "deadline": "2027-01-04",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 97,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "하나은행(구.KEB하나은행) 하나은행 나라사랑사업부 나라사랑카드 발급소 상시청 (경인)_발급직원 채용",
       "also_at": []
     },
     {
@@ -453,7 +486,7 @@
       "requires_card": false,
       "posted": "2026-12-30",
       "deadline": "2027-01-17",
-      "event_date": "2026-12-30",
+      "event_date": null,
       "source_id": "kofia-recruit",
       "university": null,
       "group": "증권업",
@@ -503,6 +536,39 @@
       "location": null,
       "state": null,
       "benefit": "피데스자산운용 [피데스자산운용] 투자운용본부(마케팅인력) 채용(채용연계형인턴)",
+      "also_at": []
+    },
+    {
+      "id": "4f9fdd40b766",
+      "title": "[IBK투자증권] 인사부 채용 공고",
+      "org": "IBK투자증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43749",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-31",
+      "deadline": "2027-01-08",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 93,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "IBK투자증권 [IBK투자증권] 인사부 채용 공고",
       "also_at": []
     },
     {
@@ -767,6 +833,39 @@
       "location": null,
       "state": null,
       "benefit": "브이아이자산운용 [브이아이자산운용] Quant운용팀 채용 공고",
+      "also_at": []
+    },
+    {
+      "id": "f5d8de62a605",
+      "title": "[한국투자증권] 연금혁신본부 연금컨설팅부 퇴직연금 계리사 채용",
+      "org": "한국투자증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43747",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-31",
+      "deadline": "2027-01-20",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 89,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "한국투자증권 [한국투자증권] 연금혁신본부 연금컨설팅부 퇴직연금 계리사 채용",
       "also_at": []
     },
     {
@@ -1166,6 +1265,39 @@
       "location": null,
       "state": null,
       "benefit": "현대차증권 [현대차증권] 디지털 서비스 기획 및 전략(경력) 담당자",
+      "also_at": []
+    },
+    {
+      "id": "c2298b77ca8f",
+      "title": "[토스증권] 절세 상품 운영 Manager(ISA)",
+      "org": "토스증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43750",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-31",
+      "deadline": "2027-01-31",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 85,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "토스증권 [토스증권] 절세 상품 운영 Manager(ISA)",
       "also_at": []
     },
     {
@@ -3278,7 +3410,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "667 채용 [채용] [JTI코리아] 2027년 상반기 JTI Korea Traineeship 모집 (~1/4) 2026-12-23 2026-12-23 186",
+      "benefit": "667 채용 [채용] [JTI코리아] 2027년 상반기 JTI Korea Traineeship 모집 (~1/4) 2026-12-23 2026-12-23 210",
       "also_at": []
     },
     {
@@ -3462,7 +3594,7 @@
       "requires_card": false,
       "posted": "2026-12-31",
       "deadline": "2027-01-03",
-      "event_date": "2027-01-03",
+      "event_date": null,
       "source_id": "uos-general",
       "university": "서울시립대",
       "group": "중경외시",
@@ -3479,7 +3611,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 [인공지능부트캠프사업단] 대규모 채용전환형 '라포랩스' AI인턴십 (6개월) 모집 차세대운영형인공지능부트캠프사업단 2026-12-31 2494",
+      "benefit": "공지 [인공지능부트캠프사업단] 대규모 채용전환형 '라포랩스' AI인턴십 (6개월) 모집 차세대운영형인공지능부트캠프사업단 2026-12-31 3218",
       "also_at": []
     },
     {
@@ -3711,7 +3843,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "660 채용 [채용] BGF리테일 2027년 동계 채용연계형 인턴 모집 2026-12-03 2026-12-03 202",
+      "benefit": "660 채용 [채용] BGF리테일 2027년 동계 채용연계형 인턴 모집 2026-12-03 2026-12-03 206",
       "also_at": []
     },
     {
@@ -3915,7 +4047,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.28 진행 채용 2027-1학기 자유전공학부 교육연구조교 모집(~1/7까지) 자유전공학부 351",
+      "benefit": "2026.12.28 진행 채용 2027-1학기 자유전공학부 교육연구조교 모집(~1/7까지) 자유전공학부 368",
       "also_at": []
     },
     {
@@ -4482,7 +4614,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 2027년도 자격시험 시행계획 공고 2026.10.19 12565",
+      "benefit": "공지 2027년도 자격시험 시행계획 공고 2026.10.19 12719",
       "also_at": []
     },
     {
@@ -4515,7 +4647,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1121 [118회 매경TEST] 서울지역 고사실 추가 개설 안내 2026.12.11 2669",
+      "benefit": "1121 [118회 매경TEST] 서울지역 고사실 추가 개설 안내 2026.12.11 2739",
       "also_at": []
     },
     {
@@ -4548,7 +4680,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1122 매경플러스 구독 혜택안내 2026.12.18 1582",
+      "benefit": "1122 매경플러스 구독 혜택안내 2026.12.18 1637",
       "also_at": []
     },
     {
@@ -4750,11 +4882,10 @@
       "format": "2027-01-01 ~ 2027-03-01 (204회차)",
       "cost": "167,070 원",
       "location": "서울 강남구",
-      "state": "모집중",
-      "benefit": "모집중 훈련기간 2027-01-01 ~ 2027-03-01 (204회차) 총125시간 서울 강남구 본인부담 167,070 원 근로자원격 원격훈련(인터넷)",
+      "state": "모집마감",
+      "benefit": "모집마감 훈련기간 2027-01-01 ~ 2027-03-01 (204회차) 총125시간 서울 강남구 본인부담 167,070 원 근로자원격 원격훈련(인터넷)",
       "also_at": [
-        "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20263001407865&tracseTme=115&crseTracseSe=C0031&trainstCstmrId=500034225481",
-        "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20263001410017&tracseTme=245&crseTracseSe=C0031&trainstCstmrId=500020024074"
+        "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20263001407865&tracseTme=115&crseTracseSe=C0031&trainstCstmrId=500034225481"
       ]
     },
     {
@@ -4821,8 +4952,8 @@
       "format": "2027-01-01 ~ 2027-03-01 (151회차)",
       "cost": "63,410 원",
       "location": "서울 강남구",
-      "state": "모집중",
-      "benefit": "모집중 훈련기간 2027-01-01 ~ 2027-03-01 (151회차) 총61시간 서울 강남구 본인부담 63,410 원 근로자원격 원격훈련(인터넷)",
+      "state": "모집마감",
+      "benefit": "모집마감 훈련기간 2027-01-01 ~ 2027-03-01 (151회차) 총61시간 서울 강남구 본인부담 63,410 원 근로자원격 원격훈련(인터넷)",
       "also_at": []
     },
     {
@@ -4855,11 +4986,9 @@
       "format": "2027-01-01 ~ 2027-01-30 (115회차)",
       "cost": "22,730 원",
       "location": "서울 강남구",
-      "state": "모집중",
-      "benefit": "모집중 훈련기간 2027-01-01 ~ 2027-01-30 (115회차) 총17시간 서울 강남구 본인부담 22,730 원 근로자원격 원격훈련(인터넷)",
-      "also_at": [
-        "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20263001410016&tracseTme=246&crseTracseSe=C0031&trainstCstmrId=500020024074"
-      ]
+      "state": "모집마감",
+      "benefit": "모집마감 훈련기간 2027-01-01 ~ 2027-01-30 (115회차) 총17시간 서울 강남구 본인부담 22,730 원 근로자원격 원격훈련(인터넷)",
+      "also_at": []
     },
     {
       "id": "d2921e6fb4c2",
@@ -4891,8 +5020,8 @@
       "format": "2027-01-01 ~ 2027-01-30 (115회차)",
       "cost": "34,750 원",
       "location": "서울 강남구",
-      "state": "모집중",
-      "benefit": "모집중 훈련기간 2027-01-01 ~ 2027-01-30 (115회차) 총26시간 서울 강남구 본인부담 34,750 원 근로자원격 원격훈련(인터넷)",
+      "state": "모집마감",
+      "benefit": "모집마감 훈련기간 2027-01-01 ~ 2027-01-30 (115회차) 총26시간 서울 강남구 본인부담 34,750 원 근로자원격 원격훈련(인터넷)",
       "also_at": []
     },
     {
@@ -4925,8 +5054,8 @@
       "format": "2027-01-01 ~ 2027-03-01 (115회차)",
       "cost": "93,560 원",
       "location": "서울 강남구",
-      "state": "모집중",
-      "benefit": "모집중 훈련기간 2027-01-01 ~ 2027-03-01 (115회차) 총90시간 서울 강남구 본인부담 93,560 원 근로자원격 원격훈련(인터넷)",
+      "state": "모집마감",
+      "benefit": "모집마감 훈련기간 2027-01-01 ~ 2027-03-01 (115회차) 총90시간 서울 강남구 본인부담 93,560 원 근로자원격 원격훈련(인터넷)",
       "also_at": [
         "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20263001407880&tracseTme=115&crseTracseSe=C0031&trainstCstmrId=500034225481"
       ]
@@ -4961,8 +5090,8 @@
       "format": "2027-01-01 ~ 2027-03-01 (115회차)",
       "cost": "118,510 원",
       "location": "서울 강남구",
-      "state": "모집중",
-      "benefit": "모집중 훈련기간 2027-01-01 ~ 2027-03-01 (115회차) 총114시간 서울 강남구 본인부담 118,510 원 근로자원격 원격훈련(인터넷)",
+      "state": "모집마감",
+      "benefit": "모집마감 훈련기간 2027-01-01 ~ 2027-03-01 (115회차) 총114시간 서울 강남구 본인부담 118,510 원 근로자원격 원격훈련(인터넷)",
       "also_at": [
         "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20263001407885&tracseTme=115&crseTracseSe=C0031&trainstCstmrId=500034225481"
       ]
@@ -4999,6 +5128,40 @@
       "location": "서울 강동구",
       "state": "모집중",
       "benefit": "모집중 훈련기간 2027-01-04 ~ 2027-02-02 (40회차) 총51시간 서울 강동구 본인부담 74,620 원 근로자원격 원격훈련(인터넷)",
+      "also_at": []
+    },
+    {
+      "id": "3ec866044ae7",
+      "title": "[소방시설관리사] 소방수리학.약제화학 및 소방전기",
+      "org": "고용24 · 뉴엠원격평생교육원",
+      "url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20263001458943&tracseTme=11&crseTracseSe=C0031&trainstCstmrId=500020056877",
+      "section": "trades",
+      "category": "현장·기술직",
+      "subcategory": "설비·전기",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": true,
+      "posted": null,
+      "deadline": null,
+      "event_date": "2027-01-04",
+      "source_id": "work24-training",
+      "university": null,
+      "group": "정부지원",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 65,
+      "keywords": [
+        "정부지원",
+        "현장·기술직",
+        "전기"
+      ],
+      "format": "2027-01-04 ~ 2027-01-29 (11회차)",
+      "cost": "62,910 원",
+      "location": "서울 영등포구",
+      "state": "모집마감",
+      "benefit": "모집마감 훈련기간 2027-01-04 ~ 2027-01-29 (11회차) 총43시간 서울 영등포구 본인부담 62,910 원 근로자원격 원격훈련(인터넷)",
       "also_at": []
     },
     {
@@ -5214,7 +5377,7 @@
       "category": "현장·기술직",
       "subcategory": "공고",
       "eligibility": "yes",
-      "eligibility_reason": "…진행 및 면접코칭 · 사후관리단계 : 미취업자 수강생 관리를 통한 유선, 방문상담 등…",
+      "eligibility_reason": "공개 공고",
       "dongguk_only": false,
       "requires_card": true,
       "posted": null,
@@ -5605,7 +5768,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "30 (양식) 현장실습 전공 인정 확인서 학과관리자 2026-12-31 14",
+      "benefit": "30 (양식) 현장실습 전공 인정 확인서 학과관리자 2026-12-31 74",
       "also_at": []
     },
     {
@@ -5673,7 +5836,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.30 채용 숭실대학교 산학협력단 계약직 직원 채용 공고(연구관리) 경영지원팀 373",
+      "benefit": "2026.12.30 채용 숭실대학교 산학협력단 계약직 직원 채용 공고(연구관리) 경영지원팀 433",
       "also_at": []
     },
     {
@@ -5741,7 +5904,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "496 2027년 웰투시드림재단 청년창업지원사업(7기) 모집 공고 안내 (대학생·유학생 대상) 258 2026.12.24",
+      "benefit": "496 2027년 웰투시드림재단 청년창업지원사업(7기) 모집 공고 안내 (대학생·유학생 대상) 271 2026.12.24",
       "also_at": []
     },
     {
@@ -5775,7 +5938,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2027년 1학기 창업실습 / 창업활동실습 신청 안내 (~2027. 1. 3(일) 24:00) 1,868 2026.12.14",
+      "benefit": "2027년 1학기 창업실습 / 창업활동실습 신청 안내 (~2027. 1. 3(일) 24:00) 1,907 2026.12.14",
       "also_at": []
     },
     {
@@ -6572,7 +6735,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "80 「지방청년인재 재외공관 파견사업」참여자 모집 공고 1479 2026-12-29",
+      "benefit": "80 「지방청년인재 재외공관 파견사업」참여자 모집 공고 1655 2026-12-29",
       "also_at": []
     },
     {
@@ -7144,7 +7307,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "5682 DEEPX NPU Physical AI Challenge 2027 참가자 모집 본 신청 안내 (2026.12.28.~2027. 시스템반도체교육단 2026.12.09 4735 0",
+      "benefit": "5682 DEEPX NPU Physical AI Challenge 2027 참가자 모집 본 신청 안내 (2026.12.28.~2027. 시스템반도체교육단 2026.12.09 4812 0",
       "also_at": []
     },
     {
@@ -7615,7 +7778,9 @@
       "location": "서울 영등포구",
       "state": "모집중",
       "benefit": "모집중 훈련기간 2027-01-09 ~ 2027-03-06 (9회차) 15일, 총90시간 서울 영등포구 본인부담 714,760 원 내일배움카드제(재직자) 구직자도 수강 가능!",
-      "also_at": []
+      "also_at": [
+        "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20260000569001&tracseTme=1&crseTracseSe=C0061&trainstCstmrId=500020019030"
+      ]
     },
     {
       "id": "fd59256fe118",
@@ -8613,7 +8778,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2027 제6회 전국 장애 비장애 대학(원)생 창업경진대회( ~1/10까지 모집) 763 2026.12.22",
+      "benefit": "2027 제6회 전국 장애 비장애 대학(원)생 창업경진대회( ~1/10까지 모집) 779 2026.12.22",
       "also_at": []
     },
     {
@@ -10378,7 +10543,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "360 기타 동국대학교 영어영문학부, 창설 80주년 기념식 성료 학과 관리자 2026-12-09 1475",
+      "benefit": "360 기타 동국대학교 영어영문학부, 창설 80주년 기념식 성료 학과 관리자 2026-12-09 1539",
       "also_at": []
     },
     {
@@ -10923,6 +11088,40 @@
       "location": null,
       "state": null,
       "benefit": "2026.12.09 진행 채용 2027-1학기 글로벌통상학과 교육연구조교 모집 경제통상대학 교학팀 848",
+      "also_at": []
+    },
+    {
+      "id": "f8a7e52a0ec8",
+      "title": "[취업팀] 2027년도 전국 지역인재 7급 수습직원 선발시험 교내 추천자 선발 공고",
+      "org": "동국대학교",
+      "url": "https://www.dongguk.edu/article/GENERALNOTICES/detail/26767471",
+      "section": "campus",
+      "category": "공모전·해커톤",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "동국대 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-31",
+      "deadline": null,
+      "event_date": null,
+      "source_id": "dgu-general",
+      "university": "동국대",
+      "group": "건동홍",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 60,
+      "keywords": [
+        "동국대",
+        "건동홍",
+        "공모전·해커톤"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": null,
       "also_at": []
     },
     {
@@ -11592,7 +11791,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3793 [추천채용/공통][강소기업] 페어몬트 앰버서더 서울 임원실 비서, 객실부 신입 채용 첨부파일 3793 진로취업지원센터 2026.12.04 927 진로취업지원센터 2026.12.04 927",
+      "benefit": "3793 [추천채용/공통][강소기업] 페어몬트 앰버서더 서울 임원실 비서, 객실부 신입 채용 첨부파일 3793 진로취업지원센터 2026.12.04 937 진로취업지원센터 2026.12.04 937",
       "also_at": []
     },
     {
@@ -11760,7 +11959,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "673 홍보 [홍보] LS ACE Academy 1기생 모집 (~1/21) 2026-12-31 2026-12-31 26",
+      "benefit": "673 홍보 [홍보] LS ACE Academy 1기생 모집 (~1/21) 2026-12-31 2026-12-31 41",
       "also_at": []
     },
     {
@@ -11794,7 +11993,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 2027년 지역인재 7급 수습직원 추천대상자 선발 안내 진로취업센터 2026.12.31 98 3",
+      "benefit": "일반공지 2027년 지역인재 7급 수습직원 추천대상자 선발 안내 진로취업센터 2026.12.31 141 3",
       "also_at": []
     },
     {
@@ -11828,7 +12027,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.31 진행 채용 2027-1학기 현장실습학기제 ‘기업’ 참여 안내 현장실습지원센터 110",
+      "benefit": "2026.12.31 진행 채용 2027-1학기 현장실습학기제 ‘기업’ 참여 안내 현장실습지원센터 263",
       "also_at": []
     },
     {
@@ -11967,37 +12166,102 @@
       "also_at": []
     },
     {
-      "id": "6b2bb025c8fa",
-      "title": "세종대학교 일반사무 계약직 모집공고(2027.02.01채용) 자세히 보기",
-      "org": "세종대",
-      "url": "https://www.sejong.ac.kr/kor/intro/notice8.do?mode=view&articleNo=898807&article.offset=0&articleLimit=10",
-      "section": "campus",
+      "id": "ad452c53ffae",
+      "title": "[한국투자증권] 연금혁신본부 퇴직연금 세무전문가(세무사) 경력직 채용",
+      "org": "한국투자증권",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43748",
+      "section": "finance",
       "category": "채용·인턴",
       "subcategory": "공고",
-      "eligibility": "check",
-      "eligibility_reason": "소속 제한 문구 없음 — 원문 확인",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
       "dongguk_only": false,
       "requires_card": false,
-      "posted": "2027-02-01",
-      "deadline": "2027-01-17",
+      "posted": "2026-12-31",
+      "deadline": "2027-01-20",
       "event_date": null,
-      "source_id": "sejong-recruit",
-      "university": "세종대",
-      "group": "국숭세단",
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
       "campus": null,
       "first_seen": "2027-01-01",
       "recurring": null,
       "priority": 59,
       "keywords": [
-        "세종대",
-        "국숭세단",
+        "증권업",
         "채용·인턴"
       ],
       "format": null,
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "986 세종대학교 일반사무 계약직 모집공고(2027.02.01채용) 첨부파일 NEW 986 총무과 2027.01.01 22 총무과 2027.01.01 22",
+      "benefit": "한국투자증권 [한국투자증권] 연금혁신본부 퇴직연금 세무전문가(세무사) 경력직 채용",
+      "also_at": []
+    },
+    {
+      "id": "99a29d52378f",
+      "title": "[한화자산운용] 인프라투자그룹 경력직 채용 (~1/14)",
+      "org": "한화자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43751",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-31",
+      "deadline": "2027-01-14",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 59,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "한화자산운용 [한화자산운용] 인프라투자그룹 경력직 채용 (~1/14)",
+      "also_at": []
+    },
+    {
+      "id": "908beeff5638",
+      "title": "[삼성자산운용] 투자리서치센터 글로벌매크로전략팀 경력 채용 안내 (~1/10)",
+      "org": "삼성자산운용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43752",
+      "section": "finance",
+      "category": "채용·인턴",
+      "subcategory": "리서치 RA",
+      "eligibility": "yes",
+      "eligibility_reason": "공개 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-31",
+      "deadline": "2027-01-10",
+      "event_date": null,
+      "source_id": "kofia-recruit",
+      "university": null,
+      "group": "증권업",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 59,
+      "keywords": [
+        "증권업",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "삼성자산운용 [삼성자산운용] 투자리서치센터 글로벌매크로전략팀 경력 채용 안내 (~1/10)",
       "also_at": []
     },
     {
@@ -12302,7 +12566,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "670 홍보 [홍보] [국제AI실무자격검정원] 제1회 AI 문해력 경진대회 (~1/31, 온라인, 참가비 없음) 2026-12-28 2026-12-28 333",
+      "benefit": "670 홍보 [홍보] [국제AI실무자격검정원] 제1회 AI 문해력 경진대회 (~1/31, 온라인, 참가비 없음) 2026-12-28 2026-12-28 417",
       "also_at": []
     },
     {
@@ -12370,7 +12634,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "290 (English) KU GLOBAL STARTLINK “Global Startup Team Discovery… 고려대안암동캠퍼스타운 05-20 986",
+      "benefit": "290 (English) KU GLOBAL STARTLINK “Global Startup Team Discovery… 고려대안암동캠퍼스타운 05-20 987",
       "also_at": []
     },
     {
@@ -12404,7 +12668,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 KU GLOBAL STARTLINK 「글로벌 창업팀 발굴 · 육성 프로그램」 입주형 창업팀 최종 선정 안내 고려대안암동캠퍼스타운 06-16 1039",
+      "benefit": "공지 KU GLOBAL STARTLINK 「글로벌 창업팀 발굴 · 육성 프로그램」 입주형 창업팀 최종 선정 안내 고려대안암동캠퍼스타운 06-16 1042",
       "also_at": []
     },
     {
@@ -12438,7 +12702,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [2027년 KDT사업] 바이오의약품 핵심소재 실무 부트캠프 1기 훈련생 모집 공고 (국비지원) 총관리자 2026.12.18 825 1",
+      "benefit": "일반공지 [2027년 KDT사업] 바이오의약품 핵심소재 실무 부트캠프 1기 훈련생 모집 공고 (국비지원) 총관리자 2026.12.18 862 1",
       "also_at": []
     },
     {
@@ -13044,7 +13308,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 교내 주요 정보시스템 다중인증(MFA) 적용 확대 추진 관리자 2026-12-21 266 공지 [서울앵커 평생교육고도화] 피지컬AI 시민학교 참여자 모집(~11/11) 관리자 2026-11-02 581 공지 'AI로 나의 경험을 전자책으로' 수강생 모집 안내(~10/29) 관리자 ",
+      "benefit": "공지 교내 주요 정보시스템 다중인증(MFA) 적용 확대 추진 관리자 2026-12-21 300 공지 [서울앵커 평생교육고도화] 피지컬AI 시민학교 참여자 모집(~11/11) 관리자 2026-11-02 589 공지 'AI로 나의 경험을 전자책으로' 수강생 모집 안내(~10/29) 관리자 ",
       "also_at": []
     },
     {
@@ -13186,6 +13450,40 @@
       "also_at": []
     },
     {
+      "id": "d98251ba355a",
+      "title": "중앙도서관 1월 교육 안내",
+      "org": "동국대",
+      "url": "https://lib.dongguk.edu/guide/notice/ry85qtm519ja6is5",
+      "section": "campus",
+      "category": "교육·부트캠프",
+      "subcategory": "공고",
+      "eligibility": "yes",
+      "eligibility_reason": "동국대 공고",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-31",
+      "deadline": null,
+      "event_date": null,
+      "source_id": "dgu-library",
+      "university": "동국대",
+      "group": "건동홍",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 56,
+      "keywords": [
+        "동국대",
+        "건동홍",
+        "교육·부트캠프"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": null,
+      "also_at": []
+    },
+    {
       "id": "50bcf6693a02",
       "title": "채용 2027-1학기 경영대학원 교학팀 교육연구조교 모집",
       "org": "숭실대",
@@ -13216,7 +13514,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.30 진행 채용 2027-1학기 경영대학원 교학팀 교육연구조교 모집 경영대학원 282",
+      "benefit": "2026.12.30 진행 채용 2027-1학기 경영대학원 교학팀 교육연구조교 모집 경영대학원 323",
       "also_at": []
     },
     {
@@ -13284,7 +13582,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "497 학생 창업자 사업자등록 0원 신청·사업장 주소 안내 – 코워크시티 104 2026.12.24",
+      "benefit": "497 학생 창업자 사업자등록 0원 신청·사업장 주소 안내 – 코워크시티 107 2026.12.24",
       "also_at": []
     },
     {
@@ -13318,7 +13616,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "295 Start-Up? Lab-Up!(글로벌 창업교육 프로그램) 설명회 개최 및 참여자 모집 고려대안암동캠퍼스타운 11-30 388",
+      "benefit": "295 Start-Up? Lab-Up!(글로벌 창업교육 프로그램) 설명회 개최 및 참여자 모집 고려대안암동캠퍼스타운 11-30 393",
       "also_at": []
     },
     {
@@ -14343,7 +14641,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2139 아웃바운드 교환학생 프로그램 확대를 위한 재학생 의견 조사 안내 2139 대외협력과 2026.12.02 64225 대외협력과 2026.12.02 64225",
+      "benefit": "2139 아웃바운드 교환학생 프로그램 확대를 위한 재학생 의견 조사 안내 2139 대외협력과 2026.12.02 64237 대외협력과 2026.12.02 64237",
       "also_at": []
     },
     {
@@ -14377,7 +14675,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "985 [공학교육센터] 조교 모집 첨부파일 NEW 985 공학교육센터 2026.12.31 118 공학교육센터 2026.12.31 118",
+      "benefit": "985 [공학교육센터] 조교 모집 첨부파일 NEW 985 공학교육센터 2026.12.31 178 공학교육센터 2026.12.31 178",
       "also_at": []
     },
     {
@@ -14618,6 +14916,40 @@
       "also_at": []
     },
     {
+      "id": "ea71cb06e2a6",
+      "title": "채용 숭실대학교 현장실습지원팀 계약직 직원 모집",
+      "org": "숭실대",
+      "url": "https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%EC%88%AD%EC%8B%A4%EB%8C%80%ED%95%99%EA%B5%90-%ED%98%84%EC%9E%A5%EC%8B%A4%EC%8A%B5%EC%A7%80%EC%9B%90%ED%8C%80-%EA%B3%84%EC%95%BD%EC%A7%81-%EC%A7%81%EC%9B%90-%EB%AA%A8%EC%A7%91&keyword",
+      "section": "campus",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "check",
+      "eligibility_reason": "소속 제한 문구 없음 — 원문 확인",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-31",
+      "deadline": null,
+      "event_date": null,
+      "source_id": "ssu-general",
+      "university": "숭실대",
+      "group": "국숭세단",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 55,
+      "keywords": [
+        "숭실대",
+        "국숭세단",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "2026.12.31 진행 채용 숭실대학교 현장실습지원팀 계약직 직원 모집 총무·인사팀 225",
+      "also_at": []
+    },
+    {
       "id": "62d654eea63b",
       "title": "장학 2027년 (재)협성문화재단 신규 협성장학생 선발 안내(12/14 월~1/4 월)",
       "org": "숭실대",
@@ -14652,6 +14984,40 @@
       "also_at": []
     },
     {
+      "id": "6386885abd73",
+      "title": "채용 2027학년도 숭실대학교 한국기독교박물관 기록물관리팀 계약직 직원 모집(출산휴가 및 육아휴직 대체)",
+      "org": "숭실대",
+      "url": "https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=2027%ED%95%99%EB%85%84%EB%8F%84-%EC%88%AD%EC%8B%A4%EB%8C%80%ED%95%99%EA%B5%90-%ED%95%9C%EA%B5%AD%EA%B8%B0%EB%8F%85%EA%B5%90%EB%B0%95%EB%AC%BC%EA%B4%80-%EA%B8%B0%EB%A1%9D%EB%AC%BC%EA%B4%80%EB%A6%AC&keyword",
+      "section": "campus",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "check",
+      "eligibility_reason": "소속 제한 문구 없음 — 원문 확인",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2026-12-31",
+      "deadline": null,
+      "event_date": null,
+      "source_id": "ssu-general",
+      "university": "숭실대",
+      "group": "국숭세단",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 55,
+      "keywords": [
+        "숭실대",
+        "국숭세단",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "2026.12.31 진행 채용 2027학년도 숭실대학교 한국기독교박물관 기록물관리팀 계약직 직원 모집(출산휴가 및 육아휴직 대체) 총무·인사팀 243",
+      "also_at": []
+    },
+    {
       "id": "f55dd8a0be2e",
       "title": "'첫선' 제1회 AI 등단전 — 학생·입주기업 참여 안내",
       "org": "연세대",
@@ -14682,7 +15048,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "495 '첫선' 제1회 AI 등단전 — 학생·입주기업 참여 안내 173 2026.12.24",
+      "benefit": "495 '첫선' 제1회 AI 등단전 — 학생·입주기업 참여 안내 179 2026.12.24",
       "also_at": []
     },
     {
@@ -15425,6 +15791,40 @@
       "also_at": []
     },
     {
+      "id": "6b2bb025c8fa",
+      "title": "세종대학교 일반사무 계약직 모집공고(2027.02.01채용) 자세히 보기",
+      "org": "세종대",
+      "url": "https://www.sejong.ac.kr/kor/intro/notice8.do?mode=view&articleNo=898807&article.offset=0&articleLimit=10",
+      "section": "campus",
+      "category": "채용·인턴",
+      "subcategory": "공고",
+      "eligibility": "check",
+      "eligibility_reason": "소속 제한 문구 없음 — 원문 확인",
+      "dongguk_only": false,
+      "requires_card": false,
+      "posted": "2027-02-01",
+      "deadline": null,
+      "event_date": null,
+      "source_id": "sejong-recruit",
+      "university": "세종대",
+      "group": "국숭세단",
+      "campus": null,
+      "first_seen": "2027-01-01",
+      "recurring": null,
+      "priority": 55,
+      "keywords": [
+        "세종대",
+        "국숭세단",
+        "채용·인턴"
+      ],
+      "format": null,
+      "cost": null,
+      "location": null,
+      "state": null,
+      "benefit": "986 세종대학교 일반사무 계약직 모집공고(2027.02.01채용) 첨부파일 NEW 986 총무과 2027.01.01 229 총무과 2027.01.01 229",
+      "also_at": []
+    },
+    {
       "id": "52ad7cf64124",
       "title": "[중앙도서관]연구데이터 워크숍 개최 안내 [중앙도서관]연구데이터 워크숍 개최 안내 2027.01.08.(금) 서울대학교 중앙도서관은 연구데이터 관리 제도에 대한 이해를 높이고 연구데이터 관리·공유·활용 역량을 강화하기 위해 「연구데이터 워크숍」을 개최합니다.",
       "org": "서울대",
@@ -15523,7 +15923,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 ★ 마음이 복잡한 날엔? 24시간 상담 '에필굿' ★ 인재개발실 2026-12-31 4855",
+      "benefit": "공지 ★ 마음이 복잡한 날엔? 24시간 상담 '에필굿' ★ 인재개발실 2026-12-31 5015",
       "also_at": []
     },
     {
@@ -15795,7 +16195,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 교내 주요 정보시스템 다중인증(MFA) 적용 확대 추진 관리자 2026-12-21 266 공지 [서울앵커 평생교육고도화] 피지컬AI 시민학교 참여자 모집(~11/11) 관리자 2026-11-02 581 공지 'AI로 나의 경험을 전자책으로' 수강생 모집 안내(~10/29) 관리자 ",
+      "benefit": "공지 교내 주요 정보시스템 다중인증(MFA) 적용 확대 추진 관리자 2026-12-21 300 공지 [서울앵커 평생교육고도화] 피지컬AI 시민학교 참여자 모집(~11/11) 관리자 2026-11-02 589 공지 'AI로 나의 경험을 전자책으로' 수강생 모집 안내(~10/29) 관리자 ",
       "also_at": []
     },
     {
@@ -15931,7 +16331,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "172 경영관 겨울방학 중 교내 시설환경 개선공사 안내(12.15.(화)~2.28.(일)) 학과 관리자 2026-11-20 1326",
+      "benefit": "172 경영관 겨울방학 중 교내 시설환경 개선공사 안내(12.15.(화)~2.28.(일)) 학과 관리자 2026-11-20 1336",
       "also_at": []
     },
     {
@@ -15999,7 +16399,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [교육생모집] 2027년 건국대학교 치유농업사(2급) 양성과정 총관리자 2026.12.11 1213 4",
+      "benefit": "일반공지 [교육생모집] 2027년 건국대학교 치유농업사(2급) 양성과정 총관리자 2026.12.11 1252 4",
       "also_at": []
     },
     {
@@ -18474,7 +18874,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [현장실습지원센터] 2027학년도 2학기 국외 현장실습학기제(호주) 모집안내 (2027/1/11(월) 오전 9시까지) 진로취업센터 2026.12.14 1302 2",
+      "benefit": "일반공지 [현장실습지원센터] 2027학년도 2학기 국외 현장실습학기제(호주) 모집안내 (2027/1/11(월) 오전 9시까지) 진로취업센터 2026.12.14 1323 2",
       "also_at": []
     },
     {
@@ -18508,7 +18908,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 2027. 3. 1.자 건국대학교 일반직원 채용 공고 진로취업센터 2026.12.23 1562 0",
+      "benefit": "일반공지 2027. 3. 1.자 건국대학교 일반직원 채용 공고 진로취업센터 2026.12.23 1628 0",
       "also_at": []
     },
     {
@@ -18812,7 +19212,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026년 연세대 대학원생 창업자를 찾습니다! (창업지원금 최대 100만원 지급) /~1.7.마감 1,750 2026.12.16",
+      "benefit": "2026년 연세대 대학원생 창업자를 찾습니다! (창업지원금 최대 100만원 지급) /~1.7.마감 1,782 2026.12.16",
       "also_at": []
     },
     {
@@ -18948,7 +19348,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3806 공통 (홍보)[2027 공공기관 채용정보박람회] 박람회 개최 안내 D-20 NEW 2026.12.28 ~ 2027.01.21 조회수 357 2026.12.28 진행중 357 2026.12.28",
+      "benefit": "3806 공통 (홍보)[2027 공공기관 채용정보박람회] 박람회 개최 안내 D-19 NEW 2026.12.28 ~ 2027.01.21 조회수 412 2026.12.28 진행중 412 2026.12.28",
       "also_at": []
     },
     {
@@ -18982,7 +19382,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3807 공통 [홍보] 「군산콘텐츠팩토리」시설 홍보 D-30 NEW 2026.12.28 ~ 2027.01.31 조회수 65 2026.12.28 첨부파일 진행중 65 2026.12.28 첨부파일",
+      "benefit": "3807 공통 [홍보] 「군산콘텐츠팩토리」시설 홍보 D-29 NEW 2026.12.28 ~ 2027.01.31 조회수 77 2026.12.28 첨부파일 진행중 77 2026.12.28 첨부파일",
       "also_at": []
     },
     {
@@ -19016,7 +19416,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3810 공통 2027 충청 유니버시아드대회 대학생 자원봉사자 추가모집 D-150 NEW 2026.12.29 ~ 2027.05.31 조회수 262 2026.12.29 진행중 262 2026.12.29",
+      "benefit": "3810 공통 2027 충청 유니버시아드대회 대학생 자원봉사자 추가모집 D-149 NEW 2026.12.29 ~ 2027.05.31 조회수 304 2026.12.29 진행중 304 2026.12.29",
       "also_at": []
     },
     {
@@ -19050,7 +19450,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3811 공통 지방청년인재 재외공간 파견 사업 추천자 모집 D-12 NEW 2026.12.29 ~ 2027.01.13 조회수 165 2026.12.29 진행중 165 2026.12.29",
+      "benefit": "3811 공통 지방청년인재 재외공간 파견 사업 추천자 모집 D-11 NEW 2026.12.29 ~ 2027.01.13 조회수 184 2026.12.29 진행중 184 2026.12.29",
       "also_at": []
     },
     {
@@ -20050,7 +20450,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "350 [입학] 2027학년도 전기 대학원 외국인전형(신입학) 2차 모집요강 안내 외국인학생센터 2026.12.07 1027 2",
+      "benefit": "350 [입학] 2027학년도 전기 대학원 외국인전형(신입학) 2차 모집요강 안내 외국인학생센터 2026.12.07 1048 2",
       "also_at": []
     },
     {
@@ -20193,7 +20593,7 @@
     },
     {
       "id": "0c784e9d0fc8",
-      "title": "교내채용 [글로벌공생사업단] 미래혁신단 글로벌공생사업단 계약직원 모집 2026.12.26 글로벌공생사업단 유영인 조회수 9876",
+      "title": "교내채용 [글로벌공생사업단] 미래혁신단 글로벌공생사업단 계약직원 모집 2026.12.26 글로벌공생사업단 유영인 조회수 11081",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/10/12773/view.do?currentPageNo=1",
       "section": "campus",
@@ -20222,7 +20622,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "교내채용 [글로벌공생사업단] 미래혁신단 글로벌공생사업단 계약직원 모집 2026.12.26 글로벌공생사업단 유영인 조회수 9876",
+      "benefit": "교내채용 [글로벌공생사업단] 미래혁신단 글로벌공생사업단 계약직원 모집 2026.12.26 글로벌공생사업단 유영인 조회수 11081",
       "also_at": []
     },
     {
@@ -20501,7 +20901,7 @@
     },
     {
       "id": "81811d6e5e4e",
-      "title": "8388 [융합과학기술원 앵커사업단] 2026 보물섬 로컬 비즈 LAB 참가팀 모집 | 팀 당 최고 200만원 지원 새글 모집 조회수 174 작성일 2026.12.26 융합과학기술원 앵커사업단",
+      "title": "8388 [융합과학기술원 앵커사업단] 2026 보물섬 로컬 비즈 LAB 참가팀 모집 | 팀 당 최고 200만원 지원 새글 모집 조회수 175 작성일 2026.12.26 융합과학기술원 앵커사업단",
       "org": "연세대",
       "url": "https://www.yonsei.ac.kr/bbs/sc/58/945090/artclView.do",
       "section": "campus",
@@ -20530,7 +20930,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "8388 [융합과학기술원 앵커사업단] 2026 보물섬 로컬 비즈 LAB 참가팀 모집 | 팀 당 최고 200만원 지원 새글 모집 조회수 174 작성일 2026.12.26 융합과학기술원 앵커사업단",
+      "benefit": "8388 [융합과학기술원 앵커사업단] 2026 보물섬 로컬 비즈 LAB 참가팀 모집 | 팀 당 최고 200만원 지원 새글 모집 조회수 175 작성일 2026.12.26 융합과학기술원 앵커사업단",
       "also_at": []
     },
     {
@@ -20703,7 +21103,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 일반 [일반] 2027년 DB김준기문화재단 드림리더 장학생 모집 안내(~2027.1.7.) 2026-12-24 / 1073 2026-12-24 1073",
+      "benefit": "공지 일반 [일반] 2027년 DB김준기문화재단 드림리더 장학생 모집 안내(~2027.1.7.) 2026-12-24 / 1141 2026-12-24 1141",
       "also_at": []
     },
     {
@@ -20839,7 +21239,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.24 진행 비교과·행사 숭실대학교 발전기금 서포터즈 ‘디어슈클럽’ 3기 모집(~1/8(금) 23:59까지) 대외협력팀 1065",
+      "benefit": "2026.12.24 진행 비교과·행사 숭실대학교 발전기금 서포터즈 ‘디어슈클럽’ 3기 모집(~1/8(금) 23:59까지) 대외협력팀 1091",
       "also_at": []
     },
     {
@@ -21118,7 +21518,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3814 공통 [홍보][교육비무료 + 훈련수당지급] AI 활용 해외 온라인플랫폼 마케터 양성과정 D-6 NEW 2026.12.31 ~ 2027.01.06 23:00 조회수 74 2026.12.31 진행중 74 2026.12.31",
+      "benefit": "3814 공통 [홍보][교육비무료 + 훈련수당지급] AI 활용 해외 온라인플랫폼 마케터 양성과정 D-5 NEW 2026.12.31 ~ 2027.01.06 23:00 조회수 165 2026.12.31 진행중 165 2026.12.31",
       "also_at": []
     },
     {
@@ -21222,7 +21622,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1768 입찰 [제26-72호] 서울캠퍼스 26-2차 교육환경개선 산업디자인전공 소프트웨어 5종 라이선스 구입 NEW 조회수 665 2026.12.30 665 2026.12.30",
+      "benefit": "1768 입찰 [제26-72호] 서울캠퍼스 26-2차 교육환경개선 산업디자인전공 소프트웨어 5종 라이선스 구입 NEW 조회수 755 2026.12.30 755 2026.12.30",
       "also_at": []
     },
     {
@@ -21295,7 +21695,7 @@
     },
     {
       "id": "a5691b189cc7",
-      "title": "장학공지 2027년 인천공항 가치점프 7기 대학생 교육봉사자 모집 공고 2026.12.24 인천공항 가치점프 운영사무국 황새롬 조회수 19600",
+      "title": "장학공지 2027년 인천공항 가치점프 7기 대학생 교육봉사자 모집 공고 2026.12.24 인천공항 가치점프 운영사무국 황새롬 조회수 20859",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12765/view.do?currentPageNo=1",
       "section": "campus",
@@ -21324,7 +21724,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "장학공지 2027년 인천공항 가치점프 7기 대학생 교육봉사자 모집 공고 2026.12.24 인천공항 가치점프 운영사무국 황새롬 조회수 19600",
+      "benefit": "장학공지 2027년 인천공항 가치점프 7기 대학생 교육봉사자 모집 공고 2026.12.24 인천공항 가치점프 운영사무국 황새롬 조회수 20859",
       "also_at": []
     },
     {
@@ -21629,7 +22029,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "상단고정 2027년 서울청년정책네트워크 참여자 모집 5650 2026-12-10",
+      "benefit": "상단고정 2027년 서울청년정책네트워크 참여자 모집 5758 2026-12-10",
       "also_at": []
     },
     {
@@ -21730,7 +22130,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[신규모집!] 2027년 연세대학교 캠퍼스타운 에스큐브 입주기업 선발 창업경진대회(~1.14 까지) 8,010 2026.12.18",
+      "benefit": "[신규모집!] 2027년 연세대학교 캠퍼스타운 에스큐브 입주기업 선발 창업경진대회(~1.14 까지) 8,260 2026.12.18",
       "also_at": [
         "https://campustown.seoul.go.kr/site/main/board/university_news/3418?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=university_news&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
       ]
@@ -22083,7 +22483,7 @@
     },
     {
       "id": "c17f5ac77ed1",
-      "title": "행사·활동·이벤트 공지 2026학년도 서울 동북권 대학연합 창업캠프 신청 안내 2026.12.31 기업가정신창업허브 배스완 조회수 534",
+      "title": "행사·활동·이벤트 공지 2026학년도 서울 동북권 대학연합 창업캠프 신청 안내 2026.12.31 기업가정신창업허브 배스완 조회수 1087",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/9/12787/view.do?currentPageNo=1",
       "section": "campus",
@@ -22112,7 +22512,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "행사·활동·이벤트 공지 2026학년도 서울 동북권 대학연합 창업캠프 신청 안내 2026.12.31 기업가정신창업허브 배스완 조회수 534",
+      "benefit": "행사·활동·이벤트 공지 2026학년도 서울 동북권 대학연합 창업캠프 신청 안내 2026.12.31 기업가정신창업허브 배스완 조회수 1087",
       "also_at": []
     },
     {
@@ -22316,7 +22716,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 일반 [일반] 2027-2028 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 안내(~1/15) 2026-12-28 / 347 2026-12-28 347",
+      "benefit": "공지 일반 [일반] 2027-2028 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 안내(~1/15) 2026-12-28 / 380 2026-12-28 380",
       "also_at": [
         "https://econ.snu.ac.kr/announcement/notice?bm=v&bbsidx=11824",
         "https://www.sejong.ac.kr/kor/intro/notice4.do?mode=view&articleNo=898450&article.offset=0&articleLimit=10"
@@ -22421,7 +22821,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.28 진행 채용 인문대학 교육연구조교 모집 (2027-1학기) 인문대학 367",
+      "benefit": "2026.12.28 진행 채용 인문대학 교육연구조교 모집 (2027-1학기) 인문대학 395",
       "also_at": []
     },
     {
@@ -22528,7 +22928,7 @@
     },
     {
       "id": "7a85a64c6d88",
-      "title": "장학공지 2027학년도 정수장학회 장학생 선발 안내 2026.12.24 학생지원팀 황새롬 조회수 21649",
+      "title": "장학공지 2027학년도 정수장학회 장학생 선발 안내 2026.12.24 학생지원팀 황새롬 조회수 23019",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12769/view.do?currentPageNo=1",
       "section": "campus",
@@ -22557,7 +22957,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "장학공지 2027학년도 정수장학회 장학생 선발 안내 2026.12.24 학생지원팀 황새롬 조회수 21649",
+      "benefit": "장학공지 2027학년도 정수장학회 장학생 선발 안내 2026.12.24 학생지원팀 황새롬 조회수 23019",
       "also_at": []
     },
     {
@@ -22698,7 +23098,7 @@
     },
     {
       "id": "7dbaf4ac321d",
-      "title": "8385 2027-2028 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 안내 장학 조회수 258 작성일 2026.12.22 학생지원팀(장학)",
+      "title": "8385 2027-2028 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 안내 장학 조회수 262 작성일 2026.12.22 학생지원팀(장학)",
       "org": "연세대",
       "url": "https://www.yonsei.ac.kr/bbs/sc/58/945074/artclView.do",
       "section": "campus",
@@ -22727,7 +23127,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "8385 2027-2028 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 안내 장학 조회수 258 작성일 2026.12.22 학생지원팀(장학)",
+      "benefit": "8385 2027-2028 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 안내 장학 조회수 262 작성일 2026.12.22 학생지원팀(장학)",
       "also_at": []
     },
     {
@@ -23429,7 +23829,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 일반 [일반] 2027년 Power Engineering School(PES) Summer Camp(35기) 참가 신청 안내(~1/13) 2026-12-24 / 339 2026-12-24 339",
+      "benefit": "공지 일반 [일반] 2027년 Power Engineering School(PES) Summer Camp(35기) 참가 신청 안내(~1/13) 2026-12-24 / 358 2026-12-24 358",
       "also_at": []
     },
     {
@@ -24224,7 +24624,7 @@
     },
     {
       "id": "438a8a0d75fd",
-      "title": "947 [서울 앵커 캠퍼스타운] 2027년 서울 임팩트 트랙 시스템 경진대회 참여기업 모집 창업지원단 1526 2026-12-10",
+      "title": "947 [서울 앵커 캠퍼스타운] 2027년 서울 임팩트 트랙 시스템 경진대회 참여기업 모집 창업지원단 1532 2026-12-10",
       "org": "서울시립대",
       "url": "https://www.uos.ac.kr/korColumn/view.do?list_id=FA35&seq=974&identified=anonymous",
       "section": "campus",
@@ -24253,7 +24653,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "947 [서울 앵커 캠퍼스타운] 2027년 서울 임팩트 트랙 시스템 경진대회 참여기업 모집 창업지원단 1526 2026-12-10",
+      "benefit": "947 [서울 앵커 캠퍼스타운] 2027년 서울 임팩트 트랙 시스템 경진대회 참여기업 모집 창업지원단 1532 2026-12-10",
       "also_at": []
     },
     {
@@ -24900,7 +25300,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3812 공통 [홍보] 국가기술자격 출제기준 개정사항 안내 및 ICT자격 안내 D-364 NEW 2026.12.30 ~ 2027.12.31 조회수 80 2026.12.30 첨부파일 진행중 80 2026.12.30 첨부파일",
+      "benefit": "3812 공통 [홍보] 국가기술자격 출제기준 개정사항 안내 및 ICT자격 안내 D-363 NEW 2026.12.30 ~ 2027.12.31 조회수 99 2026.12.30 첨부파일 진행중 99 2026.12.30 첨부파일",
       "also_at": [
         "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=162326&article.offset=0&articleLimit=10"
       ]
@@ -25006,7 +25406,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 2026년 학생창업 전수조사(2차) 및 지원안내(~2/2) 글로벌창업지원단 2026.12.29 1456 2",
+      "benefit": "일반공지 2026년 학생창업 전수조사(2차) 및 지원안내(~2/2) 글로벌창업지원단 2026.12.29 1556 2",
       "also_at": []
     },
     {
@@ -25587,7 +25987,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 장학 [장학] 2027학년도 1학기 대학원 선한인재장학생 신청 및 선발 안내(~2027. 3. 5.) 2026-12-30 / 184 2026-12-30 184",
+      "benefit": "공지 장학 [장학] 2027학년도 1학기 대학원 선한인재장학생 신청 및 선발 안내(~2027. 3. 5.) 2026-12-30 / 242 2026-12-30 242",
       "also_at": []
     },
     {
@@ -26948,7 +27348,7 @@
     },
     {
       "id": "4f02c73ad89b",
-      "title": "특강공지 [기후변화대응사업단] 2026학년도 SKILL-UP - AI 윈터스쿨Ⅰ : AI 에이전트 과정 참가자 모집 2026.12.23 기후변화대응사업단 오명혜 조회수 20456",
+      "title": "특강공지 [기후변화대응사업단] 2026학년도 SKILL-UP - AI 윈터스쿨Ⅰ : AI 에이전트 과정 참가자 모집 2026.12.23 기후변화대응사업단 오명혜 조회수 21681",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/6/12764/view.do?currentPageNo=1",
       "section": "campus",
@@ -26977,12 +27377,12 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "특강공지 [기후변화대응사업단] 2026학년도 SKILL-UP - AI 윈터스쿨Ⅰ : AI 에이전트 과정 참가자 모집 2026.12.23 기후변화대응사업단 오명혜 조회수 20456",
+      "benefit": "특강공지 [기후변화대응사업단] 2026학년도 SKILL-UP - AI 윈터스쿨Ⅰ : AI 에이전트 과정 참가자 모집 2026.12.23 기후변화대응사업단 오명혜 조회수 21681",
       "also_at": []
     },
     {
       "id": "e2baa68d7238",
-      "title": "특강공지 [기후변화대응사업단] 2026학년도 스킬업(Skill-up) AI 윈터스쿨 Ⅱ : AI 크리에이터 과정 참가자 모집 2026.12.28 기후변화대응사업단 김동윤 조회수 8047",
+      "title": "특강공지 [기후변화대응사업단] 2026학년도 스킬업(Skill-up) AI 윈터스쿨 Ⅱ : AI 크리에이터 과정 참가자 모집 2026.12.28 기후변화대응사업단 김동윤 조회수 9177",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/6/12780/view.do?currentPageNo=1",
       "section": "campus",
@@ -27011,7 +27411,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "특강공지 [기후변화대응사업단] 2026학년도 스킬업(Skill-up) AI 윈터스쿨 Ⅱ : AI 크리에이터 과정 참가자 모집 2026.12.28 기후변화대응사업단 김동윤 조회수 8047",
+      "benefit": "특강공지 [기후변화대응사업단] 2026학년도 스킬업(Skill-up) AI 윈터스쿨 Ⅱ : AI 크리에이터 과정 참가자 모집 2026.12.28 기후변화대응사업단 김동윤 조회수 9177",
       "also_at": []
     },
     {
@@ -27249,7 +27649,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 겨울방학 비자연장&변경 단체접수 안내 / Winter Group Application for Visa Extension&Change / 寒假 签证延期 & 变更团体申请通知 첨부파일 공지 SOS 2026.12.11 174815 SOS 2026.12.11 174815",
+      "benefit": "공지 겨울방학 비자연장&변경 단체접수 안내 / Winter Group Application for Visa Extension&Change / 寒假 签证延期 & 变更团体申请通知 첨부파일 공지 SOS 2026.12.11 174842 SOS 2026.12.11 174842",
       "also_at": []
     },
     {
@@ -27283,7 +27683,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2145 2027-2028 브루나이 정부초청(BDGS) 장학생 선발 안내 첨부파일 2145 대외협력과 2026.12.16 32797 대외협력과 2026.12.16 32797",
+      "benefit": "2145 2027-2028 브루나이 정부초청(BDGS) 장학생 선발 안내 첨부파일 2145 대외협력과 2026.12.16 32826 대외협력과 2026.12.16 32826",
       "also_at": []
     },
     {
@@ -27366,7 +27766,7 @@
       "eligibility_reason": "소속 제한 문구 없음 — 원문 확인",
       "dongguk_only": false,
       "requires_card": false,
-      "posted": "2026-12-31",
+      "posted": "2027-01-01",
       "deadline": null,
       "event_date": null,
       "source_id": "uos-general",
@@ -27385,12 +27785,12 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 📚취업 후 AI를 마음껏 쓸 수 있을까요...⁉️ 100만원 상금 [프로젝트형 DX] 프로그램 인재개발실 2026-12-31 9594",
+      "benefit": "공지 📚취업 후 AI를 마음껏 쓸 수 있을까요...⁉️ 100만원 상금 [프로젝트형 DX] 프로그램 인재개발실 2027-01-01 9780",
       "also_at": []
     },
     {
       "id": "248604f30181",
-      "title": "일반공지 2027학년도 국가장학금 지원구간 개편에 따른 연세장학금 지급 기준 변경 안내 신촌/국제 조회수 1420 작성일 2026.12.04 학생지원팀(장학)",
+      "title": "일반공지 2027학년도 국가장학금 지원구간 개편에 따른 연세장학금 지급 기준 변경 안내 신촌/국제 조회수 1423 작성일 2026.12.04 학생지원팀(장학)",
       "org": "연세대",
       "url": "https://www.yonsei.ac.kr/bbs/sc/58/944800/artclView.do",
       "section": "campus",
@@ -27419,7 +27819,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 2027학년도 국가장학금 지원구간 개편에 따른 연세장학금 지급 기준 변경 안내 신촌/국제 조회수 1420 작성일 2026.12.04 학생지원팀(장학)",
+      "benefit": "일반공지 2027학년도 국가장학금 지원구간 개편에 따른 연세장학금 지급 기준 변경 안내 신촌/국제 조회수 1423 작성일 2026.12.04 학생지원팀(장학)",
       "also_at": []
     },
     {
@@ -27591,7 +27991,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "3809 공통 [모집] 2027년 병무홍보요원(청춘예찬 기자단) 모집 D-7 NEW 2026.12.28 ~ 2027.01.08 조회수 228 2026.12.28 진행중 228 2026.12.28",
+      "benefit": "3809 공통 [모집] 2027년 병무홍보요원(청춘예찬 기자단) 모집 D-6 NEW 2026.12.28 ~ 2027.01.08 조회수 278 2026.12.28 진행중 278 2026.12.28",
       "also_at": []
     },
     {
@@ -28578,7 +28978,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 [교육부 Ministry of Edu.] 외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」 Guide on Sexual Harrassment and Sexual Violence for Int'l Students 첨부파일 공지 SOS 2026.12.16 156579 SOS 202",
+      "benefit": "공지 [교육부 Ministry of Edu.] 외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」 Guide on Sexual Harrassment and Sexual Violence for Int'l Students 첨부파일 공지 SOS 2026.12.16 156615 SOS 202",
       "also_at": []
     },
     {
@@ -28612,7 +29012,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 [교육부 Ministry of Edu.] 외국인을 위한 마약류 예방 가이드 / Narcotics Prevention Guide for Foreigners 첨부파일 공지 SOS 2026.12.16 151083 SOS 2026.12.16 151083",
+      "benefit": "공지 [교육부 Ministry of Edu.] 외국인을 위한 마약류 예방 가이드 / Narcotics Prevention Guide for Foreigners 첨부파일 공지 SOS 2026.12.16 151121 SOS 2026.12.16 151121",
       "also_at": []
     },
     {
@@ -28729,7 +29129,7 @@
       "eligibility_reason": "소속 제한 문구 없음 — 원문 확인",
       "dongguk_only": false,
       "requires_card": false,
-      "posted": "2026-12-31",
+      "posted": "2027-01-01",
       "deadline": null,
       "event_date": null,
       "source_id": "uos-general",
@@ -28748,7 +29148,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 📌AI로 완성하는 포트폴리오 제작 스킬📌 교육 - 캔바 공식 엔터프라이즈 트레이닝 파트너 이지쌤 인재개발실 2026-12-31 7766",
+      "benefit": "공지 📌AI로 완성하는 포트폴리오 제작 스킬📌 교육 - 캔바 공식 엔터프라이즈 트레이닝 파트너 이지쌤 인재개발실 2027-01-01 7925",
       "also_at": []
     },
     {
@@ -28782,7 +29182,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 [인공지능혁신융합대학사업단] 성균관대학교 2026년 AICOSS 창업 릴레이 전문 특강 X AWS 교육 신청 안내(~27.1.3.까지) 인공지능혁신융합대학사업단 2026-12-30 4510",
+      "benefit": "공지 [인공지능혁신융합대학사업단] 성균관대학교 2026년 AICOSS 창업 릴레이 전문 특강 X AWS 교육 신청 안내(~27.1.3.까지) 인공지능혁신융합대학사업단 2026-12-30 4598",
       "also_at": []
     },
     {
@@ -28882,7 +29282,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2027학년도 1학기 재입학 신청 안내 2026.12.02 view 379",
+      "benefit": "2027학년도 1학기 재입학 신청 안내 2026.12.02 view 385",
       "also_at": [
         "https://www.konkuk.ac.kr/bbs/konkuk/234/1215544/artclView.do"
       ]
@@ -28918,7 +29318,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 기타 [기타] [참석 안내] KETC 2027 국제컨퍼런스 (2027년 1월 8~9일, 연세대학교) 2026-12-07 2026-12-07 1014",
+      "benefit": "공지 기타 [기타] [참석 안내] KETC 2027 국제컨퍼런스 (2027년 1월 8~9일, 연세대학교) 2026-12-07 2026-12-07 1046",
       "also_at": []
     },
     {
@@ -29156,7 +29556,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "5683 세계문화예술경영연구소 2027 국내학술대회 발표자 모집 안내 세계문화예술경영연구소 2026.12.10 4146 1",
+      "benefit": "5683 세계문화예술경영연구소 2027 국내학술대회 발표자 모집 안내 세계문화예술경영연구소 2026.12.10 4210 1",
       "also_at": []
     },
     {
@@ -29190,7 +29590,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "5684 EU연구소 인문사회연구사업단, ‘제12회 바우하우스’ 개최 안내 EU연구소 인문사회연구사업단 2026.12.14 3147 0",
+      "benefit": "5684 EU연구소 인문사회연구사업단, ‘제12회 바우하우스’ 개최 안내 EU연구소 인문사회연구사업단 2026.12.14 3206 0",
       "also_at": []
     },
     {
@@ -29224,7 +29624,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 학술정보원 이용 에티켓 및 이용 수칙 준수 안내 / Notice on Library Etiquette and Regulations 첨부파일 공지 SOS 2026.12.18 89578 SOS 2026.12.18 89578",
+      "benefit": "공지 학술정보원 이용 에티켓 및 이용 수칙 준수 안내 / Notice on Library Etiquette and Regulations 첨부파일 공지 SOS 2026.12.18 89623 SOS 2026.12.18 89623",
       "also_at": []
     },
     {
@@ -29634,7 +30034,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 기타 [기타] SNU Macro-Finance Workshop 참가 신청 안내 (1/11, 월) 2026-12-14 2026-12-14 411",
+      "benefit": "공지 기타 [기타] SNU Macro-Finance Workshop 참가 신청 안내 (1/11, 월) 2026-12-14 2026-12-14 426",
       "also_at": []
     },
     {
@@ -29702,7 +30102,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "296 (English) Start-Up? Lab-Up! (Global Entrepreneurship Educati… 고려대안암동캠퍼스타운 11-30 322",
+      "benefit": "296 (English) Start-Up? Lab-Up! (Global Entrepreneurship Educati… 고려대안암동캠퍼스타운 11-30 329",
       "also_at": []
     },
     {
@@ -32054,7 +32454,7 @@
     },
     {
       "id": "7027fa029d9f",
-      "title": "NEW [학사]﻿[청소년 신청] 고려대학교 경영대학 〈제22회 청소년 멘토링 데이〉 참가 고등학생 모집(~1/10 자정까지) 2026.12.29 Views 758 [청소년 신청] 고려대학교 경영대학 참가 고등학생 모집 고려대학교 경영대학에서는 차세대 경영인을 꿈꾸는 고등학생들을 대상으로 겨울방학 중 행사를 개최합니다. 본 행사는 경영학과 진학을 희망하거나 경영 분야에 관심 있는 고등학생들에게 좋은 기회가 될 것입니다. 차세대 비즈니스 리더를 꿈꾸는 청소년들의 많은 참여 바랍니다. 고등학생 멘티 모집 ■ 대상 및 인원: 경영학과 진학을 희망하는 전국의 고등학교 1학년, 2학년 학생 100명 ■ 행사 일시: 2027년 1월 30일(토) 10:00~18:30 ■ 모집기간: 2026년 12월 30일(수) 10:00 ~ 2027년 1월 10일(일) 23:59까지 ■ 지원방법: 지원 링크 접속 > [신청하기]버튼 클릭 > 신청서 작성 > 제출 완료 * 지원서 평가(신청동기, 진로 및 학업계획, 각 300자 이상)를 통해 대상자 100명을 선발할 예정입니다. 온라인 지원서는 작성 중 임시저장 및 제출 후 수정이 불가하오니 신중히 작성해주시기 바랍니다. ■ 참가비: 무료 (점심 제공) ■ 멘토링 대상자 발표: 2027년 1월 13일(수) 문자 개별 통지 ■ 문의: 고려대학교 경영대학 홍보팀 02-3290-1688~1689, kubs@korea.ac.kr, goodforyou@korea.ac.kr",
+      "title": "NEW [학사]﻿[청소년 신청] 고려대학교 경영대학 〈제22회 청소년 멘토링 데이〉 참가 고등학생 모집(~1/10 자정까지) 2026.12.29 Views 1004 [청소년 신청] 고려대학교 경영대학 참가 고등학생 모집 고려대학교 경영대학에서는 차세대 경영인을 꿈꾸는 고등학생들을 대상으로 겨울방학 중 행사를 개최합니다. 본 행사는 경영학과 진학을 희망하거나 경영 분야에 관심 있는 고등학생들에게 좋은 기회가 될 것입니다. 차세대 비즈니스 리더를 꿈꾸는 청소년들의 많은 참여 바랍니다. 고등학생 멘티 모집 ■ 대상 및 인원: 경영학과 진학을 희망하는 전국의 고등학교 1학년, 2학년 학생 100명 ■ 행사 일시: 2027년 1월 30일(토) 10:00~18:30 ■ 모집기간: 2026년 12월 30일(수) 10:00 ~ 2027년 1월 10일(일) 23:59까지 ■ 지원방법: 지원 링크 접속 > [신청하기]버튼 클릭 > 신청서 작성 > 제출 완료 * 지원서 평가(신청동기, 진로 및 학업계획, 각 300자 이상)를 통해 대상자 100명을 선발할 예정입니다. 온라인 지원서는 작성 중 임시저장 및 제출 후 수정이 불가하오니 신중히 작성해주시기 바랍니다. ■ 참가비: 무료 (점심 제공) ■ 멘토링 대상자 발표: 2027년 1월 13일(수) 문자 개별 통지 ■ 문의: 고려대학교 경영대학 홍보팀 02-3290-1688~1689, kubs@korea.ac.kr, goodforyou@korea.ac.kr",
       "org": "고려대",
       "url": "https://biz.korea.ac.kr/news/notice_view.html?no=7407&key=&keyfield=&kind=&cate=&page=1",
       "section": "campus",
@@ -32083,7 +32483,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "NEW [학사]﻿[청소년 신청] 고려대학교 경영대학 〈제22회 청소년 멘토링 데이〉 참가 고등학생 모집(~1/10 자정까지) 2026.12.29 Views 758 [청소년 신청] 고려대학교 경영대학 참가 고등학생 모집 고려대학교 경영대학에서는 차세대 경영인을 꿈꾸는 고등학생들을 대상으로",
+      "benefit": "NEW [학사]﻿[청소년 신청] 고려대학교 경영대학 〈제22회 청소년 멘토링 데이〉 참가 고등학생 모집(~1/10 자정까지) 2026.12.29 Views 1004 [청소년 신청] 고려대학교 경영대학 참가 고등학생 모집 고려대학교 경영대학에서는 차세대 경영인을 꿈꾸는 고등학생들을 대상으",
       "also_at": []
     },
     {
@@ -32219,7 +32619,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1763 일반 [세종캠퍼스] 2027학년도 1학기 기숙사생 모집(별첨자료 확인 필수) NEW 조회수 1402 2026.12.29 첨부파일 1402 2026.12.29 첨부파일",
+      "benefit": "1763 일반 [세종캠퍼스] 2027학년도 1학기 기숙사생 모집(별첨자료 확인 필수) NEW 조회수 1543 2026.12.29 첨부파일 1543 2026.12.29 첨부파일",
       "also_at": []
     },
     {
@@ -32371,7 +32771,7 @@
       "dongguk_only": false,
       "requires_card": false,
       "posted": "2026-12-16",
-      "deadline": "2027-02-12",
+      "deadline": null,
       "event_date": null,
       "source_id": "snu-econ",
       "university": "서울대",
@@ -32389,7 +32789,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "8665 학적 [학적] 2027학년도 1학기 S-CARD(학생증 및 학내 신분증) 발급 안내 2026-12-16 2026-12-16 120",
+      "benefit": "8665 학적 [학적] 2027학년도 1학기 S-CARD(학생증 및 학내 신분증) 발급 안내 2026-12-16 2026-12-16 132",
       "also_at": []
     },
     {
@@ -32423,7 +32823,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "176 [취업] AI를 활용한 스토리텔링 & 스피치 스킬업 1:1 컨설팅 참가자 모집 학과 관리자 2026-12-11 391",
+      "benefit": "176 [취업] AI를 활용한 스토리텔링 & 스피치 스킬업 1:1 컨설팅 참가자 모집 학과 관리자 2026-12-11 407",
       "also_at": [
         "https://www.dongguk.edu/article/HAKSANOTICE/detail/26767281"
       ]
@@ -32527,12 +32927,12 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 일반직원 전보 발령(2027. 1. 1.자) 장정용 2026.12.31 235 0",
+      "benefit": "일반공지 일반직원 전보 발령(2027. 1. 1.자) 장정용 2026.12.31 277 0",
       "also_at": []
     },
     {
       "id": "e7787279066d",
-      "title": "일반공지 Notice on Restricted Access to Campus Information Systems 신촌/국제 조회수 68 작성일 2026.12.31",
+      "title": "일반공지 Notice on Restricted Access to Campus Information Systems 신촌/국제 조회수 198 작성일 2026.12.31",
       "org": "연세대",
       "url": "https://www.yonsei.ac.kr/bbs/sc/58/945117/artclView.do",
       "section": "campus",
@@ -32561,7 +32961,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 Notice on Restricted Access to Campus Information Systems 신촌/국제 조회수 68 작성일 2026.12.31",
+      "benefit": "일반공지 Notice on Restricted Access to Campus Information Systems 신촌/국제 조회수 198 작성일 2026.12.31",
       "also_at": []
     },
     {
@@ -32937,7 +33337,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "[공지]2026학년도 2학기 경영학부 진로지도 상담 및 상담카드 작성안내 <2026학년도 2학기 경영학부 진로지도 상담 및 상담카드 작성 안내>&nbsp... 2026-10-22 / 숭실대 경영학부 조회수: 1341",
+      "benefit": "[공지]2026학년도 2학기 경영학부 진로지도 상담 및 상담카드 작성안내 <2026학년도 2학기 경영학부 진로지도 상담 및 상담카드 작성 안내>&nbsp... 2026-10-22 / 숭실대 경영학부 조회수: 1350",
       "also_at": []
     },
     {
@@ -33593,7 +33993,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1769 학생활동 [학생처] 교내 택배 배송 제한 및 차량 통제 안내 NEW 조회수 879 2026.12.30 879 2026.12.30",
+      "benefit": "1769 학생활동 [학생처] 교내 택배 배송 제한 및 차량 통제 안내 NEW 조회수 1050 2026.12.30 1050 2026.12.30",
       "also_at": [
         "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=162299&noCat=514"
       ]
@@ -33629,7 +34029,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1770 일반 홍익대학교 통합로그인(SSO) 2차인증 의무화 시행 안내 및 협조 요청 NEW 조회수 1983 2026.12.30 1983 2026.12.30",
+      "benefit": "1770 일반 홍익대학교 통합로그인(SSO) 2차인증 의무화 시행 안내 및 협조 요청 NEW 조회수 2270 2026.12.30 2270 2026.12.30",
       "also_at": []
     },
     {
@@ -33663,7 +34063,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "5688 2027년도 신년하례식 안내 총괄지원팀 2026.12.23 3802 0",
+      "benefit": "5688 2027년도 신년하례식 안내 총괄지원팀 2026.12.23 3889 0",
       "also_at": []
     },
     {
@@ -33763,7 +34163,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "444 2027학년도 캠퍼스간 소속변경 신청 안내(GLOCAL → 서울) 학사팀 2026.12.11 2382 0",
+      "benefit": "444 2027학년도 캠퍼스간 소속변경 신청 안내(GLOCAL → 서울) 학사팀 2026.12.11 2412 0",
       "also_at": []
     },
     {
@@ -33797,7 +34197,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 2027학년도 1학기 전공진입 시행 안내 (KU자유전공학부 및 단과대학 자유전공학부) 학사팀 2026.12.15 2240 2",
+      "benefit": "일반공지 2027학년도 1학기 전공진입 시행 안내 (KU자유전공학부 및 단과대학 자유전공학부) 학사팀 2026.12.15 2274 2",
       "also_at": [
         "https://www.konkuk.ac.kr/bbs/konkuk/234/1214778/artclView.do"
       ]
@@ -33833,7 +34233,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 [이달의 기부자 26년 11월] 총관리자 2026.12.04 396 0",
+      "benefit": "일반공지 [이달의 기부자 26년 11월] 총관리자 2026.12.04 402 0",
       "also_at": []
     },
     {
@@ -33901,7 +34301,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 2027설 건국햄 선물세트 특별혜택! 총관리자 2026.12.22 348 0",
+      "benefit": "일반공지 2027설 건국햄 선물세트 특별혜택! 총관리자 2026.12.22 363 0",
       "also_at": []
     },
     {
@@ -33935,7 +34335,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 학교법인 건국대학교 2027년 신년하례회 및 수상자 안내 총관리자 2026.12.22 899 0",
+      "benefit": "일반공지 학교법인 건국대학교 2027년 신년하례회 및 수상자 안내 총관리자 2026.12.22 912 0",
       "also_at": []
     },
     {
@@ -33969,7 +34369,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "81 [편의시설 이전 안내] 교내 사진관 매장 이전 새글 총관리자 2026.12.28 275 0",
+      "benefit": "81 [편의시설 이전 안내] 교내 사진관 매장 이전 새글 총관리자 2026.12.28 282 0",
       "also_at": []
     },
     {
@@ -34003,7 +34403,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "82 [편의시설 운영안내] 쿨하우스 드림홀 ‘버거운 버거’ 새글 총관리자 2026.12.29 298 0",
+      "benefit": "82 [편의시설 운영안내] 쿨하우스 드림홀 ‘버거운 버거’ 새글 총관리자 2026.12.29 311 0",
       "also_at": []
     },
     {
@@ -34042,7 +34442,7 @@
     },
     {
       "id": "22dec257129b",
-      "title": "행정공지 국민대학교 커뮤니티 서비스 종료 안내 2026.12.31 홍보팀 이민아 조회수 669",
+      "title": "행정공지 국민대학교 커뮤니티 서비스 종료 안내 2026.12.31 홍보팀 이민아 조회수 1276",
       "org": "국민대",
       "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/5/12788/view.do?currentPageNo=1",
       "section": "campus",
@@ -34071,7 +34471,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "행정공지 국민대학교 커뮤니티 서비스 종료 안내 2026.12.31 홍보팀 이민아 조회수 669",
+      "benefit": "행정공지 국민대학교 커뮤니티 서비스 종료 안내 2026.12.31 홍보팀 이민아 조회수 1276",
       "also_at": []
     },
     {
@@ -34173,7 +34573,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2184 마이크로소프트(Microsoft) 서버 긴급 보안 패치 관련 안내 2184 전산정보처 2026.12.10 2218 전산정보처 2026.12.10 2218",
+      "benefit": "2184 마이크로소프트(Microsoft) 서버 긴급 보안 패치 관련 안내 2184 전산정보처 2026.12.10 2235 전산정보처 2026.12.10 2235",
       "also_at": []
     },
     {
@@ -34207,7 +34607,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2185 [학생생활상담소] 겨울방학 동안 나를 알아가는 시간! 2026 심리검사 패키지 신청 안내 2185 학생생활상담소 2026.12.14 1626 학생생활상담소 2026.12.14 1626",
+      "benefit": "2185 [학생생활상담소] 겨울방학 동안 나를 알아가는 시간! 2026 심리검사 패키지 신청 안내 2185 학생생활상담소 2026.12.14 1646 학생생활상담소 2026.12.14 1646",
       "also_at": []
     },
     {
@@ -34241,7 +34641,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2187 웹툰으로 알아보는 상담소 이용 가이드 ⑪탄 - 겨울방학 심리검사 패키지 2187 학생생활상담소 2026.12.18 1092 학생생활상담소 2026.12.18 1092",
+      "benefit": "2187 웹툰으로 알아보는 상담소 이용 가이드 ⑪탄 - 겨울방학 심리검사 패키지 2187 학생생활상담소 2026.12.18 1112 학생생활상담소 2026.12.18 1112",
       "also_at": []
     },
     {
@@ -34309,7 +34709,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 ★겨울방학 SOS 운영시간 / Office Hours during Winter Vacation NEW 공지 SOS 2026.12.24 977 SOS 2026.12.24 977",
+      "benefit": "공지 ★겨울방학 SOS 운영시간 / Office Hours during Winter Vacation NEW 공지 SOS 2026.12.24 1023 SOS 2026.12.24 1023",
       "also_at": []
     },
     {
@@ -34343,7 +34743,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 [원스탑서비스센터] 유학생 불법 배달라이더 금지 및 집중단속 안내 / Warning on Illegal Delivery Work / 留学生禁止非法配送及集中执法通知 NEW 공지 SOS 2026.12.28 535 SOS 2026.12.28 535",
+      "benefit": "공지 [원스탑서비스센터] 유학생 불법 배달라이더 금지 및 집중단속 안내 / Warning on Illegal Delivery Work / 留学生禁止非法配送及集中执法通知 NEW 공지 SOS 2026.12.28 579 SOS 2026.12.28 579",
       "also_at": []
     },
     {
@@ -34377,7 +34777,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "980 [세종대학교 화학과] 일반화학 실험 조교 모집 첨부파일 980 자연과학대학 2026.12.10 1120 자연과학대학 2026.12.10 1120",
+      "benefit": "980 [세종대학교 화학과] 일반화학 실험 조교 모집 첨부파일 980 자연과학대학 2026.12.10 1141 자연과학대학 2026.12.10 1141",
       "also_at": []
     },
     {
@@ -34411,7 +34811,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "982 [대양휴머니티칼리지] 행정조교 모집 첨부파일 982 대양휴머니티칼리지 행정실 2026.12.15 1537 대양휴머니티칼리지 행정실 2026.12.15 1537",
+      "benefit": "982 [대양휴머니티칼리지] 행정조교 모집 첨부파일 982 대양휴머니티칼리지 행정실 2026.12.15 1569 대양휴머니티칼리지 행정실 2026.12.15 1569",
       "also_at": []
     },
     {
@@ -35042,7 +35442,7 @@
       "eligibility_reason": "소속 제한 문구 없음 — 원문 확인",
       "dongguk_only": false,
       "requires_card": false,
-      "posted": "2026-12-31",
+      "posted": "2027-01-01",
       "deadline": null,
       "event_date": null,
       "source_id": "uos-general",
@@ -35061,7 +35461,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 약점은 금방 떠오르는데‼️강점은 모르겠다면❓ [갤럽 강점 그룹코칭 3기] (*9만원 상당 34가지 강점 진단 제공) 인재개발실 2026-12-31 6310",
+      "benefit": "공지 약점은 금방 떠오르는데‼️강점은 모르겠다면❓ [갤럽 강점 그룹코칭 3기] (*9만원 상당 34가지 강점 진단 제공) 인재개발실 2027-01-01 6460",
       "also_at": []
     },
     {
@@ -35197,12 +35597,12 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "22857 [제73호] 학생처 대학일자리플러스센터 뉴스레터 인재개발실 2026-12-31 582",
+      "benefit": "22854 [제73호] 학생처 대학일자리플러스센터 뉴스레터 인재개발실 2026-12-31 798",
       "also_at": []
     },
     {
       "id": "6438ea66d7f5",
-      "title": "8381 신규 전자출결시스템 오픈 및 이용 안내 (교원·직원용) 학사 조회수 89 작성일 2026.12.22 학사지원팀",
+      "title": "8381 신규 전자출결시스템 오픈 및 이용 안내 (교원·직원용) 학사 조회수 90 작성일 2026.12.22 학사지원팀",
       "org": "연세대",
       "url": "https://www.yonsei.ac.kr/bbs/sc/58/945079/artclView.do",
       "section": "campus",
@@ -35231,12 +35631,12 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "8381 신규 전자출결시스템 오픈 및 이용 안내 (교원·직원용) 학사 조회수 89 작성일 2026.12.22 학사지원팀",
+      "benefit": "8381 신규 전자출결시스템 오픈 및 이용 안내 (교원·직원용) 학사 조회수 90 작성일 2026.12.22 학사지원팀",
       "also_at": []
     },
     {
       "id": "a2a2df60408f",
-      "title": "일반공지 개인정보 유출 사실 안내 및 사과문 신촌/국제 조회수 4374 작성일 2026.12.24 정보통신처",
+      "title": "일반공지 개인정보 유출 사실 안내 및 사과문 신촌/국제 조회수 4408 작성일 2026.12.24 정보통신처",
       "org": "연세대",
       "url": "https://www.yonsei.ac.kr/bbs/sc/58/945088/artclView.do",
       "section": "campus",
@@ -35265,7 +35665,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 개인정보 유출 사실 안내 및 사과문 신촌/국제 조회수 4374 작성일 2026.12.24 정보통신처",
+      "benefit": "일반공지 개인정보 유출 사실 안내 및 사과문 신촌/국제 조회수 4408 작성일 2026.12.24 정보통신처",
       "also_at": []
     },
     {
@@ -35333,7 +35733,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "27 [사전직무교육 안내] 2027년 3월 시작 현장실습, 일학습병행 학생 대상 학과관리자 2026-12-09 1072",
+      "benefit": "27 [사전직무교육 안내] 2027년 3월 시작 현장실습, 일학습병행 학생 대상 학과관리자 2026-12-09 1124",
       "also_at": []
     },
     {
@@ -35638,7 +36038,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "전체게시판공지 [ 전체게시판공지 ] <민화 12주 클래스> 수강생 모집 안내(~1/3까지 추가모집) 서울평생교육원 2026.11.25 1259 1",
+      "benefit": "전체게시판공지 [ 전체게시판공지 ] <민화 12주 클래스> 수강생 모집 안내(~1/3까지 추가모집) 서울평생교육원 2026.11.25 1263 1",
       "also_at": []
     },
     {
@@ -35705,7 +36105,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1120 [118회 매경TEST / 55회 틴매경TEST] 성적 발표 안내(12. 11. 오전 10시) 2026.12.10 2637",
+      "benefit": "1120 [118회 매경TEST / 55회 틴매경TEST] 성적 발표 안내(12. 11. 오전 10시) 2026.12.10 2679",
       "also_at": []
     },
     {
@@ -35845,7 +36245,7 @@
     },
     {
       "id": "916aaca25d70",
-      "title": "2027학년도 1학기 박사후보생발전장학금 신청 안내 2026.12.28 Views 329 1. 신청기한: 1/6(수) ~ 1/12(화)까지 2. 신청자격 1) 2027-1학기 기준 경영학과 Full-Time 박사과정/석박통합과정 수료연구재학생 2) 4대 사회보험 가입내역 확인서의 고용보험이 미가입 상태인 학생 (단, 교내외강사 임용으로 인한 가입은 예외로 허용됨.) 3. 신청방법 1) 본인이 협업을 같이 할 교수님과 사전에 상의 후 교수님 승인 하에 신청 2) 신청서류를 작성하여 행정실로 제출 (메일 제출 가능) - 행정실: 경영본관 304호 (방문가능시간대: 10시~16시 / 점심시간 12시~13시 제외) - 이메일: kubs_msphd@korea.ac.kr * 신청서류의 추천교수 서명란은 지도교수님이 아닌 협업을 같이 할 교수님의 서명란임. 만약, 지도교수님과 협업을 하는 경우에는 지도교수님의 서명을 받음. * 추천교수 서명은 전자서명, 메일승인도 모두 가능 (단, 메일 승인은 승인 내용 함께 첨부 필수) * 교수님과 학생이 1대1로 매칭되어야 하기에 한 교수님이 여러 학생에게 서명해 줄 수 없음. 4. 필수제출서류 1) 장학금 신청서 2) 4대 사회보험 가입내역 확인서 - 학기 시작 후 첫째 주에 제출 - 4대 사회보험 정보연계센터 사이트(www.4insure.or.kr)에서 발급 5. 장학금액: 월 40만원씩 6개월 동안 지급 6. 지급횟수 1) 박사과정: 최대 6회 2) 석박통합과정: 최대 8회 * 지급횟수에는 수료생일 때 신청한 기존의 조교 횟수도 포함됨. (재학생일 때 했던 조교 횟수는 포함되지 않음) ex) 박사과정 학생이 수료생일 때 조교를 3회 했었을 경우, 앞으로 박사후보생발전 장학금은 3회 더 신청 가능 3) 연구장학금 수혜 가능 횟수 만료자는 더 이상 박사후보생발전장학금을 신청할 수 없음 7. 문의사항: kubs_msphd@korea.ac.kr",
+      "title": "2027학년도 1학기 박사후보생발전장학금 신청 안내 2026.12.28 Views 355 1. 신청기한: 1/6(수) ~ 1/12(화)까지 2. 신청자격 1) 2027-1학기 기준 경영학과 Full-Time 박사과정/석박통합과정 수료연구재학생 2) 4대 사회보험 가입내역 확인서의 고용보험이 미가입 상태인 학생 (단, 교내외강사 임용으로 인한 가입은 예외로 허용됨.) 3. 신청방법 1) 본인이 협업을 같이 할 교수님과 사전에 상의 후 교수님 승인 하에 신청 2) 신청서류를 작성하여 행정실로 제출 (메일 제출 가능) - 행정실: 경영본관 304호 (방문가능시간대: 10시~16시 / 점심시간 12시~13시 제외) - 이메일: kubs_msphd@korea.ac.kr * 신청서류의 추천교수 서명란은 지도교수님이 아닌 협업을 같이 할 교수님의 서명란임. 만약, 지도교수님과 협업을 하는 경우에는 지도교수님의 서명을 받음. * 추천교수 서명은 전자서명, 메일승인도 모두 가능 (단, 메일 승인은 승인 내용 함께 첨부 필수) * 교수님과 학생이 1대1로 매칭되어야 하기에 한 교수님이 여러 학생에게 서명해 줄 수 없음. 4. 필수제출서류 1) 장학금 신청서 2) 4대 사회보험 가입내역 확인서 - 학기 시작 후 첫째 주에 제출 - 4대 사회보험 정보연계센터 사이트(www.4insure.or.kr)에서 발급 5. 장학금액: 월 40만원씩 6개월 동안 지급 6. 지급횟수 1) 박사과정: 최대 6회 2) 석박통합과정: 최대 8회 * 지급횟수에는 수료생일 때 신청한 기존의 조교 횟수도 포함됨. (재학생일 때 했던 조교 횟수는 포함되지 않음) ex) 박사과정 학생이 수료생일 때 조교를 3회 했었을 경우, 앞으로 박사후보생발전 장학금은 3회 더 신청 가능 3) 연구장학금 수혜 가능 횟수 만료자는 더 이상 박사후보생발전장학금을 신청할 수 없음 7. 문의사항: kubs_msphd@korea.ac.kr",
       "org": "고려대",
       "url": "https://biz.korea.ac.kr/news/notice_view.html?no=7404&key=&keyfield=&kind=&cate=&page=1",
       "section": "campus",
@@ -35874,7 +36274,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2027학년도 1학기 박사후보생발전장학금 신청 안내 2026.12.28 Views 329 1. 신청기한: 1/6(수) ~ 1/12(화)까지 2. 신청자격 1) 2027-1학기 기준 경영학과 Full-Time 박사과정/석박통합과정 수료연구재학생 2) 4대 사회보험 가입내역 확인서의 고용보",
+      "benefit": "2027학년도 1학기 박사후보생발전장학금 신청 안내 2026.12.28 Views 355 1. 신청기한: 1/6(수) ~ 1/12(화)까지 2. 신청자격 1) 2027-1학기 기준 경영학과 Full-Time 박사과정/석박통합과정 수료연구재학생 2) 4대 사회보험 가입내역 확인서의 고용보",
       "also_at": []
     },
     {
@@ -35908,7 +36308,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "2026.12.29 비교과·행사 [교수학습혁신팀] 2026학년도 동계방학 WAKE UP 워크숍 참가자 모집 (~1/13) 교수학습혁신센터 523",
+      "benefit": "2026.12.29 비교과·행사 [교수학습혁신팀] 2026학년도 동계방학 WAKE UP 워크숍 참가자 모집 (~1/13) 교수학습혁신센터 560",
       "also_at": []
     },
     {
@@ -35942,7 +36342,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "983 교무처 학사지원과 행정조교 모집 (~01.18.) 첨부파일 NEW 983 학사지원과 2026.12.29 355 학사지원과 2026.12.29 355",
+      "benefit": "983 교무처 학사지원과 행정조교 모집 (~01.18.) 첨부파일 NEW 983 학사지원과 2026.12.29 409 학사지원과 2026.12.29 409",
       "also_at": []
     },
     {
@@ -36010,7 +36410,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "공지 학사학위취득 유예제도 도입 사전안내 교무과 2026-12-31 2283",
+      "benefit": "공지 학사학위취득 유예제도 도입 사전안내 교무과 2026-12-31 3119",
       "also_at": []
     },
     {
@@ -36361,7 +36761,7 @@
     },
     {
       "id": "5b8e63d609c3",
-      "title": "일반공지 2027년 2월 졸업신청 안내 [학사학위수료자 대상] (Notices for February 2027 Graduation Application) 신촌/국제 조회수 2048 작성일 2026.08.14 교무처 학사지원팀",
+      "title": "일반공지 2027년 2월 졸업신청 안내 [학사학위수료자 대상] (Notices for February 2027 Graduation Application) 신촌/국제 조회수 2049 작성일 2026.08.14 교무처 학사지원팀",
       "org": "연세대",
       "url": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
       "section": "campus",
@@ -36390,7 +36790,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 2027년 2월 졸업신청 안내 [학사학위수료자 대상] (Notices for February 2027 Graduation Application) 신촌/국제 조회수 2048 작성일 2026.08.14 교무처 학사지원팀",
+      "benefit": "일반공지 2027년 2월 졸업신청 안내 [학사학위수료자 대상] (Notices for February 2027 Graduation Application) 신촌/국제 조회수 2049 작성일 2026.08.14 교무처 학사지원팀",
       "also_at": []
     },
     {
@@ -36429,7 +36829,7 @@
     },
     {
       "id": "4e9589bb4c53",
-      "title": "일반공지 2027년 2월 학부 졸업신청 최종 확인 및 변경 안내 (Final Application for Changing Graduation Plan in February 2027) 신촌/국제 조회수 649 작성일 2026.12.13 교무처 학사지원팀",
+      "title": "일반공지 2027년 2월 학부 졸업신청 최종 확인 및 변경 안내 (Final Application for Changing Graduation Plan in February 2027) 신촌/국제 조회수 651 작성일 2026.12.13 교무처 학사지원팀",
       "org": "연세대",
       "url": "https://www.yonsei.ac.kr/bbs/sc/58/944986/artclView.do",
       "section": "campus",
@@ -36458,7 +36858,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "일반공지 2027년 2월 학부 졸업신청 최종 확인 및 변경 안내 (Final Application for Changing Graduation Plan in February 2027) 신촌/국제 조회수 649 작성일 2026.12.13 교무처 학사지원팀",
+      "benefit": "일반공지 2027년 2월 학부 졸업신청 최종 확인 및 변경 안내 (Final Application for Changing Graduation Plan in February 2027) 신촌/국제 조회수 651 작성일 2026.12.13 교무처 학사지원팀",
       "also_at": []
     },
     {
@@ -36666,7 +37066,7 @@
       "cost": null,
       "location": null,
       "state": null,
-      "benefit": "1001 교내 [충무학사] 2026-겨울학기 국가근로장학생(교내) 모집 안내 관리자 2026-12-17 1005",
+      "benefit": "1001 교내 [충무학사] 2026-겨울학기 국가근로장학생(교내) 모집 안내 관리자 2026-12-17 1051",
       "also_at": []
     },
     {
